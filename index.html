@@ -710,11 +710,12 @@ async function buildSheet(PDFLib, fontkit, F, D){
 
   // ================= Seite 2: Regelübersicht =================
   if(D && D.ref){
-    const p2 = doc.addPage([W,H]);
-    const T2 = (s,x,y,o={}) => { s=String(s??""); if(!s) return; const font=o.font||fG,size=o.size||10; let w=font.widthOfTextAtSize(s,size); let xx=x; if(o.align==="center") xx=x-w/2; else if(o.align==="right") xx=x-w; p2.drawText(s,{x:xx,y:Y(y),size,font,color:o.color||INK}); return w; };
-    const L2 = (x1,y1,x2,y2,o={}) => p2.drawLine({start:{x:x1,y:Y(y1)},end:{x:x2,y:Y(y2)},thickness:o.w||0.6,color:o.color||RED});
-    const R2 = (x,y,w,h,o={}) => p2.drawRectangle({x,y:Y(y+h),width:w,height:h,borderColor:RED,borderWidth:o.w||0.8,color:o.fill});
-    const D2 = (cx,cy,r,o={}) => p2.drawSvgPath(`M ${cx} ${cy-r} L ${cx+r} ${cy} L ${cx} ${cy+r} L ${cx-r} ${cy} Z`,{x:0,y:H,borderColor:o.border===null?undefined:RED,borderWidth:o.border===null?0:(o.w||0.9),color:o.fill});
+    let p2 = doc.addPage([W,H]);
+    let DRY=false;
+    const T2 = (s,x,y,o={}) => { s=String(s??""); if(!s) return; if(DRY){ const f=o.font||fG; return f.widthOfTextAtSize(s,o.size||10); } const font=o.font||fG,size=o.size||10; let w=font.widthOfTextAtSize(s,size); let xx=x; if(o.align==="center") xx=x-w/2; else if(o.align==="right") xx=x-w; p2.drawText(s,{x:xx,y:Y(y),size,font,color:o.color||INK}); return w; };
+    const L2 = (x1,y1,x2,y2,o={}) => DRY?0:p2.drawLine({start:{x:x1,y:Y(y1)},end:{x:x2,y:Y(y2)},thickness:o.w||0.6,color:o.color||RED});
+    const R2 = (x,y,w,h,o={}) => DRY?0:p2.drawRectangle({x,y:Y(y+h),width:w,height:h,borderColor:RED,borderWidth:o.w||0.8,color:o.fill});
+    const D2 = (cx,cy,r,o={}) => DRY?0:p2.drawSvgPath(`M ${cx} ${cy-r} L ${cx+r} ${cy} L ${cx} ${cy+r} L ${cx-r} ${cy} Z`,{x:0,y:H,borderColor:o.border===null?undefined:RED,borderWidth:o.border===null?0:(o.w||0.9),color:o.fill});
     // Rahmen
     p2.drawRectangle({x:10,y:10,width:W-20,height:H-20,borderColor:RED,borderWidth:1.4});
     p2.drawRectangle({x:13.5,y:13.5,width:W-27,height:H-27,borderColor:RED,borderWidth:0.5});
@@ -764,6 +765,31 @@ async function buildSheet(PDFLib, fontkit, F, D){
       y+=4; y=head("Spielmodus: "+ref.mode.n,LX,y,CW);
       y=note(ref.mode.t,LX,y,CW);
     }
+    const inl = (name,detail,text,x,y,w) => {
+      const sz=9.5; let nw=T2(name,x,y,{font:fGB,size:sz})||fGB.widthOfTextAtSize(name,sz); let ix=x+nw+4;
+      if(detail){ const dw=T2("("+detail+")",ix,y,{font:fGI,size:sz})||fGI.widthOfTextAtSize("("+detail+")",sz); ix+=dw+4; }
+      const first=wrap(text,fG,sz,x+w-ix); const head1=first[0]||""; T2(head1,ix,y,{size:sz});
+      const rest=String(text).slice(head1.length).trim(); const lines=rest?wrap(rest,fG,sz,w):[];
+      lines.forEach((l,i)=>T2(l,x,y+11.2*(i+1),{size:sz}));
+      return y+11.2*(lines.length+1)+2.5;
+    };
+    const phases = (x,y,w) => {
+      const P=ref.phases; if(!P) return y;
+      y=head("In den Spielphasen",x,y,w);
+      if(P.solo){
+        y=inl("Reise","","Als Streicher triffst du jedes Reiseereignis selbst; die Tabelle schlägt dir die passende Fertigkeit vor.",x,y,w);
+      } else {
+        y=note("Reise: Jeder Held wählt eine Aufgabe (Anführer nur einer); bei Ereignissen würfelt, wen es trifft.",x,y,w);
+        P.roles.forEach(r=>{ y=inl(r.n,r.skill+" "+r.val+(r.fav?", bevorzugt":"")+(r.best?" – passt am besten":""),r.t+".",x,y,w); });
+      }
+      y+=3;
+      y=inl("Gefährtenphase","",P.hope,x,y,w);
+      if(P.free) y=inl("Freie Unternehmung:",P.free.n,P.free.t+(P.solo?" Zusätzlich in jeder Gefährtenphase.":" Zusätzlich in jeder Gefährtenphase, solange du dabei bist."),x,y,w);
+      return y;
+    };
+    const measure = (fn,y0) => { DRY=true; const r=fn(LX,y0,CW); DRY=false; return r; };
+    let phasesDone=false;
+    if(measure(phases,y+4)<=H-30){ y=phases(LX,y+4,CW); phasesDone=true; }
     if(y>H-30) console.warn("Seite 2 links überläuft: "+y);
     L2(419,82,419,H-28,{w:0.5,color:RED2});
     // rechts
@@ -775,6 +801,21 @@ async function buildSheet(PDFLib, fontkit, F, D){
     y=head("Vorteile",RX2,y,CW);
     y=note("Mit jedem neuen Rang in WEISHEIT wählst du einen weiteren Vorteil; jeder darf mehrfach gewählt werden. Ab WEISHEIT 2 stehen auch die Kulturellen Vorteile deines Volkes zur Wahl.",RX2,y,CW);
     ref.virtuesAll.forEach(r=>{ y=entry(r.n,r.t,RX2,y,CW,{box:true,chosen:r.chosen,detail:r.detail,dim:!r.chosen}); });
+    if(!phasesDone){
+      if(measure(phases,y+4)<=H-30){ y=phases(RX2,y+4,CW); }
+      else {
+        const p3=doc.addPage([W,H]);
+        // Seite 3 mit gleichem Rahmen
+        p3.drawRectangle({x:10,y:10,width:W-20,height:H-20,borderColor:RED,borderWidth:1.4});
+        p3.drawRectangle({x:13.5,y:13.5,width:W-27,height:H-27,borderColor:RED,borderWidth:0.5});
+        p2=p3;
+        T2("DER EINE RING",28,42,{font:fCB,size:17,color:RED});
+        T2("REGELÜBERSICHT",28,55,{font:fC,size:7.5,color:RED});
+        T2(D.name||"",W/2,44,{font:fCB,size:16,align:"center"});
+        L2(28,68,W-28,68,{w:0.7});
+        phases(LX,88,CW);
+      }
+    }
   }
   doc.setTitle("Charakterbogen – "+((D&&D.name)||"Der Eine Ring"));
   return await doc.save();
@@ -868,7 +909,7 @@ const CHEAT_CONTENT = [
   {t:[["Berufung in der Gruppe","freie Unternehmung"],["Befehlshaber","Gemeinschaft stärken"],["Bote","Gönner treffen"],["Gelehrter","Landkarten studieren"],["Hüter","Gerüchte erfahren"],["Schatzsucher","Magische Gegenstände untersuchen"],["Streiter","Lied schreiben"]],w:[0.42,0.58]},
   {p:"Nützliche Gegenstände tauschen geht in jeder Gefährtenphase nebenbei – ohne Unternehmung.",i:true},
   {h2:"Lieder singen"},
-  {p:"Passendes Lied aus dem Liederverzeichnis (Ballade = Beratung, Siegeslied = Kampf, Wanderlied = Reise), MUSIZIEREN würfeln. Gelingt es, wirkt der Zustand Erschöpft während dieses Wagnisses nicht. Jedes Lied einmal pro Abenteuerphase."},
+  {p:"Passendes Lied aus dem Liederverzeichnis (Ballade = Beratung, Siegeslied = Kampf, Wanderlied = Reise), **alle Helden** würfeln MUSIZIEREN. Wer es schafft, ist während dieses Wagnisses nicht mehr Erschöpft; Erfolgssymbole dürfen misslungene Würfe der Gefährten ausgleichen. Jedes Lied einmal pro Abenteuerphase."},
 
   {h:"Erfahrung & Aufstieg"},
   {b:["Nach jeder Sitzung: **3 Fertigkeitspunkte** und **3 Abenteuerpunkte**. Julfest: zusätzlich Fertigkeitspunkte = VERSTAND.","**Fertigkeitspunkte**: Fertigkeiten. **Abenteuerpunkte**: Kampffähigkeiten, TAPFERKEIT, WEISHEIT.","Pro Gefährtenphase nur +1 Stufe je Fertigkeit/Kampffähigkeit und **entweder** TAPFERKEIT **oder** WEISHEIT.","Neuer TAPFERKEITS-Rang = neue **Belohnung**, neuer WEISHEITS-Rang = neuer **Vorteil**."]},
@@ -2650,6 +2691,25 @@ async function exportPDF(){
   offer(fileBase()+".pdf",pdf.output("blob"));
 }
 
+const FREE_UNDER={
+  befehlshaber:["Die Gemeinschaft stärken","Gefährtenwert +1 bis zur nächsten Gefährtenphase."],
+  streiter:["Ein Lied schreiben","Ein neues Lied (Ballade, Siegeslied oder Wanderlied) für das Liederverzeichnis der Gemeinschaft."],
+  bote:["Einen Gönner treffen","Einen Verbündeten am Ort der Gefährtenphase aufsuchen – oft mit einer Bitte oder einem neuen Auftrag."],
+  gelehrter:["Landkarten studieren","Bis zur nächsten Gefährtenphase +1 auf den Heldenwürfel, der die Art der Reiseereignisse bestimmt."],
+  schatzsucher:["Magische Gegenstände untersuchen","Alle Eigenschaften der magischen Gegenstände der Gemeinschaft erfahren."],
+  hueter:["Gerüchte erfahren","Der Spielleiter erzählt ein Gerücht, das der Gemeinschaft zu Ohren kommt."]
+};
+function sheetPhases(c,k,a,fav){
+  const R=[["Anführer","Reisen","plant Weg und Rasten, legt die Marschproben ab"],["Kundschafter","Erkunden","schlägt das Lager auf und sucht neue Wege"],["Späher","Wahrnehmung","hält Wache und bemerkt Gefahren"],["Jäger","Jagen","beschafft Nahrung in der Wildnis"]];
+  const roles=R.map(r=>({n:r[0],skill:r[1].toUpperCase(),val:skillVal(r[1]),fav:fav.has(r[1]),t:r[2]}));
+  const best=Math.max(...roles.map(r=>r.val+(r.fav?0.5:0)));
+  roles.forEach(r=>r.best=(r.val+(r.fav?0.5:0))===best&&r.val>0);
+  const mut=a?a.mut:0;
+  let hope="Hoffnung +"+mut+" (MUT), beim Julfest alle Hoffnung zurück.";
+  if(c.extra&&/Gefährtenphase|Julfest/.test(c.extra[1])) hope+=" Beachte dazu deine Kulturelle Gabe („"+c.extra[0]+"“).";
+  const fu=k&&FREE_UNDER[S.calling]?{n:FREE_UNDER[S.calling][0],t:FREE_UNDER[S.calling][1]}:null;
+  return {roles,hope,free:fu,solo:solo(),patron:S.patron?PATRONS[S.patron].n:""};
+}
 function sheetData(){
   const c=C(),k=K(),a=attrs(),d=derived(),g=gear(),fav=favSet();
   const traits=allTraits();
@@ -2679,8 +2739,9 @@ function sheetData(){
   const rwT=id=>allRewards().filter(r=>r.id===id).map(r=>(rewardTargets(id).find(x=>x.key===r.target)||{}).label).filter(Boolean).join(", ");
   const vtD=id=>allVirtues().filter(v=>v.id===id).map(v=>(v.skills&&v.skills.length?v.skills.join(", "):(v.sg?ATTR[v.sg]+"-SG":""))).filter(Boolean).join(", ");
   const ref={
-    gift:{n:c.gift,t:c.giftText,extra:c.extra},
-    calling:k?{n:k.name,feature:k.feature+(S.enemy?` (${S.enemy})`:""),featureText:FEATURE_TEXT[k.feature],shadow:k.shadow,shadowText:SHADOW_TEXT[k.shadow]}:null,
+    gift:{n:c.gift,t:c.giftText,extra:c.extra?[c.extra[0],String(c.extra[1]).replace(/<[^>]+>/g,"")]:null},
+    phases:sheetPhases(c,k,a,fav),
+    calling:k?{n:k.name,feature:k.feature+(S.enemy&&k.feature==="Feindeswissen"?` (${S.enemy})`:""),featureText:FEATURE_TEXT[k.feature],shadow:k.shadow,shadowText:SHADOW_TEXT[k.shadow]}:null,
     traits:S.traits.map(t=>({n:t,t:TRAIT_TEXT[t]||""})).concat(solo()?[{n:"Streicher",t:STRIDER_TEXT}]:[]),
     mode:S.mode&&S.mode!=="standard"?{n:M().long,t:M().info.replace(/<[^>]+>/g,"")}:null,
     patron:S.patron?{n:PATRONS[S.patron].n,fp:PATRONS[S.patron].fp,base:solo()?"3":(S.party?String(S.party):"Helden"),benefit:PATRONS[S.patron].benefit,mission:S.mission!=null?PATRONS[S.patron].missions[S.mission]:""}:null,
@@ -3550,12 +3611,12 @@ const XPCOST=[0,4,8,12,20,26,30];
 const MILESTONES=[["Gönner-Auftrag angenommen",1,0],["Gönner-Auftrag erfüllt",1,1],["Wichtiges persönliches Ziel erreicht",1,1],["Bedeutsame Reise beendet",0,2],["Bemerkenswerte Begegnung auf Reisen",0,1],["Schwieriges Hindernis überwunden",0,1],["An einer Beratung teilgenommen",0,1],["Wichtigen Ort / Entdeckung enthüllt",1,0],["Gefährlichen Kampf überlebt",1,0],["Einer Enthüllung gestellt",1,0]];
 const UNDERTAKINGS=[
   {id:"staerken",n:"Die Gemeinschaft stärken",t:"Gefährtenwert +1 bis zur nächsten Gefährtenphase.",free:"befehlshaber"},
-  {id:"lied",n:"Ein Lied schreiben",t:"Neues Lied (Ballade, Siegeslied oder Wanderlied) fürs Liederverzeichnis; ein MUSIZIEREN-Wurf zeigt, wie gut es gelingt.",free:"streiter"},
+  {id:"lied",n:"Ein Lied schreiben",t:"Neues Lied (Ballade, Siegeslied oder Wanderlied) fürs Liederverzeichnis der Gemeinschaft.",free:"streiter"},
   {id:"goenner",n:"Einen Gönner treffen",t:"Einen Verbündeten aufsuchen, der am Ort der Gefährtenphase weilt – oft mit Bitte um Hilfe oder einem neuen Auftrag.",free:"bote"},
   {id:"geruechte",n:"Gerüchte erfahren",t:"Der Spielleiter (oder die Wissen-Tabelle) liefert ein Gerücht.",free:"hueter"},
   {id:"karten",n:"Landkarten studieren",t:"Bis zur nächsten Gefährtenphase +1 auf Heldenwürfel für die Art von Reiseereignissen.",free:"gelehrter"},
-  {id:"magisch",n:"Magische Gegenstände untersuchen",t:"Alle Eigenschaften der Sagenhaften Artefakte und Wundersamen Gegenstände der Gemeinschaft erfahren."},
-  {id:"tauschen",n:"Nützliche Gegenstände tauschen",t:"Nützliche Gegenstände neu auswählen (im Generator, Schritt Ausrüstung).",free:"schatzsucher"},
+  {id:"magisch",n:"Magische Gegenstände untersuchen",t:"Alle Eigenschaften der Sagenhaften Artefakte und Wundersamen Gegenstände der Gemeinschaft erfahren.",free:"schatzsucher"},
+  {id:"tauschen",n:"Nützliche Gegenstände tauschen",t:"Nützliche Gegenstände neu auswählen (im Generator, Schritt Ausrüstung).",},
   {id:"geschichte",n:"Eine Geschichte erzählen",t:"Ein Einzigartiges Merkmal gegen ein neues tauschen, das deine Erlebnisse zeigen.",jul:true},
   {id:"erbe",n:"Einen Erben einsetzen",t:"Bis zu 5 Schatzpunkte und gleich viele Abenteuerpunkte für deinen Erben zurücklegen.",jul:true},
   {id:"male",n:"Schattenmale heilen",t:"5 Abenteuerpunkte ausgeben und 1 Schattenmal entfernen.",jul:true}
