@@ -4206,16 +4206,16 @@ function vGruppe(){
 }
 /* ---------- Gemeinschaftsbogen ---------- */
 const SONGK=["Ballade","Siegeslied","Wanderlied"];
-function CO(){ if(!G.co) G.co={name:"",havens:"",pat:"",pben:"",mission:"",fpBonus:0,pl:{},fo:{},songs:[],treasure:"",beasts:"",items:[],notes:""}; const c=G.co; ["pl","fo"].forEach(k=>c[k]=c[k]||{}); ["songs","items"].forEach(k=>c[k]=c[k]||[]); return c; }
-function coPatron(){ const c=CO(); if(!c.pat) return null;
+function CMP(){ if(!G.co) G.co={name:"",havens:"",pat:"",pben:"",mission:"",fpBonus:0,pl:{},fo:{},songs:[],treasure:"",beasts:"",items:[],notes:""}; const c=G.co; ["pl","fo"].forEach(k=>c[k]=c[k]||{}); ["songs","items"].forEach(k=>c[k]=c[k]||[]); return c; }
+function coPatron(){ const c=CMP(); if(!c.pat) return null;
   if(c.pat.startsWith("p:")){ const P=typeof PATRONS!=="undefined"&&PATRONS[c.pat.slice(2)]; return P?{n:P.n,fp:P.fp||0,benefit:c.pben||P.benefit}:null; }
   if(c.pat.startsWith("n:")){ const o=G.npcs.find(z=>z.id===c.pat.slice(2)); return o?{n:o.n,fp:0,benefit:c.pben}:null; }
   return null; }
-function coFellow(){ const c=CO(), p=coPatron(); const n=G.heroes.length, pf=p?p.fp:0, bree=G.heroes.filter(h=>/aus Bree/.test(h.snap.cu||"")).length, b=+c.fpBonus||0;
+function coFellow(){ const c=CMP(), p=coPatron(); const n=G.heroes.length, pf=p?p.fp:0, bree=G.heroes.filter(h=>/aus Bree/.test(h.snap.cu||"")).length, b=+c.fpBonus||0;
   const parts=[n+" Helden"]; if(pf) parts.push(pf+" (Gönner)"); if(bree) parts.push(bree+" (Breeblut)"); if(b) parts.push((b>0?"":"−")+Math.abs(b)+" (sonstige)");
   return {v:n+pf+bree+b,calc:parts.join(" + ").replace("+ −","− ")}; }
 function vCompany(){
-  const c=CO(), op=G.open.co, F=coFellow();
+  const c=CMP(), op=G.open.co, F=coFellow();
   let x=`<div class="gm-card"><h2 style="display:flex;align-items:center;gap:8px">Gemeinschaftsbogen<span class="gm-hint" style="margin:0 0 0 auto;font-weight:normal">Gefährtenwert ${F.v}</span></h2>
   <p class="gm-hint">Alles, was die Gemeinschaft über die Kampagne hinweg begleitet – als ein Blatt zum Ausdrucken. Helden, Berufungen, Jahr und Spielabend kommen automatisch dazu.</p>
   <div class="gm-row"><button class="gm-btn" data-a="cpdf">Gemeinschaftsbogen (PDF)</button><button class="gm-btn ghost small" data-a="cpdf:leer">leerer Bogen</button><label class="gm-hint" style="display:inline-flex;align-items:center;gap:7px;margin:0 4px;font-size:14px;cursor:pointer" title="Alle PDFs für Schwarzweiß-Drucker erzeugen"><input type="checkbox" data-bw ${window.HS_BW&&HS_BW()?"checked":""} style="width:17px;height:17px;margin:0"> Schwarzweiß drucken</label><button class="gm-btn ghost small" data-a="copen" style="margin-left:auto">${op?"Eingaben schließen":"Eintragen & bearbeiten"}</button></div>`;
@@ -4243,7 +4243,7 @@ function vCompany(){
   return x+`</div>`;
 }
 function actCompany(k,p){
-  const c=CO();
+  const c=CMP();
   if(k==="copen"){ G.open.co=!G.open.co; return true; }
   if(k==="cofp"){ c.fpBonus=(+c.fpBonus||0)+(+p[1]); return true; }
   if(k==="cosadd"){ c.songs.push({t:"",k:"Ballade",by:"",a:"",used:false}); return true; }
@@ -4256,7 +4256,7 @@ function actCompany(k,p){
   return false;
 }
 function changeCompany(t){
-  const f=t.dataset&&t.dataset.co; if(f==null) return false; const c=CO(), v=t.value; const [a,i]=f.split(":");
+  const f=t.dataset&&t.dataset.co; if(f==null) return false; const c=CMP(), v=t.value; const [a,i]=f.split(":");
   if(a==="pat"){ c.pat=v; c.pben=""; return true; }
   if(["name","havens","pben","mission","treasure","beasts","notes"].includes(a)){ c[a]=v; return "quietsave"; }
   if(a==="pl"){ c.pl[i]=v; return "quietsave"; }
@@ -4267,7 +4267,7 @@ function changeCompany(t){
   return false;
 }
 function companyData(){
-  const c=CO(), P=coPatron(), F=coFellow(); const t=T0();
+  const c=CMP(), P=coPatron(), F=coFellow(); const t=T0();
   return {name:c.name, fellowship:F.v, fellowshipCalc:F.calc, when:t.y+" · "+SEASONS[t.s], sess:String(G.sess||""),
     havens:(c.havens||"").split(/\s*[·,;]\s*/).filter(Boolean),
     patron:P?{n:P.n,benefit:c.pben||P.benefit,mission:c.mission}:(c.mission?{mission:c.mission}:null),
@@ -4277,7 +4277,7 @@ function companyData(){
 }
 async function companyPDF(blank){
   try{ const bytes=await buildCompanySheet(PDFLib,fontkit,sheetFonts(),blank?null:companyData());
-    offer("Gemeinschaftsbogen"+(blank?"_leer":(CO().name?"_"+CO().name.replace(/[^\wäöüÄÖÜß-]+/g,"_"):""))+".pdf",new Blob([bytes],{type:"application/pdf"})); }
+    offer("Gemeinschaftsbogen"+(blank?"_leer":(CMP().name?"_"+CMP().name.replace(/[^\wäöüÄÖÜß-]+/g,"_"):""))+".pdf",new Blob([bytes],{type:"application/pdf"})); }
   catch(e){ console.error(e); note("PDF konnte nicht erstellt werden"); }
 }
 function vEnc(){
