@@ -1266,7 +1266,82 @@ const GM_CONTENT = [
   {b:["»Wir riechen euch, kleine Ratten.«","»Lauft nur, das macht die Jagd lustiger.«","»Der Boss will euch lebend – meistens.«","»Noch ein Schritt, und du bist Futter für die Wölfe.«","»Elbenfleisch – zäh, aber man gewöhnt sich dran.«","»Schreit ruhig. Hier unten hört euch keiner.«"]},
 
   {page:"Gefährtenphase"},
-  ...gmSec(CHEAT_CONTENT,"Gefährtenphase"), ...gmSec(CHEAT_CONTENT,"Erfahrung & Aufstieg")
+  ...gmSec(CHEAT_CONTENT,"Gefährtenphase"), ...gmSec(CHEAT_CONTENT,"Erfahrung & Aufstieg"),
+
+  {page:"Die Valar – die Mächte der Welt"},
+  {p:"Die Valar sind keine Götter im Sinne der Menschen, sondern die Mächte, die die Welt im Auftrag des Einen formten. In Mittelerde wenden sich vor allem die Elben an sie. Menschen kennen sie oft nur unter anderen Namen, Hobbits so gut wie gar nicht. Die Maiar sind ihre Gehilfen – auch Sauron, Melian und die Zauberer gehören zu ihnen.",i:true},
+  {t:[["Name","zuständig für","Wer sich auf ihn beruft & so erwähnen"],["Eru Ilúvatar, »der Eine«","Schöpfer von allem; die Valar sangen die Welt nach seinem Thema","fast nie genannt; Númenórer ehrten ihn auf dem heiligen Berg. »Das liegt in der Hand des Einen«"],["Manwë Súlimo","König von Arda; Herr der Lüfte, Winde und Wolken; die Adler sind seine Boten","Elben und Dúnedain: »Manwës Adler« als Zeichen unverhoffter Rettung"],["Varda, Elbereth","Königin der Sterne, Herrin des Lichts","Elben rufen sie in der Not an: »A Elbereth Gilthoniel!«; ihr Name ist den Dienern des Feindes zuwider"],["Ulmo","Herr der Wasser – Meere, Flüsse, Quellen; spricht zu den Menschen und Elben durch das Rauschen des Wassers","Seefahrer, Elben der Küste; an Weihern und Quellen gesungen (Tindailin!)"],["Aulë, Mahal","der Schmied; Herr der Erde, der Steine und des Handwerks; schuf die Zwerge","Zwerge schwören bei Mahal; Handwerker loben »Aulës Werk«. Saruman war einst in seinem Dienst"],["Yavanna Kementári","die Gebende der Früchte; alles, was wächst; schuf die Zwei Bäume","Bauern und Gärtner, Ents, auch Hobbits ohne es zu wissen; Radagast diente ihr"],["Oromë, Béma","der Jäger; Herr der Pferde und Hunde, jagt die Geschöpfe des Feindes","Nordleute und Rohirrim kennen ihn als Béma; sein Horn heißt Valaróma. »Die wilden Rinder Bémas«"],["Mandos (Námo)","Hüter der Hallen der Toten, Richter, kennt das Schicksal","Elben: »der Fluch von Mandos« über die Noldor; ein Spruch, gegen den es keinen Einspruch gibt"],["Nienna","Trauer und Mitleid; ihre Tränen heilen","Gandalf lernte bei ihr Mitleid und Geduld; Trost für Trauernde"],["Estë","Heilung und Ruhe","Heiler bitten um ihre Gnade"],["Irmo (Lórien)","Träume und Visionen; Herr der Gärten von Lórien in Valinor","Seher und Träumer; Ursprung des Namens des Goldenen Waldes"],["Vairë","die Weberin; webt alle Geschichten der Welt in ihre Teppiche","»Eure Taten wird Vairë weben« – Ermutigung vor einer großen Tat"],["Tulkas","der Stärkste und der Kämpfer; lacht im Kampf; fesselte Melkor","Ausruf im Ringkampf oder Kraftakt: »Stark wie Tulkas!«"],["Vána und Nessa","Vána: Blumen und Jugend. Nessa: Tanz, Schnelligkeit, Hirsche","Feste, Frühling und Tanz"],["Melkor, Morgoth","der abtrünnige Vala, der »Schwarze Feind der Welt«; Herr Saurons","man spricht den Namen ungern aus; Elben sagen »der Feind«"]],w:[0.2,0.4,0.4]},
+
+  {page:"Legendäre Gestalten: Elben"},
+  {p:"Alte Namen, auf die man sich beruft – im Gebet, im Schwur, im Lied oder als Vergleich. Die meisten Elben der Gegenwart kannten einige von ihnen selbst.",i:true},
+  {t:[["Name","Wer – warum berühmt","Bedeutung & so erwähnen"],
+    ["Elbereth Gilthoniel (Varda)","die Herrin der Sterne, die Valië, die die Elben am meisten lieben; sie entzündete die Sterne, unter denen die Elben erwachten","Anrufung in Not und Dunkelheit: »A Elbereth Gilthoniel!« – die Ringgeister scheuen den Namen"],
+    ["Fëanor","Fürst der Noldor im Ersten Zeitalter, schuf die drei Silmaril und die Feanorische Schrift; sein Eid stürzte sein Volk in Sippenmord und Verbannung","Mahnung vor Stolz und Besitzgier: »Fëanors Eid« – ein Schwur, der Unheil bringt"],
+    ["Fingolfin","Hochkönig der Noldor; ritt allein vor die Tore von Angband, forderte Morgoth zum Zweikampf und schlug ihm sieben Wunden, ehe er fiel","Inbegriff des Mutes gegen einen übermächtigen Feind: »tapfer wie Fingolfin«"],
+    ["Lúthien Tinúviel","Tochter König Thingols und der Maia Melian; sang Morgoth in den Schlaf, raubte mit Beren einen Silmaril aus seiner Krone und wählte aus Liebe die Sterblichkeit","Liebe, die stärker ist als der Tod; ihr Lied wird in Bruchtal noch gesungen"],
+    ["Thingol und Melian","König und Königin von Doriath; Melians Gürtel aus Zauber verbarg das Reich vor jedem Feind","Vorbild aller verborgenen Elbenreiche – Lórien und das Waldlandreich"],
+    ["Eärendil der Seefahrer","segelte mit dem Silmaril über das Meer und erwirkte die Hilfe der Valar gegen Morgoth; zieht seither als Stern über den Himmel","Gruß an den Abendstern; Zeichen der Hoffnung: »Eärendils Licht«"],
+    ["Gil-galad","letzter Hochkönig der Noldor in Mittelerde; schloss mit Elendil das Letzte Bündnis und fiel 3441 Z.Z. im Kampf gegen Sauron","Trauer und Stolz in Lindon; »das Lied von Gil-galad« kennen auch Menschen und Hobbits"],
+    ["Celebrimbor","Schmied von Eregion, schuf die Drei Ringe der Elben; Sauron folterte und tötete ihn","Eregions Ruinen erinnern an ihn – Kunst, die vom Feind missbraucht wurde"],
+    ["Glorfindel","erschlug beim Fall von Gondolin einen Balrog und fiel; heute lebt er in Bruchtal","lebende Legende: Elben senken die Stimme, wenn sein Name fällt"],
+    ["Círdan der Schiffbauer","Herr der Grauen Anfurten, der älteste Elb in Mittelerde; seine weißen Schiffe bringen die Elben in den Westen","»die Schiffe Círdans« – Abschied, Sehnsucht nach dem Meer"],
+    ["Turgon und Gondolin","König der verborgenen Stadt Gondolin, die Jahrhunderte unentdeckt blieb und durch Verrat fiel","Warnung vor Verrat; Gondolins Klingen (Orkrist, Glamdring) tragen noch heute Ruhm"]],w:[0.2, 0.46, 0.34]},
+
+  {page:"Legendäre Gestalten: Menschen"},
+  {p:"Die Edain des Ersten Zeitalters, die Könige von Númenor, Arnor und Gondor – und die Helden des Nordens. Waldläufer kennen diese Namen am besten.",i:true},
+  {t:[["Name","Wer – warum berühmt","Bedeutung & so erwähnen"],
+    ["Beren Erchamion (Einhand)","Sohn Barahirs; holte mit Lúthien einen Silmaril aus Morgoths Krone und verlor dabei die Hand","Mut ohne Hoffnung auf Lohn; Barahirs Ring hüten die Häuptlinge der Dúnedain bis heute"],
+    ["Húrin der Standhafte","deckte in der Schlacht der Ungezählten Tränen den Rückzug und rief bei jedem Hieb »Aurë entuluva! – Der Tag wird wiederkommen!«","Schlachtruf in aussichtsloser Lage"],
+    ["Túrin Turambar","Húrins Sohn, erschlug den Drachen Glaurung; vom Fluch Morgoths verfolgt, endete er durch eigene Hand","Warnung vor Stolz und Schicksal: »ein Geschick wie das Túrins«"],
+    ["Elros Tar-Minyatur","Bruder Elronds; wählte das Los der Menschen und wurde erster König von Númenor","Ahnherr der Könige; Dúnedain nennen sich »Elros' Erben«"],
+    ["Ar-Pharazôn der Goldene","letzter König von Númenor; ließ sich von Sauron verführen und segelte gegen den Westen – Númenor versank im Meer","Sinnbild des Hochmuts: »der Untergang« – man spricht leise davon"],
+    ["Elendil der Lange","führte die Getreuen aus dem Untergang, gründete Arnor und Gondor; fiel mit Gil-galad im Letzten Bündnis, sein Schwert Narsil zerbrach","Schlachtruf der Dúnedain: »Elendil!«; Schwur beim Stern Elendils"],
+    ["Isildur","schnitt Sauron mit der Klinge Narsils den Einen Ring von der Hand und behielt ihn; fiel bei den Schwertelfeldern, der Ring ging verloren","Schuld und Größe zugleich: »Isildurs Fluch«; die Häuptlinge der Dúnedain sind »Isildurs Erben«"],
+    ["Arvedui, der Letzte König","letzter König von Arthedain; das Reich fiel 1974 D.Z. an den Hexenkönig von Angmar, er ertrank in der Eisbucht von Forochel","Trauer der Waldläufer: »seit Arvedui gibt es keinen König im Norden«"],
+    ["Eorl der Junge","ritt 2510 D.Z. mit den Éothéod aus dem Norden, rettete Gondor auf dem Feld von Celebrant und erhielt das Land, das heute Rohan heißt","Gründer der Rohirrim; Pferdeschwur, Hornruf: »Eorlingas!«"],
+    ["Fram, Sohn Frumgars","Nordmann, erschlug den Drachen Scatha und verweigerte den Zwergen den Hort","Drachentöter-Stolz der Nordleute – und alter Groll der Zwerge"],
+    ["Girion, Herr von Thal","fiel 2770 D.Z., als Smaug Thal verbrannte; sein Erbe kam erst mit Bard zurück","Erinnerung an das alte Thal: »Girions Schuld ist bezahlt«"],
+    ["Bard der Bogenschütze","erschlug 2941 D.Z. Smaug mit dem Schwarzen Pfeil und baute Thal neu auf; heute König","lebende Legende der Bardinger: »beim Schwarzen Pfeil!«"]],w:[0.2, 0.46, 0.34]},
+
+  {page:"Legendäre Gestalten: Zwerge und Hobbits"},
+  {h:"Zwerge aus Durins Volk"},
+  {t:[["Name","Wer – warum berühmt","Bedeutung & so erwähnen"],
+    ["Mahal (Aulë)","der Schmied unter den Valar, der die Zwerge schuf","Schwur bei der Arbeit: »bei Mahals Hammer«"],
+    ["Durin der Unsterbliche","Ältester der Väter der Zwerge, erwachte am Berg Gundabad und gründete Khazad-dûm; sah im Spiegelsee eine Krone aus Sternen","Zwerge glauben, er kehre immer wieder; »Durins Tag« ist ihr Neujahr"],
+    ["Telchar von Nogrod","berühmtester Schmied der Zwerge im Ersten Zeitalter, schmiedete das Schwert Narsil","Lob höchster Handwerkskunst: »Telchars Werk«"],
+    ["Narvi","baute mit Celebrimbor das Westtor von Moria","Zeichen alter Freundschaft zwischen Zwergen und Elben"],
+    ["Durins Fluch (1980 D.Z.)","Durin VI. weckte in Moria den Balrog und fiel; das Zwergenreich wurde aufgegeben","Moria wird nur mit Furcht genannt – »Durins Fluch«"],
+    ["Thrór","König unter dem Berg; floh 2770 vor Smaug, wurde in Moria von Azog enthauptet","Auslöser des Kriegs der Zwerge und Orks: »Rache für Thrór!«"],
+    ["Azanulbizar (2799 D.Z.)","Schlacht vor dem Osttor Morias; Dáin Eisenfuß erschlug Azog, doch kein Zwerg betrat Moria","teuer erkaufter Sieg; die Toten wurden verbrannt – eine bittere Ehre"],
+    ["Thorin Eichenschild","schützte sich in Azanulbizar mit einem Eichenast; zog 2941 zum Erebor und fiel in der Schlacht der Fünf Heere","frischer Ruhm und frische Trauer; er ruht mit dem Arkenstein im Berg"],
+    ["Dáin II. Eisenfuß","Bezwinger Azogs, heute König unter dem Berg","lebender Held; Schlachtruf der Zwerge: »Baruk Khazâd! Khazâd ai-mênu!« – Äxte der Zwerge! Die Zwerge über euch!"]],w:[0.2, 0.46, 0.34]},
+  {h:"Hobbits"},
+  {t:[["Name","Wer – warum berühmt","Bedeutung & so erwähnen"],
+    ["Marcho und Blanco","Brüder aus Bree, die 1601 D.Z. mit Erlaubnis des Königs das Auenland besiedelten","Gründer – damit beginnt die Auenland-Zeitrechnung"],
+    ["Bandobras Tuk, der Bullenbrüller","ritt in der Schlacht der Grünen Felder (2747 D.Z.) und schlug dem Orkhäuptling Golfimbul den Kopf ab, der in ein Kaninchenloch flog","Lieblingsgeschichte im Wirtshaus; Beweis, dass auch Hobbits kämpfen"],
+    ["Der Alte Tuk (Gerontius)","wurde 130 Jahre alt; bekam von Gandalf Feuerwerk und Zauberknöpfe","Tuks haben »Feenblut«: Abenteuerlust gilt im Auenland als Familienschwäche"],
+    ["Der Lange Winter (2911 D.Z.)","Weiße Wölfe überquerten den gefrorenen Brandywein; Bockland blies sein Horn: »Erwacht! Gefahr! Feuer! Feinde!«","Hornruf in höchster Not"],
+    ["Bilbo Beutlin","zog mit Thorin zum Erebor und kam mit Gold zurück – lebt noch in Beutelsend","»der verrückte Beutlin«: halb bewundert, halb belächelt"]],w:[0.2, 0.46, 0.34]},
+
+  {page:"Verzeichnis legendärer Gestalten"},
+  {p:"Alle Namen auf einen Blick – mit Volk und Stichwort. Z.Z. = Zweites Zeitalter, D.Z. = Drittes Zeitalter.",i:true},
+  {t:[["Name","Volk","Stichwort"],["Ar-Pharazôn","Númenor","Untergang Númenors"],["Arvedui","Arnor","letzter König im Norden"],["Aulë, Mahal","Valar","Schmied, Schöpfer der Zwerge"],["Azanulbizar","Zwerge","Schlacht vor Moria 2799"],["Bandobras Tuk","Hobbits","Grüne Felder, Golfimbul"],["Bard","Bardinger","Drachentöter, König von Thal"],["Beren","Edain","Silmaril, Barahirs Ring"],["Bilbo Beutlin","Hobbits","Erebor-Fahrt, lebt noch"],["Celebrimbor","Elben","Drei Ringe, Eregion"],["Círdan","Elben","Graue Anfurten, Schiffe"],["Dáin Eisenfuß","Zwerge","König unter dem Berg"],["Durin","Zwerge","Vater der Zwerge, Durins Tag"],["Durins Fluch","Zwerge","Balrog, Moria 1980"],["Eärendil","Elben, Menschen","Stern der Hoffnung"],["Elendil","Dúnedain","»Elendil!«, Narsil"],["Elros","Númenor","erster König"],["Eorl","Rohirrim","Feld von Celebrant"],["Eru Ilúvatar","Mächte","der Eine, Schöpfer"],["Estë","Valar","Heilung"],["Fëanor","Elben","Silmaril, verhängnisvoller Eid"],["Fingolfin","Elben","Zweikampf mit Morgoth"],["Fram","Nordleute","Scatha, Zwergengroll"],["Gil-galad","Elben","Letztes Bündnis"],["Girion","Thal","fiel gegen Smaug"],["Glorfindel","Elben","Balrog-Töter, Bruchtal"],["Húrin","Edain","»Der Tag wird wiederkommen!«"],["Irmo","Valar","Träume"],["Isildur","Dúnedain","nahm den Einen Ring"],["Langer Winter","Hobbits","Hornruf von Bockland"],["Lúthien","Elben","Silmaril, Liebe über den Tod"],["Mandos","Valar","Tote, Schicksal, Fluch der Noldor"],["Manwë","Valar","König, Winde, Adler"],["Marcho und Blanco","Hobbits","Gründer des Auenlands"],["Melkor, Morgoth","gefallener Vala","der Schwarze Feind"],["Narvi","Zwerge","Westtor von Moria"],["Nienna","Valar","Trauer und Mitleid"],["Oromë, Béma","Valar","Jäger, Pferde"],["Telchar","Zwerge","Schmied von Narsil"],["Thingol und Melian","Elben","Doriath, verborgenes Reich"],["Thorin Eichenschild","Zwerge","Erebor, Fünf Heere"],["Thrór","Zwerge","von Azog erschlagen"],["Tuk, der Alte","Hobbits","130 Jahre, Feenblut"],["Tulkas","Valar","Stärke, Kampf"],["Turgon","Elben","Gondolin, Verrat"],["Túrin","Edain","Drachentöter, Fluch"],["Ulmo","Valar","Herr der Wasser"],["Vairë","Valar","Weberin der Geschichte"],["Vána und Nessa","Valar","Blumen, Tanz"],["Varda, Elbereth","Valar","Sterne, Anrufung in Not"],["Yavanna","Valar","alles, was wächst"]],w:[0.32,0.22,0.46]},
+
+  {page:"Chronik I: Das Zweite Zeitalter"},
+  {p:"Die Jahre nach dem Ende des Ersten Zeitalters, mit Blick auf Eriador. Z.Z. = Zweites Zeitalter. Rechts: was die Helden heute noch davon finden können.",i:true},
+  {t:[["Jahr","Ereignis","Was heute davon zeugt"],["1","Gil-galad gründet Lindon und Círdan die Grauen Anfurten.","die Anfurten und Lindon westlich der Blauen Berge"],["um 40","Viele Zwerge verlassen ihre alten Städte in den Blauen Bergen und ziehen nach Moria.","verlassene Zwergenhallen in den Ered Luin"],["32","Die Edain segeln nach Númenor; Elros wird erster König.",""],["600","Die ersten Schiffe der Númenórer erreichen Mittelerde.",""],["750","Noldor unter Celebrimbor gründen Eregion mit der Stadt Ost-in-Edhil; Freundschaft mit Moria.","Ruinen in Hulsten, das Westtor von Moria"],["um 800","Númenórer gründen den Hafen Vinyalondë (später Lond Daer) an der Mündung der Gwathló und roden für ihre Werften die Wälder von Minhiriath und Enedwaith.","kahles Land im Süden Eriadors, Ruinen von Lond Daer"],["1000","Sauron lässt sich in Mordor nieder und beginnt Barad-dûr.",""],["1200","Sauron kommt als Annatar zu den Elben; Gil-galad und Elrond trauen ihm nicht, Eregion schon.",""],["um 1590","In Eregion werden die Drei Ringe vollendet.",""],["um 1600","Sauron schmiedet im Schicksalsberg den Einen Ring. Celebrimbor durchschaut ihn.",""],["1695–1697","Saurons Heere fallen in Eriador ein. Eregion wird verwüstet, Celebrimbor getötet, die Tore Morias werden geschlossen. Elrond gründet mit den Überlebenden Bruchtal.","Bruchtal; Eregion bleibt menschenleer"],["1699–1701","Sauron überrennt Eriador. Eine Flotte aus Númenor und Gil-galad vertreiben ihn; lange Zeit Frieden im Westen.","Hügelgräber und alte Wälle aus dieser Zeit"],["2251","Die Ringgeister erscheinen zum ersten Mal.",""],["3262","Ar-Pharazôn führt Sauron als Gefangenen nach Númenor, wo dieser den König verdirbt.",""],["3319","Der Untergang: Númenor versinkt im Meer. Elendil und seine Söhne entkommen mit neun Schiffen.",""],["3320","Elendil gründet Arnor mit der Hauptstadt Annúminas am Abendrotsee, seine Söhne Gondor. Die Palantíri werden verteilt.","Annúminas, Amon Sûl, die Turmberge"],["3430–3441","Das Letzte Bündnis von Elben und Menschen sammelt sich in Bruchtal und zieht nach Mordor. Sauron wird gestürzt, Gil-galad und Elendil fallen, Isildur nimmt den Einen Ring.","Narsils Bruchstücke liegen in Bruchtal"]],w:[0.13, 0.55, 0.32]},
+
+  {page:"Chronik II: Das Dritte Zeitalter bis 1975"},
+  {p:"Aufstieg und Fall des Nordkönigreichs Arnor. D.Z. = Drittes Zeitalter.",i:true},
+  {t:[["Jahr","Ereignis","Was heute davon zeugt"],["2","Isildur fällt bei den Schwertelfeldern, der Ring geht im Anduin verloren. Sein Sohn Valandil wird König von Arnor.",""],["861","Arnor zerfällt in drei Reiche: Arthedain (Fornost), Cardolan und Rhudaur. Annúminas verfällt; Streit um Amon Sûl und seinen Palantír.","Annúminas verlassen"],["um 1000","Die Istari, unter ihnen Gandalf und Saruman, kommen nach Mittelerde.",""],["1050","Ein Schatten fällt auf den Grünwald, der nun Düsterwald heißt. Die Harfüße wandern nach Eriador.",""],["1150–1300","Die Falbhäute und Starren folgen. Viele Hobbits siedeln in und um Bree.","Bree, Archet, Stock"],["1300","Der Herr der Nazgûl gründet das Hexenreich Angmar im Norden des Nebelgebirges.","Carn Dûm, Ruinen in den Ettenöden"],["1356","König Argeleb I. von Arthedain fällt im Kampf gegen Rhudaur, das Angmar dient. Arthedain befestigt die Wetterberge.","Wälle und Türme der Wetterberge"],["1409","Angmar überrennt Rhudaur und Cardolan. Der Turm auf Amon Sûl wird niedergebrannt, der Palantír nach Fornost gerettet. Die letzten Dúnedain Cardolans halten sich in den Hügelgräberhöhen.","die Wetterspitze, Burgruinen in den Trollhöhen"],["1601","Die Hobbits Marcho und Blanco besiedeln mit Erlaubnis des Königs das Auenland.","das Auenland"],["1636","Die Große Pest wütet; Minhiriath und Cardolan entvölkern sich. Böse Geister dringen in die Hügelgräber ein.","Grabunholde in den Hügelgräberhöhen; das leere Minhiriath"],["1974","Der Hexenkönig erobert Fornost. Das Nordkönigreich endet.","Fornost, der Totendeich"],["1975","König Arvedui ertrinkt in der Eisbucht von Forochel, die Palantíri des Nordens versinken mit ihm. Bei Fornost schlagen Gondor, Lindon und Glorfindel Angmar vernichtend; der Hexenkönig flieht.","Schlachtfelder vor Fornost"]],w:[0.13, 0.55, 0.32]},
+
+  {page:"Chronik III: Von 1976 bis 2965"},
+  {p:"Die Zeit der Waldläufer und das Vergessen. Die meisten Bewohner Eriadors wissen von all dem nur noch Bruchstücke.",i:true},
+  {t:[["Jahr","Ereignis","Was heute davon zeugt"],["1976","Aranarth nennt sich Häuptling der Dúnedain; die Erbstücke der Könige kommen nach Bruchtal. Von nun an wachen die Waldläufer verborgen über Eriador.","die Waldläufer des Nordens"],["1979","Bucca vom Bruch wird erster Thain des Auenlands.",""],["1980","In Moria wird der Balrog geweckt (Durins Fluch). Die Zwerge fliehen.",""],["2050–2063","In Gondor endet die Reihe der Könige. Gandalf geht nach Dol Guldur, Sauron weicht aus: der Wachsame Frieden beginnt.",""],["2340","Die Altbocks besiedeln Bockland; das Brandyschloss wird gegraben.","Bockland und die Hecke"],["2460–2463","Sauron kehrt nach Dol Guldur zurück. Der Weiße Rat wird gebildet. Sméagol ermordet Déagol und nimmt den Ring.",""],["2510","Eorl der Junge reitet zum Feld von Celebrant; die Rohirrim erhalten Calenardhon.",""],["2740–2747","Orks fallen erneut in Eriador ein. Bandobras Tuk schlägt sie in der Schlacht der Grünen Felder.","Lieder im Nordviertel"],["2758–2759","Der Lange Winter: Hunger und Not in Eriador und im Auenland. Saruman bezieht Isengart.",""],["2770","Smaug vertreibt die Zwerge vom Erebor und zerstört Thal.",""],["2793–2799","Krieg der Zwerge und Orks; Schlacht von Azanulbizar. Danach ziehen Thráin II. und Thorin ins Exil, zuletzt in die Blauen Berge.","Zwergenhallen der Ered Luin, Zwerge auf der Oststraße"],["2850","Gandalf dringt in Dol Guldur ein, findet Saurons Spur und den sterbenden Thráin.",""],["2911","Der Grausame Winter: Der Brandywein friert zu, weiße Wölfe dringen bis ins Auenland vor.",""],["2912","Große Fluten verwüsten Enedwaith und Minhiriath. Tharbad wird zerstört und verlassen.","Ruinen von Tharbad, die verfallene Brücke"],["2941","Thorins Gemeinschaft mit Bilbo. Bilbo findet einen Ring. Der Weiße Rat vertreibt Sauron aus Dol Guldur. Smaug fällt, Thorin stirbt in der Schlacht der Fünf Heere.","Bilbo in Beutelsend"],["2944","Bard baut Thal wieder auf.",""],["2951","Sauron gibt sich in Mordor offen zu erkennen und beginnt Barad-dûr neu zu bauen.",""],["2953","Letzte Versammlung des Weißen Rats. Saruman nimmt Isengart für sich.",""],["2965","Die Geschichten von »Der Eine Ring« beginnen. Gerüchte von Unruhe kommen in den Westen.","eure Gemeinschaft"]],w:[0.13, 0.55, 0.32]},
+
+  {page:"Ruinen Eriadors und ihre Herkunft"},
+  {t:[["Ort","Herkunft","Heute"],["Annúminas (Abendrotsee)","Hauptstadt Elendils, Sitz der Könige von Arnor","verlassen seit dem Zerfall Arnors; Gras auf den Stufen"],["Fornost Erain, »Totendeich«","Königsstadt von Arthedain auf den Nordhöhen","seit 1974 D.Z. eine Ruine, von Menschen gemieden"],["Amon Sûl, die Wetterspitze","Wachturm mit dem größten Palantír des Nordens","1409 D.Z. niedergebrannt; ein Steinring auf dem Gipfel"],["Ost-in-Edhil, Eregion (Hulsten)","Stadt der Elbenschmiede","1697 Z.Z. zerstört; Stechpalmen und gestürzte Säulen"],["Hügelgräberhöhen (Tyrn Gorthad)","Grabstätten der Edain und Fürsten Cardolans","seit 1636 D.Z. von Grabunholden heimgesucht"],["Lond Daer","Hafen der Númenórer an der Gwathló-Mündung","verlassen; Kaimauern im Schlick"],["Tharbad","Brückenstadt am Grünweg, von Arnor und Gondor gemeinsam bewacht","2912 D.Z. von Fluten zerstört und verlassen"],["Grünweg (Nord-Süd-Straße)","Königsstraße von Fornost über Bree nach Tharbad und Gondor","überwachsen, kaum jemand reist noch nach Süden"],["Brandyweinbrücke (Steinbogenbrücke)","Brücke des Königs über den Baranduin, von Arnor erbaut","die Hobbits halten sie instand"],["Burgen der Trollhöhen","Festungen von Rhudaur","Trollen und Räubern überlassen"],["Carn Dûm","Festung des Hexenkönigs in Angmar","leer seit 1975 D.Z. – angeblich"]],w:[0.26,0.38,0.36]},
+  {p:"Tipp: Ein Ortskundiger erzählt nur, was man sich in der Gegend erzählt – meist halb falsch. Wer WISSEN würfelt oder in Bruchtal fragt, erfährt mehr.",i:true}
 ];
 function buildGMSheet(PDFLib, fontkit, F, OPT){ return buildPagedSheet(PDFLib, fontkit, F, GM_CONTENT, "SPIELLEITER-ÜBERSICHT", "Der Eine Ring – Spielleiter-Übersicht"); }
 if(typeof module!=="undefined") module.exports = {buildGMSheet, GM_CONTENT};
@@ -2240,6 +2315,7 @@ function xpSpent(){
 function favSet(){
   const s=new Set(); if(S.cultFav)s.add(S.cultFav); S.callFav.forEach(x=>s.add(x));
   allVirtues().forEach(v=>{ if(v.id==="koennen") (v.skills||[]).forEach(x=>s.add(x)); });
+  if(window.HS_FAV_EXTRA) HS_FAV_EXTRA().forEach(x=>s.add(x));
   return s;
 }
 function weaponAllowed(w){
@@ -2292,7 +2368,7 @@ function derived(){
   vs.forEach(v=>{ if(v.id==="tuechtigkeit"&&v.sg) sg[v.sg]--; });
   return {
     aus:a.kraft+c.der.aus+2*has("zaehigkeit")+(+(PG().ausBonus||0)),
-    hof:a.mut+c.der.hof+2*has("selbstvertrauen")+(+(PG().hofBonus||0)),
+    hof:a.mut+c.der.hof+2*has("selbstvertrauen")+(+(PG().hofBonus||0))+(window.HS_HOF_EXTRA?HS_HOF_EXTRA():0),
     par:a.verstand+c.der.par+has("gewandtheit"),
     sg
   };
@@ -3086,6 +3162,13 @@ function snap(session){
     w:g.weapons.map(w=>[w.n,w.p,w.dmg,String(w.inj),(w.mods||[]).join(", ")]),tr:allTraits(),
     cur:s?{aus:s.aus,hof:s.hof,sch:s.schatten||0,nar:s.male||0,er:s.fatigue||0,wu:s.wounded?1:0,wd:s.woundDays??null,fp:s.fp??null,fpMax:s.fpMax??null}:null};
 }
+/* Übergabe: Held als Grunddaten (ohne Chronik) + aktueller Stand; die Spielleiter-App rechnet die Werte selbst aus und kann so auch den Charakterbogen erstellen */
+function payload(session){
+  const bl=typeof blank==="function"?blank():{}, d={};
+  for(const k in S){ if(k==="chron"||k==="chronSess") continue; if(JSON.stringify(S[k])!==JSON.stringify(bl[k])) d[k]=S[k]; }
+  const s=session||null;
+  return {S:d,session:s?{aus:s.aus,hof:s.hof,schatten:s.schatten||0,male:s.male||0,fatigue:s.fatigue||0,wounded:!!s.wounded,woundDays:s.woundDays??null,fp:s.fp??null,fpMax:s.fpMax??null}:null};
+}
 /* QR als SVG (qrcode-generator) */
 function qrSVG(text){
   if(typeof qrcode==="undefined") return "";
@@ -3094,10 +3177,10 @@ function qrSVG(text){
   for(let r=0;r<n;r++) for(let c=0;c<n;c++) if(q.isDark(r,c)) p+=`M${c+m} ${r+m}h1v1h-1z`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n+2*m} ${n+2*m}" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/><path d="${p}" fill="#000"/></svg>`;
 }
-window.HS_SHARE={pack,unpack,snap,qrSVG};
+window.HS_SHARE={pack,unpack,snap,payload,qrSVG};
 })();
 </script>
-<script>window.HS_STRIDER_FLOW=1;</script>
+<script>window.HS_STRIDER_FLOW=1;window.HS_MORIA=1;</script>
 <script>/* Heldenschmiede II – Würfeltisch. Wird nach dem Hauptskript geladen und klinkt sich in render() ein. */
 (function(){
 const DCSS = `
@@ -3459,8 +3542,8 @@ function toggleSaveMenu(btn){
 }
 async function openGmShare(){
   if(!C()||!derived()){ toast("Der Held ist noch nicht fertig"); return; }
-  const H=window.HS_SHARE; const snap=H.snap(lsGet(key()));
-  const code=await H.pack(snap);
+  const H=window.HS_SHARE; const sess=lsGet(key()); const snap=H.snap(sess);
+  const code=await H.pack(H.payload(sess));
   const hosted=/^https?:/.test(location.protocol)&&!/claude/.test(location.hostname);
   const link=hosted?new URL("spielleiter.html#held="+code,location.href).href:null;
   const ov=document.createElement("div"); ov.className="hs-ov";
@@ -3755,6 +3838,12 @@ function bindPanel(P){
 function bindScene(P){
   const q=(sel,fn)=>P.querySelectorAll(sel).forEach(b=>b.onclick=ev=>{ev.stopPropagation();fn(b);});
   const S2=()=>SC();
+  // Rückgängig im Solo-Kampf: Stand vor jedem Schritt merken, der Gegner oder Held verändert
+  if(!P._hsUndo){ P._hsUndo=true; const UL={fpw:"Schutzwurf",fheavy:"Schwerer Treffer",fprot:"Schutzwurf",fdmg:"Schaden",fatk:"Gegnerangriff",snext:"Nächste Runde",srueck:"Rückschlag",frev:"Zurückgeholt"};
+    P.addEventListener("click",e=>{ const t=e.target.closest&&e.target.closest("[data-fpw],[data-fheavy],[data-fprot],[data-fdmg],[data-fatk],[data-snext],[data-srueck],[data-frev]"); if(!t||!P.contains(t)) return;
+      const k=Object.keys(UL).find(x=>t.dataset[x]!==undefined); DT.fundo=DT.fundo||[]; DT.fundo.push({s:JSON.stringify(sess()),l:UL[k]||"letzter Schritt"}); if(DT.fundo.length>25) DT.fundo.shift(); },true); }
+  q("[data-sundo]",()=>{ const u=(DT.fundo||[]).pop(); if(!u) return; saveSess(JSON.parse(u.s)); DT.foeRes=null; DT.last=null; DT.cfg=newMods(freeCfg()); toast("Rückgängig: "+u.l); paint(); });
+  q("[data-frev]",b=>{ const s=S2(), f=s.sc.foes[+b.dataset.frev]; if(!f) return; if(f.macht<=0) f.macht=1; if(f.aus<=0) f.aus=1; s.sc.slain=(s.sc.slain||[]).filter(n=>n!==f.n); saveSess(s); toast(f.n+" ist wieder im Kampf"); paint(); });
   q("[data-msug]",b=>{ if(b.dataset.msug==="1"){const m=MILESTONES[DT.suggest]; DT.suggest=null; addXP(m[1],m[2],"Meilenstein: "+m[0]);} else {DT.suggest=null;} paint(); });
   q("[data-sst]",b=>{const s=S2(); s.sc.stance=b.dataset.sst; saveSess(s); if(DT.cfg&&DT.cfg.kind==="attack") DT.cfg.stance=s.sc.stance; paint();});
   q("[data-satk]",b=>{const s=S2(); const cf=attackCfg(+b.dataset.satk); cf.stance=s.sc.stance; if(solo()){const f=s.sc.foes[s.sc.target]; if(f) DT.enemyPar=f.par;} sceneTool(cf,"attack");});
@@ -4045,7 +4134,7 @@ function foeUp(f){ return f.aus>0&&f.macht>0; }
 function otherSel(id){ return `<select class="dt-sel" data-other="${id}" style="max-width:150px"><option value="">andere …</option>${ALLSKILLS.map(x=>`<option>${x}</option>`).join("")}</select>`; }
 function paintSoloFight(c){
   const st=STANCES[c.stance]; let h="";
-  h+=`<div class="fx-round"><b>Runde ${c.round}</b><button class="dt-btn" style="margin:0" data-snext="1">Nächste Runde →</button></div>`;
+  h+=`<div class="fx-round"><b>Runde ${c.round}</b>${(DT.fundo||[]).length?`<button class="dt-btn ghost" style="margin:0 6px 0 auto" data-sundo="1" title="Den letzten Kampfschritt zurücknehmen">↶ Rückgängig: ${DT.fundo[DT.fundo.length-1].l}</button>`:""}<button class="dt-btn" style="margin:0" data-snext="1">Nächste Runde →</button></div>`;
   h+=`<div class="dt-row"><span class="k">Deine Haltung</span>${Object.keys(STANCES).map(k=>`<span class="dt-chip ${c.stance===k?"on":""}" data-sst="${k}">${STANCES[k].n}</span>`).join("")}</div>
   <p class="dt-hint" style="margin-top:-2px">${{offensiv:"Deine Angriffe (1W) – Angriffe gegen dich aber auch (1W).",bereit:"Keine Änderung.",defensiv:"Angriffe gegen dich −1W; deine Angriffe −1W je Gegner im Gefecht.",hinten:"Nur Fernkampf – und nur von Fernkampf angreifbar."}[c.stance]}</p>`;
   // Gegner
@@ -4053,7 +4142,7 @@ function paintSoloFight(c){
   if(!c.foes.length) h+=`<p class="dt-hint">Noch keine Gegner – unten auswählen und hinzufügen.</p>`;
   c.foes.forEach((f,i)=>{ const up=foeUp(f), max=f.ausMax||f.aus;
     h+=`<div class="foe ${c.target===i?"on":""} ${up?"":"down"}">
-      <div class="foe-h" data-ftg="${i}"><span class="foe-tg">${c.target===i?"◉":"○"}</span><b>${f.n}</b>${up?"":' <span class="tagx">besiegt</span>'}<span class="foe-st">Parade +${f.par} · Rüstung ${f.arm}W · Macht ${f.macht}</span></div>
+      <div class="foe-h" data-ftg="${i}"><span class="foe-tg">${c.target===i?"◉":"○"}</span><b>${f.n}</b>${up?"":` <span class="tagx">besiegt</span> <span class="dt-chip" style="padding:1px 8px;font-size:12px" data-frev="${i}" title="Zurück in den Kampf – z. B. bei Untoten oder einem Fehlklick">zurückholen</span>`}<span class="foe-st">Parade +${f.par} · Rüstung ${f.arm}W · Macht ${f.macht}</span></div>
       <div class="foe-bar"><span style="width:${Math.max(0,Math.min(100,100*f.aus/max))}%"></span></div>
       <div class="dt-row" style="margin:4px 0 0"><span class="k" style="min-width:auto">Ausdauer</span>${stepper("fa"+i,f.aus)}<span class="dt-hint" style="margin:0">von ${max}</span><span class="k" style="min-width:auto;margin-left:6px">Hass/Entschl.</span>${stepper("fh"+i,f.he)}</div>
       <details ${c.det&&c.det[i]?"open":""} data-fdet="${i}"><summary class="dt-hint" style="margin:4px 0 0">Waffen & Fähigkeiten</summary>
@@ -4576,6 +4665,887 @@ HS_DICE.flowRoute=function(n,route){ if(SC().sc.scene!=="reise") setScene("reise
 HS_DICE.flowOn=ON;
 })();
 
+/* Heldenschmiede – Moria-Modus (Stufe 1: Gruppe, Verbündete, Unternehmung). Nur Streicher-App.
+   Läuft innerhalb des Würfeltisch-Skripts (dice.js) und nutzt dessen Sitzung (Hoffnung, Schatten, Saurons Blick, Jagdschwelle).
+   Regelmechanik und Zahlen nach „Moria – Durch die Tore Durins“, Solo-Spiel. Tabelleninhalte (Gaben, Eigenarten, Ziele)
+   trägt man selbst aus dem Buch ein – die App würfelt das Feld aus und zeigt den eigenen Eintrag. */
+(function(){
+"use strict";
+if(!window.HS_MORIA) return;
+const st=document.createElement("style");
+st.textContent=`#mo{position:fixed;inset:0;z-index:91;background:#2a241ccc;display:flex;align-items:center;justify-content:center;padding:14px}
+#mo .ph-box{max-width:780px}
+.mo-sec{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0;background:#fff}
+.mo-sec h4{margin:0 0 6px;font:700 14px Cinzel,serif;color:var(--red)}
+.mo-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.mo-v{border:1px solid var(--line);border-radius:8px;text-align:center;padding:5px 2px;background:var(--paper)}
+.mo-v b{display:block;font:700 22px Cinzel,serif}
+.mo-v small{font:600 10.5px Cinzel,serif;letter-spacing:.02em;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mo-v small .s{display:none}
+@media(max-width:520px){.mo-v small .l{display:none}.mo-v small .s{display:inline}.mo-v b{font-size:19px}.mo-v{padding:4px 1px}}
+.mo-v.fok{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.mo-v.click{cursor:pointer}
+.mo-ally{border:1px solid var(--line);border-radius:9px;padding:6px 8px;margin:6px 0;background:#fff}
+.mo-ally.dead{opacity:.55;background:#f3eee6}
+.mo-ally .top{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.mo-ally input.dt-in{margin:0}
+.mo-lad{display:flex;gap:3px;flex-wrap:wrap;margin:4px 0}
+.mo-lad span{border:1px solid var(--line);border-radius:6px;padding:2px 7px;font-size:13px;cursor:pointer;background:#fff}
+.mo-lad span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mo-lad span.bad.on{background:var(--red);border-color:var(--red)}
+.mo-lad em{font-style:normal;font:600 11px Cinzel,serif;color:var(--muted);align-self:center;min-width:76px}
+.mo-ck{display:inline-flex;align-items:center;gap:5px;font-size:14px;margin-right:10px;cursor:pointer}
+.mo-ck input{width:16px;height:16px;margin:0}
+.mo-small{font-size:13px;color:var(--muted)}
+.mo-pick{display:flex;flex-wrap:wrap;gap:5px}
+.mo-tab td{border-bottom:1px dotted var(--line);padding:2px 4px;font-size:13px;vertical-align:top}
+.mo-tab td:first-child{width:46px;font:600 12px Cinzel,serif;color:var(--muted)}
+.mo-tab input{width:100%;border:1px solid transparent;background:transparent;font:14px "EB Garamond",serif;padding:2px}
+.mo-tab input:focus{border-color:var(--line);background:#fff}
+.mo-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fffdf7;border:1px solid var(--gold);border-radius:9px;padding:6px 10px;margin:6px 0;font-size:14px}
+.mo-bar b{font:700 16px Cinzel,serif}
+@media(max-width:520px){.mo-lad em{min-width:100%;margin-bottom:-1px}.mo-lad span{padding:1px 6px;font-size:12.5px}.mo-ally .top .dt-in{max-width:120px!important}}
+.mo-sum td{padding:2px 6px;font-size:14px}.mo-sum td:last-child{text-align:right;font-weight:600}
+body.moria{--paper:#e2e6ea;--card:#eef1f4;--ink:#1c242c;--line:#9aa7b3;--muted:#56626e;--gold:#5e85a3;--red:#8a3340;background:#0f1419}
+body.moria #jr{background:#0f1419}
+body.moria #jr .jtop{background:linear-gradient(180deg,#24303a,#141a20)}
+body.moria #jr .jbar button{background:#24303a}
+body.moria #jr .jev{background:#d9e1e866}
+body.moria #jr .page{background:#e6eaee;background-image:radial-gradient(ellipse at 20% 0%,#f6f8fa 0,transparent 60%),radial-gradient(ellipse at 100% 100%,#cdd5dc 0,transparent 55%)}
+body.moria #jr .jbar{background:linear-gradient(0deg,#0f1419 70%,#0f141900)}
+body.moria #jr .jnav{color:#93a2b0}
+body.moria .fr{background:#dfe5ea;border-color:#9aa7b3;color:#5a2630}
+#mo{background:#05080bd9}
+#mo .ph-box{background:#161d24;color:#d3dbe2;border-color:#4b6880}
+#mo .ph-head h3{color:#a8c8de}
+#mo .ph-tabs,#mo .ph-foot{border-color:#2d3944}
+#mo .mo-sec,#mo .mo-ally,#mo .sf-s{background:#1e2830;border-color:#33414d;color:#d3dbe2}
+#mo .mo-ally.dead{background:#171e24}
+#mo .sf-s.on{background:#21303b;border-color:#5e85a3;box-shadow:0 0 0 1px #5e85a3 inset}
+#mo .mo-sec h4,#mo h4{color:#a8c8de}
+#mo .mo-small,#mo .dt-hint,#mo .sf-h small,#mo .mo-lad em,#mo .mo-v small{color:#93a2b0}
+#mo .sf-h,#mo .k,#mo .mo-tab td,#mo b{color:#dde4ea}
+#mo .dt-chip,#mo .dt-btn,#mo .mo-lad span,#mo .dt-in,#mo .mo-tab input,#mo .dt-step,#mo .dt-step b,#mo .dt-step button,#mo .dt-tab{background:#27333e;color:#d3dbe2;border-color:#45586a}
+#mo .dt-chip.on,#mo .mo-lad span.on{background:#5e85a3;color:#0d1317;border-color:#5e85a3}
+#mo .dt-chip.on b{color:#0d1317}
+#mo .mo-lad span.bad.on{background:#a23a4a;border-color:#a23a4a;color:#fff}
+#mo .dt-tab.on{background:#8a3340;color:#fff;border-color:#8a3340}
+#mo .sf-go,#mo .dt-go{background:#8a3340!important;border-color:#8a3340!important;color:#fff!important}
+#mo .mo-v{background:#25313b;border-color:#3c4b58}
+#mo .mo-v b{color:#e6ecf1}
+#mo .mo-v.fok{border-color:#a8c8de;box-shadow:0 0 0 1px #a8c8de inset}
+#mo .mo-bar{background:#1b2832;border-color:#5e85a3;color:#d3dbe2}
+#mo .dt-res{background:#151c22;border-color:#33414d}
+#mo .dt-d{background:#e7ecf0;color:#1c242c;border-color:#9aa7b3}
+#mo .hs-after,#mo .dt-verdict{color:#dde4ea}
+#mo .dt-verdict.ok{color:#8fcf8a}#mo .dt-verdict.no{color:#e58b95}
+#mo .dt-x{color:#d3dbe2}
+#mo .sf-warn{background:#3a2228;color:#f0d6da;border-color:#a23a4a}
+#mo .sf-h .n{background:#27333e;border-color:#5e85a3;color:#d3dbe2}
+#mo .sf-s.on .sf-h .n{background:#5e85a3;color:#0d1317}
+#mo input[type=checkbox]{accent-color:#5e85a3}
+#mo .dt-hr{border-color:#2d3944}`;
+document.head.appendChild(st);
+
+/* ---------- Regeldaten ---------- */
+const VER=[["kompetenz","Kompetenz"],["manoevrieren","Manövrieren"],["zusammenhalt","Zusammenhalt"],["wachsamkeit","Wachsamkeit"],["krieg","Krieg"]];
+const VN=Object.fromEntries(VER);
+const VS={kompetenz:"Komp.",manoevrieren:"Manöv.",zusammenhalt:"Zus.halt",wachsamkeit:"Wachs.",krieg:"Krieg"};
+const VL=(k,n)=>`<span class="l">${n}</span><span class="s">${VS[k]}</span>`;
+const BERUF={
+  rueck:{n:"Rückeroberer",f:"kompetenz",sk:["Handwerk","Wissen","Untersuchen"],sp:"Drachenkrankheit"},
+  pfad:{n:"Pfadfinder",f:"manoevrieren",sk:["Athletik","Erkunden","Reisen"],sp:"Verlockung der Geheimnisse"},
+  banner:{n:"Bannerträger",f:"zusammenhalt",sk:["Ermutigen","Überreden","Musizieren"],sp:"Versuchung der Macht"},
+  waechter:{n:"Wächter",f:"wachsamkeit",sk:["Wahrnehmung","Heilen","Verständnis"],sp:"Pfad der Verzweiflung"},
+  vorhut:{n:"Vorhut",f:"krieg",sk:["Beeindrucken","Kriegskunst","Heimlichkeit"],sp:"Fluch der Rache"}
+};
+const INJA=["","Flüchtige","Leichte","Ernste","Üble","Dauerhafte"];
+const INJ=["–","Flüchtig","Leicht","Ernst","Übel","Dauerhaft"];
+const ERS=["–","Ermüdet","Geschwächt","Entkräftet","Zusammengebr."];
+const SIZE=n=>n<=0?null:n<=4?{k:"klein",n:"Klein (1–4)",mod:{krieg:-1,manoevrieren:1},sb:0}:n<=8?{k:"mittel",n:"Mittel (5–8)",mod:{},sb:2}:{k:"gross",n:"Groß (9–12)",mod:{krieg:1,manoevrieren:-1},sb:4};
+const GEAR={leicht:{n:"Leichtes Gepäck",mod:{krieg:-1},b:"Leicht"},geruestet:{n:"Gerüstet",mod:{},b:"Mittel"},krieg:{n:"Kriegsbereit",mod:{krieg:1},b:"Schwer"}};
+const SPEZ={keine:{n:"Keine",mod:{}},waechter:{n:"Wächter",mod:{wachsamkeit:1}},getreue:{n:"Getreue",mod:{zusammenhalt:1}},fach:{n:"Fachkundige",mod:{kompetenz:1}}};
+const BUERDE=["Leicht","Mittel","Schwer","Überlastet"];
+const REGION={"Grenzland":18,"Wildes Land":16,"Dunkles Land":14};
+const LASTRES={amazing:["… war ein erstaunlicher Erfolg",4],cond:["… war ein bedingter Erfolg",0],minor:["… war ein unwichtiger Fehlschlag",-2],crush:["… war ein vernichtender Fehlschlag",-4]};
+const PHASE={rush:["Überstürzt (Stunden)",2],short:["Kurz (Tage)",0],long:["Ausgedehnt (Wochen)",-2]};
+/* Zwergennamen aus der Völuspá (gemeinfrei) */
+const NAMES=["Austri","Vestri","Nordri","Sudri","Nídi","Nýr","Nýrád","Náli","Hepti","Víli","Hanar","Svíur","Frár","Hornbori","Fræg","Lóni","Aurvang","Jari","Draupnir","Dolgthrasir","Hár","Haugspori","Hlévang","Glói","Dúf","Andvari","Skirfir","Virfir","Skáfid","Ái","Yngvi","Fjalar","Frosti","Finn","Ginnar","Mjödvitnir","Litr","Vitr","Regin","Rádsvid","Althjóf","Nár","Thekk","Vigg","Veig","Nipping","Ónar","Ann"];
+/* Eigene Tabellen: Spalte nach Erfolgswürfel, Zeile nach Heldenwürfel (Auge, 1–10, Rune) */
+const TABS={
+  gabe:{n:"Gaben der Verbündeten",p:"S. 196–197",cols:["1–2","3–4","5–6"]},
+  eigen:{n:"Eigenarten",p:"S. 197–198",cols:["1–2","3–4","5–6"]},
+  ziel:{n:"Unternehmungsziele",p:"S. 199",cols:["1–3","4–6"]}
+};
+const ROWS=["Auge","1","2","3","4","5","6","7","8","9","10","Rune"];
+
+const strip=t=>String(t||"").replace(/<[^>]*>/g,"").replace(/\s+/g," ").trim();
+const jE=(ic,h,x)=>chron("moria","§"+ic+"|"+h+"|"+strip(x));
+const jS=(ic,x)=>chron("moria","·"+ic+"|"+strip(x));
+/* ---------- Zustand ---------- */
+const MK=()=>"hs2-moria-"+(S.name||"held");
+function MO(){ let m=lsGet(MK()); if(!m) m={grp:true,ber:null,berSk:[],bereit:4,allies:[],und:null,last:null,phase:null,first:true,heroFame:0,log:[]};
+  if(!m.allies) m.allies=[]; return m; }
+function save(m){ lsSet(MK(),m); markDirty(); }
+const TDEF={"gabe": {"0_0": "Goblin-Schlächter", "0_1": "Heiler", "0_2": "Koch", "0_3": "Steinseher", "0_4": "Scharfschütze", "0_5": "Mächtig", "0_6": "Herumtreiber", "0_7": "Erbe", "0_8": "Höflich", "0_9": "Wachsam", "0_10": "Flink", "0_11": "Musiker", "1_0": "Grimmiger Zorn", "1_1": "Eiserner Magen", "1_2": "Kundschafter", "1_3": "Künstler", "1_4": "Schmied", "1_5": "Kartograph", "1_6": "Bergsteiger", "1_7": "Unbeugsam", "1_8": "Fallenspezialist", "1_9": "Vogelfreund", "1_10": "Schildträger", "1_11": "Geborener Anführer", "2_0": "Schattenberührt", "2_1": "Wissensbewahrer", "2_2": "Schmeichler", "2_3": "Edelsteinsucher", "2_4": "Bestienflüsterer", "2_5": "Flammenhüter", "2_6": "Braumeister", "2_7": "Heiter", "2_8": "Quartiermeister", "2_9": "Grüner Daumen", "2_10": "Zeichendeuter", "2_11": "Kampferprobt"}, "eigen": {"0_0": "Hat immer ein Lied auf den Lippen", "0_1": "Zeigt grässliche Kampfnarben", "0_2": "Knielanger, geflochtener Bart", "0_3": "Kann überall einschlafen", "0_4": "Flucht gern und derb", "0_5": "Nippt ständig an einer Feldflasche", "0_6": "Ringe an allen Fingern", "0_7": "Denkt nur ans Essen", "0_8": "Bleibt lieber für sich", "0_9": "Raucht unentwegt Pfeife", "0_10": "Berüchtigter Scherzbold", "0_11": "Trägt eine Augenklappe", "1_0": "Hat wertvolle Gewürze und Kräuter", "1_1": "Führt die legendäre Waffe seiner Vorfahren", "1_2": "Schwerhörig", "1_3": "Abgenutzter Krug am Gürtel", "1_4": "Andenken aus einer anderen Kultur", "1_5": "Schild mit Schlachttrophäen", "1_6": "Spricht nur Khuzdul", "1_7": "Seltsamer örtlicher Akzent", "1_8": "Will es allen recht machen", "1_9": "Edelsteinbesetzte Waffen oder Rüstung", "1_10": "Halskette aus Goblin-Ohren", "1_11": "Kämpft mit einer Spitzhacke", "2_0": "Kritzelt ständig in ein Tagebuch", "2_1": "Immer voller Ruß und Dreck", "2_2": "Tiefgläubig, trägt ein heiliges Symbol", "2_3": "In Tierfelle gehüllt", "2_4": "Zwergenfreund aus einer anderen Kultur", "2_5": "Hütet ein altes Familienandenken", "2_6": "Rechnet stets mit dem Schlimmsten", "2_7": "Fasziniert von Gestein", "2_8": "Oft in Gedanken versunken", "2_9": "Hat immer eine Kriegsgeschichte parat", "2_10": "Legt den geschlossenen Helm kaum ab", "2_11": "Struppiger Bart, jugendliches Gesicht"}, "ziel": {"0_0": "Feinde zurückdrängen", "0_1": "Ein verlorenes Relikt suchen", "0_2": "Feindliche Befestigungen erkunden", "0_3": "Eine sichere Route zu einer Landmarke", "0_4": "Eine wichtige Landmarke zurückerobern", "0_5": "Gefangene befreien", "0_6": "Eine dringende Nachricht überbringen", "0_7": "Eine neue Straße oder ein blockiertes Tor öffnen", "0_8": "Eine Verteidigungsanlage verstärken", "0_9": "Gerüchten über einen Schrecken nachgehen", "0_10": "Ein Zwischenlager mit Rohstoffen sichern", "0_11": "Das persönliche Ziel eines Verbündeten (Wissen-Tabelle)", "1_0": "Einen Diener des Schattens besiegen", "1_1": "Eine Botschaft nach Hause bringen", "1_2": "Eine bedrängte Gruppe zurückgeleiten", "1_3": "Die Quelle einer Verunreinigung suchen", "1_4": "Ein neues Erkundungslager errichten", "1_5": "Einen feindlichen Spitzel fangen", "1_6": "Alte Zwergen-Aufzeichnungen finden", "1_7": "Einen erbeuteten Schatz zurückholen", "1_8": "Eine vermisste Gruppe retten", "1_9": "Einen versteckten Durchgang sichern", "1_10": "Ein Lager mit Mithril-Barren sichern", "1_11": "Balin vertraut dir eine besondere Aufgabe an"}};
+function T(){ const u=lsGet("hs2-moria-tabellen")||{}, r={}; for(const k in TDEF) r[k]=Object.assign({},TDEF[k],u[k]||{}); return r; }
+function saveT(t){ lsSet("hs2-moria-tabellen",t); }
+const UI={open:false,tab:"gruppe",roll:null,edit:null,tsel:"gabe",ustep:0,rollV:null,opt:{hope:false,gift:"",adv:0},ro:{adv:0,hope:false,gift:""}};
+
+/* Hooks in den Helden: +5 Hoffnung mit Gruppe, Bevorzugte Fertigkeiten der Gemeinsamen Berufung */
+window.HS_HOF_EXTRA=()=>{ try{ const m=lsGet(MK()); return m&&m.grp&&m.on!==false?5:0; }catch(e){ return 0; } };
+window.HS_FAV_EXTRA=()=>{ try{ const m=lsGet(MK()); return m&&m.grp&&m.ber&&m.berSk?m.berSk:[]; }catch(e){ return []; } };
+
+/* ---------- Berechnungen ---------- */
+function live(m){ return m.allies.filter(a=>!a.dead); }
+function chosen(m){ const u=m.und; if(!u) return []; return live(m).filter(a=>u.allies.includes(a.id)); }
+function bereitBonus(list){ const n=list.length, h=list.filter(a=>a.abg).length; if(!n||!h) return 0; if(h===n) return 4; if(h>=Math.floor(n/2)) return 3; if(h>=2) return 2; return 1; }
+function veranl(m,u){
+  const v={kompetenz:2,manoevrieren:2,zusammenhalt:2,wachsamkeit:2,krieg:2};
+  if(!u) return v;
+  const add=o=>{ for(const k in o) v[k]+=o[k]; };
+  const sz=SIZE(u.allies.length); if(sz) add(sz.mod);
+  add(GEAR[u.gear||"geruestet"].mod); add(SPEZ[u.spez||"keine"].mod);
+  for(const k in v) v[k]=Math.max(0,v[k]);
+  return v;
+}
+function bereit(m){ const u=m.und; return m.bereit+(u&&u.go?bereitBonus(chosen(m)):0); }
+function sbBase(m,u){
+  let v=sbStart(), parts=[]; if(v) parts.push(["Kultur des Helden",v]);
+  const fame=+m.heroFame||0; if(fame){ v+=fame; parts.push(["Berühmte Waffen/Rüstungen des Helden",fame]); }
+  if(valour()>=4){ v+=1; parts.push(["TAPFERKEIT 4 oder mehr",1]); }
+  if(u&&m.grp){ const sz=SIZE(u.allies.length); if(sz&&sz.sb){ v+=sz.sb; parts.push(["Gruppengröße "+sz.n,sz.sb]); }
+    const af=live(m).filter(a=>u.allies.includes(a.id)&&a.fame).length; if(af){ v+=af; parts.push(["Verbündete mit Berühmter Waffe/Rüstung",af]); } }
+  return {v,parts};
+}
+function huntCalc(m,u){
+  const reg=(u&&u.region)||"Dunkles Land"; let v=REGION[reg], parts=[[reg,REGION[reg]]];
+  if(!(u&&u.firstFree)){
+    if(u&&u.last&&LASTRES[u.last]){ v+=LASTRES[u.last][1]; parts.push(["Letzte Unternehmung",LASTRES[u.last][1]]); }
+    if(u&&u.phase&&PHASE[u.phase]){ v+=PHASE[u.phase][1]; parts.push(["Gefährtenphase "+PHASE[u.phase][0],PHASE[u.phase][1]]); }
+  }
+  return {v,parts};
+}
+const sgn=x=>x>0?"+"+x:String(x);
+
+/* ---------- Bausteine ---------- */
+const ck=(a,l,on,t)=>`<label class="mo-ck" ${t?`title="${t}"`:""}><input type="checkbox" data-mc="${a}" ${on?"checked":""}> ${l}</label>`;
+const ch=(a,l,on)=>`<span class="dt-chip ${on?"on":""}" data-ma="${a}">${l}</span>`;
+const bt=(a,l,go)=>`<button class="dt-btn ${go?"sf-go":""}" data-ma="${a}">${l}</button>`;
+const step=(a,v)=>`<span class="dt-step"><button data-ma="${a}:-1">−</button><b>${v}</b><button data-ma="${a}:1">+</button></span>`;
+function ladder(id,arr,cur,lbl,bad){ return `<div class="mo-lad"><em>${lbl}</em>${arr.map((x,i)=>`<span class="${bad&&i>0?"bad":""} ${cur===i?"on":""}" data-ml="${id}:${i}">${x}</span>`).join("")}</div>`; }
+function feat(){ return d12(); }
+function rollTable(tab){
+  const t=TABS[tab], f=feat(), sd=d6();
+  const col=t.cols.length===3?(sd<=2?0:sd<=4?1:2):(sd<=3?0:1);
+  const row=f===11?0:f===12?11:f;
+  const txt=((T()[tab]||{})[col+"_"+row]||"").trim();
+  return {tab,col,row,f,sd,txt};
+}
+function rollTxt(r){ const t=TABS[r.tab]; return `<span class="dt-d feat ${r.f===12?"rune":r.f===11?"eye":""}">${featHtml(r.f)}</span><span class="dt-d">${r.sd}</span> → Spalte ${t.cols[r.col]}, Zeile ${ROWS[r.row]}${r.txt?`: <b>${esc(r.txt)}</b>`:` <span class="mo-small">(${t.p} – Eintrag noch leer, unter Hilfen → Tabellen eintragen)</span>`}`; }
+
+/* ---------- Reiter: Gruppe ---------- */
+function pGruppe(m){
+  let h="";
+  const u=m.und, v=veranl(m,u&&u.go?u:null), b=bereit(m), fok=m.ber?BERUF[m.ber].f:null;
+  if(u&&u.go) h+=barUnd(m);
+  h+=`<div class="mo-sec"><h4>Spielweise</h4>${ck("grp","Mit einer Gruppe von Verbündeten (Balins Fahrt)",m.grp)}${ck("on","Moria-Modus aktiv (auch über den Knopf „Moria“ oben)",!!m.on)}${ck("dark","Kaltes Farbschema im Moria-Modus",m.dark!==false)}
+    <p class="mo-small" style="margin:4px 0 0">${m.grp?"Ohne Häkchen nutzt du nur Unternehmung, Saurons Blick und Jagdschwelle – für kurze Besuche in Moria allein oder mit eigener Gemeinschaft.":"Ohne Gruppe: Unternehmung, Saurons Blick und Jagdschwelle stehen trotzdem zur Verfügung."}</p></div>`;
+  if(!m.grp) return h;
+  h+=`<div class="mo-sec"><h4>Gemeinsame Berufung</h4><div class="mo-pick">${Object.entries(BERUF).map(([k,x])=>ch("ber:"+k,x.n,m.ber===k)).join("")}</div>`;
+  if(m.ber){ const x=BERUF[m.ber];
+    h+=`<p class="mo-small" style="margin:6px 0 2px">Veranlagungsfokus <b>${VN[x.f]}</b> · Schattenpfad <b>${x.sp}</b> · zwei Bevorzugte Fertigkeiten wählen:</p><div class="mo-pick">${x.sk.map(s=>ch("bsk:"+s,s,m.berSk.includes(s))).join("")}</div>`;
+    if(m.berSk.length!==2) h+=`<p class="mo-small">Noch ${2-m.berSk.length} wählen.</p>`; }
+  h+=`<p class="mo-small" style="margin:6px 0 0">Mit Gruppe hat dein Held <b>+5 Hoffnung</b>; die Hoffnungs- und Schattenpunkte gehören euch gemeinsam.</p></div>`;
+  h+=`<div class="mo-sec"><h4>Bereitschaft & Veranlagungen</h4>
+    <div class="dt-row"><span class="k">Bereitschaft</span>${step("bereit",m.bereit)}${u&&u.go&&b!==m.bereit?`<span class="mo-small">diese Unternehmung ${b} (Abgehärtete ${sgn(b-m.bereit)})</span>`:""}<span class="mo-small">SG <b>${20-b}</b></span></div>
+    <div class="mo-grid">${VER.map(([k,n])=>`<div class="mo-v click ${fok===k?"fok":""}" data-ma="roll:${k}" title="Gruppenwurf"><b>${v[k]}</b><small>${VL(k,n)}${fok===k?" ★":""}</small></div>`).join("")}</div>
+    <p class="mo-small" style="margin:4px 0 0">${u&&u.go?"Werte dieser Unternehmung.":"Grundwert 2 – die Zusammensetzung einer Unternehmung verändert sie."} Antippen für einen Gruppenwurf.</p>${pRoll(m,v,b,fok)}</div>`;
+  const L=live(m), dead=m.allies.filter(a=>a.dead);
+  h+=`<div class="mo-sec"><h4>Verbündete (${L.length}/12)</h4>${L.length?"":`<p class="mo-small">Zu Beginn sechs Verbündete. Namen, Gaben und Eigenarten würfelst du aus oder trägst sie selbst ein.</p>`}`;
+  L.forEach(a=>h+=pAlly(m,a));
+  h+=`<div class="dt-row">${L.length<12?bt("add","+ Verbündeter"):""}${!L.length?bt("add6","Sechs Verbündete anlegen",true):""}</div>`;
+  if(dead.length) h+=`<p class="mo-small" style="margin:8px 0 2px"><b>Verlorene Seelen:</b> ${dead.map(a=>`${esc(a.n||"Unbenannt")} <span class="dt-chip" data-ma="revive:${a.id}" title="Zurückholen">↺</span>`).join(" · ")}</p>`;
+  h+="</div>"+(live(m).length?pRast(m)+pAus(m):"");
+  return h;
+}
+function pRast(m){ const L=live(m), R=m.rast||{n:0,done:[]}, hurt=L.filter(a=>(a.inj||0)>0);
+  let h=`<div class="mo-sec"><h4>Rast der Verbündeten (S. 204)</h4><div class="dt-row">${bt("rk","Kurze Rast")}${bt("ra","Ausgedehnte Rast",true)}</div>
+   <p class="mo-small">Kurze Rast heilt Flüchtige, Ausgedehnte Rast auch Leichte Verletzungen. Ernste und Üble Verletzungen brauchen pro Ausgedehnter Rast einen Erstversorgungs-Wurf; eine Üble wird dabei zur Dauerhaften, die nur eine längere Auszeit in der Gefährtenphase heilt.</p>`;
+  if(R.n&&R.open){ const need=L.filter(a=>(a.inj===3||a.inj===4)&&!R.done.includes(a.id));
+    if(need.length) h+=`<p class="mo-small" style="margin:6px 0 2px"><b>Erstversorgung in dieser Rast</b>${(m.ber&&BERUF[m.ber].sk)?"":""}</p>`+need.map(a=>`<div class="dt-row"><span class="k">${esc(a.n||"?")} – ${INJ[a.inj]}</span>${bt("ev:"+a.id+":h","HEILEN (Held)")}${bt("ev:"+a.id+":k","KOMPETENZ (Gruppe)")}</div>`).join("");
+    else if(R.open) h+=`<p class="mo-small">Keine Ernsten oder Üblen Verletzungen mehr zu versorgen.</p>`; }
+  if(UI.rastR) h+=resHTML(UI.rastR);
+  if(!hurt.length&&!R.open) h+=`<p class="mo-small">Niemand ist verletzt.</p>`;
+  return h+"</div>"; }
+function rastAct(k,p,m){
+  if(k==="rk"){ const n=live(m).filter(a=>a.inj===1); n.forEach(a=>a.inj=0); jS("rast",`Kurze Rast${n.length?": "+n.map(a=>a.n).join(", ")+" erholt":""}.`); UI.rastR=null; m.rast={n:((m.rast&&m.rast.n)||0)+1,done:[],open:false}; toast(n.length?`${n.length} Flüchtige Verletzung(en) geheilt.`:"Kurze Rast."); return 1; }
+  if(k==="ra"){ const n=live(m).filter(a=>a.inj===1||a.inj===2); n.forEach(a=>a.inj=0); jS("rast",`Ausgedehnte Rast${n.length?": "+n.map(a=>a.n).join(", ")+" erholt":""}.`); UI.rastR=null; m.rast={n:((m.rast&&m.rast.n)||0)+1,done:[],open:true}; return 1; }
+  if(k==="ev"){ const [id,w]=p.split(":"), a=m.allies.find(x=>x.id===id); if(!a||!m.rast) return 1; const bad=a.inj===4;
+    const r=w==="h"?heroRoll("Heilen",{bonus:bad?-1:0}):grpRoll(m,"kompetenz",{bonus:bad?-1:0}); m.rast.done.push(a.id);
+    if(r.ok){ a.inj=bad?5:2; r.notes.push(`${esc(a.n||"?")}: jetzt ${INJA[a.inj]} Verletzung${bad?" – heilt erst bei einer längeren Auszeit in der Gefährtenphase":""}.`); }
+    else r.notes.push(`${esc(a.n||"?")}: keine Besserung in dieser Rast.`);
+    jS("wunde",`Erstversorgung für ${a.n||"?"}: ${r.ok?"gelungen, jetzt "+INJA[a.inj]+" Verletzung":"misslungen"}.`); UI.rastR=r; return 1; }
+  return 0; }
+
+function pAlly(m,a){
+  const busy=m.und&&m.und.go&&m.und.allies.includes(a.id);
+  const open=UI.edit===a.id;
+  let h=`<div class="mo-ally"><div class="top"><input class="dt-in" style="max-width:150px;font-weight:600" data-mi="n:${a.id}" value="${esc(a.n||"")}" placeholder="Name">${bt("nm:"+a.id,"🎲")}
+    ${ck("abg:"+a.id,"Abgehärtet",a.abg)}${ck("fame:"+a.id,"Berühmte Waffe",a.fame,"erhöht Saurons Blick um 1, wenn er mitkommt")}${busy?`<span class="dt-chip on" style="cursor:default">unterwegs</span>`:""}
+    <span style="margin-left:auto">${bt("ed:"+a.id,open?"Weniger":"Mehr")}</span></div>`;
+  h+=`<div class="mo-small" style="margin:3px 0">${a.gabe?`Gabe: <b>${esc(a.gabe)}</b>${a.gU?" (verbraucht)":""}`:"Noch keine Gabe"}${a.koen?` · Königliche Gabe: <b>${esc(a.koen)}</b>${a.kU?" (verbraucht)":""}`:""}${a.eig?` · ${esc(a.eig)}`:""}</div>`;
+  h+=ladder("inj:"+a.id,INJ,a.inj||0,"Verletzung",true)+ladder("ers:"+a.id,ERS,a.ers||0,"Erschöpfung",true);
+  if(open){
+    h+=`<div class="dt-row"><span class="k">Gabe</span><input class="dt-in" data-mi="gabe:${a.id}" value="${esc(a.gabe||"")}" placeholder="z. B. Heiler">${bt("rg:"+a.id,"🎲")}${ck("gU:"+a.id,"verbraucht",a.gU)}</div>
+      <div class="dt-row"><span class="k">Königl. Gabe</span><input class="dt-in" data-mi="koen:${a.id}" value="${esc(a.koen||"")}" placeholder="nur durch Königliches Geschenk">${ck("kU:"+a.id,"verbraucht",a.kU)}</div>
+      <div class="dt-row"><span class="k">Eigenart</span><input class="dt-in" data-mi="eig:${a.id}" value="${esc(a.eig||"")}" placeholder="Eigenart / Anmerkung">${bt("re:"+a.id,"🎲")}</div>
+      <div class="dt-row"><span class="k">Titel</span><input class="dt-in" data-mi="titel:${a.id}" value="${esc(a.titel||"")}" placeholder="optional, für Abgehärtete"></div>`;
+    if(UI.roll&&UI.roll.id===a.id) h+=`<p class="mo-small">${rollTxt(UI.roll.r)}</p>`;
+    h+=`<div class="dt-row">${bt("kill:"+a.id,"Gefallen")}${bt("del:"+a.id,"Entfernen")}</div>`;
+  }
+  return h+"</div>";
+}
+function pRoll(m,v,b,fok){
+  if(!UI.rollV) return "";
+  const k=UI.rollV, o=UI.opt, s=sess(), L=m.und&&m.und.go?chosen(m):live(m);
+  const gifts=L.filter(a=>a.gabe&&!a.gU);
+  let h=`<hr class="dt-hr"><div class="dt-row"><b style="font:700 14px Cinzel,serif">${VN[k]}</b><span class="mo-small">${v[k]} Würfel gegen SG ${20-b}</span><span style="margin-left:auto">${bt("rclose","×")}</span></div>
+    <div class="dt-row">${ch("radv:1","Bevorzugt",o.adv===1)}${ch("radv:-1","Benachteiligt",o.adv===-1)}${ck("rhope",`Hoffnung ausgeben (+${fok===k?"2W, Inspiriert":"1W"})`,o.hope)}<span class="mo-small">Hoffnung ${s.hof}</span></div>`;
+  if(gifts.length) h+=`<div class="dt-row"><span class="k">Gabe</span>${ch("rgift:","keine",!o.gift)}${gifts.map(a=>ch("rgift:"+a.id,esc(a.n||"?")+": "+esc(a.gabe),o.gift===a.id)).join("")}</div>`;
+  h+=`<button class="dt-go" style="margin:6px 0" data-ma="rgo">Würfeln</button>`;
+  if(UI.res){ const r=UI.res; h+=`<div class="dt-res">${diceHTML(r)}<div class="dt-verdict ${r.ok?"ok":"no"}">${grade(r)}${r.why?` – ${r.why}`:""}</div>${r.notes.map(n=>`<p class="dt-hint" style="margin:2px 0">${n}</p>`).join("")}</div>`; }
+  return h;
+}
+function doGroupRoll(m){
+  const k=UI.rollV, o=UI.opt, v=veranl(m,m.und&&m.und.go?m.und:null), b=bereit(m), fok=m.ber?BERUF[m.ber].f:null, s=sess(), notes=[];
+  let dice=v[k];
+  if(o.hope){ if(s.hof>0){ s.hof--; dice+=fok===k?2:1; notes.push(`1 Hoffnung ausgegeben (jetzt ${s.hof}).`); } else notes.push("Keine Hoffnung mehr übrig."); }
+  let ga=null; if(o.gift){ ga=m.allies.find(a=>a.id===o.gift); if(ga){ dice+=1; notes.push(`Gabe von ${esc(ga.n||"?")} eingesetzt (+1W).`); } }
+  const grpWeary=!!(m.und&&m.und.weary);
+  const r=doRoll({dice,sg:20-b,adv:o.adv,weary:grpWeary,desperate:false});
+  if(ga&&r.kept===11){ ga.gU=true; notes.push(`Auge: Die Gabe von ${esc(ga.n||"?")} ist aufgebraucht.`); }
+  if(grpWeary) notes.push("Gruppe Erschöpft: 1–3 auf den Erfolgswürfeln zählen nicht.");
+  if(solo()&&r.kept===11){ s.sb=(s.sb||0)+1; notes.push(`Auge: Saurons Blick +1 (jetzt ${s.sb}).`); }
+  saveSess(s); r.notes=notes; UI.res=r; UI.opt.hope=false; UI.opt.gift=""; save(m);
+  jS("wurf",`Gruppenwurf ${VN[k].toUpperCase()}: ${grade(r)}`);
+}
+
+/* ---------- Reiter: Unternehmung ---------- */
+const UST=["Ziel","Verbündete","Zusammensetzung","Saurons Blick","Jagdschwelle","Aufbruch"];
+function newUnd(m){ return {step:0,ziel:"",allies:[],gear:"geruestet",spez:"keine",region:"Dunkles Land",last:m.last,phase:m.phase,firstFree:!!m.first,go:false}; }
+function barUnd(m){ const u=m.und, s=sess(), th=REGION[s.hunt]+s.huntMod;
+  return `<div class="mo-bar"><span>Unternehmung: <b>${esc(u.ziel||"ohne Ziel")}</b></span><span>Saurons Blick <b>${s.sb}</b> / ${th}</span>${m.grp?`<span>${u.allies.length} Verbündete · Bürde ${u.buerde||GEAR[u.gear].b}</span>`:""}${s.sb>=th?`<span class="dt-chip on" style="background:var(--red);border-color:var(--red)">Enthüllung!</span>`:""}</div>`; }
+function pUnd(m){
+  const u=m.und;
+  if(u&&u.go) return pUndRun(m);
+  if(!u) return `<div class="mo-sec"><h4>Neue Unternehmung</h4><p class="mo-small">Ziel, Verbündete, Zusammensetzung, Saurons Blick und Jagdschwelle in sechs Schritten. ${m.grp?"":"Ohne Gruppe entfallen die Schritte zu den Verbündeten."}</p>${bt("unew","Unternehmung planen",true)}</div>`;
+  const steps=m.grp?UST:UST.filter((x,i)=>i!==1&&i!==2);
+  const map=m.grp?[0,1,2,3,4,5]:[0,3,4,5];
+  const cur=u.step;
+  return `<div class="sf">`+steps.map((t,i)=>{
+    if(i===cur) return `<div class="sf-s on"><div class="sf-h"><span class="n">${i+1}</span>${t}</div><div class="sf-b">${undBody(m,u,map[i])}</div></div>`;
+    const done=i<cur; return `<div class="sf-s ${done?"done":"todo"}" ${done?`data-ma="ustep:${i}"`:""}><div class="sf-h"><span class="n">${done?"✓":i+1}</span>${t}${done?`<small>${undSum(m,u,map[i])}</small>`:""}</div></div>`;
+  }).join("")+`</div><div class="dt-row">${bt("ucancel","Planung verwerfen")}</div>`;
+}
+function undSum(m,u,k){
+  if(k===0) return esc(u.ziel||"–");
+  if(k===1) return u.allies.length+" Verbündete";
+  if(k===2) return `${GEAR[u.gear].n} · ${SPEZ[u.spez].n}`;
+  if(k===3) return "Blick "+sbBase(m,u).v;
+  if(k===4) return "Schwelle "+huntCalc(m,u).v;
+  return "";
+}
+function undBody(m,u,k){
+  let h="";
+  const next=`<div class="dt-row">${bt("unext","Weiter →",true)}</div>`;
+  if(k===0){
+    h+=`<div class="dt-row"><span class="k">Ziel</span><input class="dt-in" data-mi="uziel" value="${esc(u.ziel)}" placeholder="z. B. Ein Lager mit Mithril-Barren sichern">${bt("uzr","🎲")}</div>`;
+    if(UI.zr) h+=`<p class="mo-small">${rollTxt(UI.zr)}</p>`;
+    h+=`<p class="mo-small">Auf Balins Anweisung, aus eurer Geschichte oder ausgewürfelt (Tabelle ${TABS.ziel.p}).</p>`+next;
+  }
+  if(k===1){
+    const L=live(m);
+    if(!L.length) return `<p class="mo-small">Noch keine Verbündeten – unten unter „Gruppe“ anlegen.</p>`+next;
+    h+=`<p class="mo-small">Wer kommt mit? Nur wer sich vollständig erholt hat (keine Verletzung, keine Erschöpfung). Zu Beginn der Kampagne höchstens sechs.</p>`;
+    L.forEach(a=>{ const hurt=(a.inj||0)>0||(a.ers||0)>0; h+=`<div>${ck("upick:"+a.id,`${esc(a.n||"Unbenannt")}${a.gabe?` <span class="mo-small">– ${esc(a.gabe)}</span>`:""}${a.abg?` <span class="mo-small">· Abgehärtet</span>`:""}${hurt?` <span class="mo-small" style="color:var(--red)">· noch nicht erholt</span>`:""}`,u.allies.includes(a.id))}</div>`; });
+    const sz=SIZE(u.allies.length); h+=`<p class="mo-small">${u.allies.length} gewählt${sz?" · Gruppengröße "+sz.n:""}</p>`+next;
+  }
+  if(k===2){
+    const v=veranl(m,u), sz=SIZE(u.allies.length), list=live(m).filter(a=>u.allies.includes(a.id)), bb=bereitBonus(list);
+    h+=`<div class="dt-row"><span class="k">Größe</span><b>${sz?sz.n:"–"}</b><span class="mo-small">${sz?Object.entries(sz.mod).map(([a,b])=>sgn(b)+" "+VN[a]).join(", ")||"keine Änderung":""}</span></div>
+      <div class="dt-row"><span class="k">Ausrüstung</span>${Object.entries(GEAR).map(([a,x])=>ch("ugear:"+a,x.n,u.gear===a)).join("")}</div>
+      <div class="dt-row"><span class="k">Spezialisierung</span>${Object.entries(SPEZ).map(([a,x])=>ch("uspez:"+a,x.n,u.spez===a)).join("")}</div>
+      <div class="mo-grid" style="margin:6px 0">${VER.map(([a,n])=>`<div class="mo-v ${m.ber&&BERUF[m.ber].f===a?"fok":""}"><b>${v[a]}</b><small>${VL(a,n)}</small></div>`).join("")}</div>
+      <p class="mo-small">Bürde: <b>${GEAR[u.gear].b}</b> · Bereitschaft ${m.bereit}${bb?` ${sgn(bb)} durch Abgehärtete = <b>${m.bereit+bb}</b>`:""} (SG ${20-m.bereit-bb})</p>`+next;
+  }
+  if(k===3){
+    const r=sbBase(m,u);
+    h+=`<div class="dt-row"><span class="k">Berühmte Waffen/Rüstungen des Helden</span>${step("hfame",m.heroFame||0)}</div>
+      <table class="mo-sum">${r.parts.map(p=>`<tr><td>${p[0]}</td><td>${sgn(p[1])}</td></tr>`).join("")}<tr><td><b>Saurons Blick zu Beginn</b></td><td><b>${r.v}</b></td></tr></table>`+next;
+  }
+  if(k===4){
+    const r=huntCalc(m,u);
+    h+=`<div class="dt-row"><span class="k">Gebiet</span>${Object.keys(REGION).map(a=>ch("ureg:"+a,a,u.region===a)).join("")}</div>
+      <p class="mo-small">Moria gilt als Dunkles Land, bis ihr eine Region zurückgedrängt habt.</p>
+      ${ck("ufirst","Erste Unternehmung (keine weiteren Modifikatoren)",u.firstFree)}`;
+    if(!u.firstFree){
+      h+=`<div class="dt-row"><span class="k">Letzte Unternehmung</span>${Object.entries(LASTRES).map(([a,x])=>ch("ulast:"+a,x[0].replace("… war ",""),u.last===a)).join("")}</div>
+        <div class="dt-row"><span class="k">Gefährtenphase</span>${Object.entries(PHASE).map(([a,x])=>ch("uph:"+a,x[0],u.phase===a)).join("")}</div>`;
+    }
+    h+=`<table class="mo-sum">${r.parts.map(p=>`<tr><td>${p[0]}</td><td>${p===r.parts[0]?p[1]:sgn(p[1])}</td></tr>`).join("")}<tr><td><b>Jagdschwelle</b></td><td><b>${r.v}</b></td></tr></table>`+next;
+  }
+  if(k===5){
+    const sb=sbBase(m,u), hu=huntCalc(m,u), list=live(m).filter(a=>u.allies.includes(a.id));
+    h+=`<table class="mo-sum"><tr><td>Ziel</td><td>${esc(u.ziel||"–")}</td></tr>${m.grp?`<tr><td>Verbündete</td><td>${list.map(a=>esc(a.n||"?")).join(", ")||"–"}</td></tr><tr><td>Bürde</td><td>${GEAR[u.gear].b}</td></tr><tr><td>Bereitschaft</td><td>${m.bereit+bereitBonus(list)} (SG ${20-m.bereit-bereitBonus(list)})</td></tr>`:""}<tr><td>Saurons Blick</td><td>${sb.v}</td></tr><tr><td>Jagdschwelle</td><td>${hu.v}</td></tr></table>
+      <p class="mo-small">Beim Aufbruch werden Saurons Blick und Jagdschwelle in den Zustand deines Helden übernommen – Augen außerhalb des Kampfes zählen wie gewohnt hoch.</p>${bt("ugo","Unternehmung beginnen",true)}`;
+  }
+  return h;
+}
+function pUndRun(m){
+  const u=m.und, s=sess(), th=REGION[s.hunt]+s.huntMod, list=chosen(m);
+  let h=barUnd(m);
+  h+=`<div class="mo-sec"><h4>Saurons Blick</h4><div class="dt-row">${step("sb",s.sb)}<span class="mo-small">Jagdschwelle ${th} (${s.hunt} ${sgn(s.huntMod)})</span></div>
+    ${s.sb>=th?`<div class="sf-warn"><b>Enthüllung!</b> Erfolgswürfel: 1–3 Düstere Vorzeichen (S. 40), 4–5 Ork-Angriff (S. 41), 6 Schrecken der Dunkelheit (S. 42). ${bt("rev","Würfeln")}${UI.rev?` <span class="dt-d">${UI.rev}</span> <b>${UI.rev<=3?"Düstere Vorzeichen":UI.rev<=5?"Ork-Angriff":"Schrecken der Dunkelheit"}</b>`:""}<br>${bt("revdone","Enthüllung abgehandelt – Blick zurücksetzen")}</div>`:""}</div>`;
+  if(m.grp){
+    const weary=list.length&&list.filter(a=>(a.ers||0)>=3||(a.inj||0)>=3||a.dead).length>=Math.ceil(list.length/2);
+    h+=`<div class="mo-sec"><h4>Gruppe</h4><p class="mo-small">${list.map(a=>`${esc(a.n||"?")}${a.inj?` (${INJ[a.inj]})`:""}${a.ers?` (${ERS[a.ers]})`:""}`).join(" · ")||"–"}</p>
+      ${ck("uweary","Gruppe Erschöpft (1–3 auf Erfolgswürfeln zählen nicht)",u.weary)}${weary&&!u.weary?`<p class="mo-small" style="color:var(--red)">Mindestens die Hälfte der Verbündeten ist gefallen oder kritisch – die Gruppe wird Erschöpft.</p>`:""}
+      <p class="mo-small">Würfe, Verletzungen und Erschöpfung der Verbündeten unter „Gruppe“.</p></div>`;
+  }
+  h+=`<div class="mo-sec"><h4>Unternehmung beenden</h4><p class="mo-small">Wie ist es ausgegangen? Das bestimmt die nächste Jagdschwelle.</p><div class="mo-pick">${Object.entries(LASTRES).map(([a,x])=>ch("uend:"+a,x[0].replace("… war ",""),false)).join("")}</div><div class="dt-row" style="margin-top:8px">${bt("uabort","Unternehmung abbrechen")}<span class="mo-small">ohne Ergebnis – die Jagdschwelle der nächsten Unternehmung bleibt unverändert.</span></div></div>`;
+  return h;
+}
+
+/* ---------- Reiter: Tabellen ---------- */
+function pTab(){
+  const t=T(), k=UI.tsel, d=TABS[k], v=t[k]||{};
+  let h=`<div class="mo-pick" style="margin:4px 0 8px">${Object.entries(TABS).map(([a,x])=>ch("tsel:"+a,x.n,k===a)).join("")}</div>
+    <p class="mo-small">Kurzfassung der Tabelle (${d.p}). Einträge kannst du ändern oder ergänzen – gespeichert auf diesem Gerät, für alle Helden. Die App würfelt Spalte (Erfolgswürfel) und Zeile (Heldenwürfel) aus.</p>
+    <table class="mo-tab"><tr><td></td>${d.cols.map(c=>`<td style="font:600 12px Cinzel,serif">Erfolgswürfel ${c}</td>`).join("")}</tr>`;
+  ROWS.forEach((r,ri)=>{ h+=`<tr><td>${r}</td>${d.cols.map((c,ci)=>`<td><input data-mt="${k}:${ci}_${ri}" value="${esc(v[ci+"_"+ri]||"")}"></td>`).join("")}</tr>`; });
+  return h+`</table>`;
+}
+
+/* ================= Stufe 2: Reisen in Moria, Enthüllungen, Kammern, Orkbanden ================= */
+const R12=v=>v===11?0:v===12?11:v; /* Heldenwürfel → Zeile 0 (Auge) … 11 (Rune) */
+const pick12=(arr,v)=>{ const i=R12(v); for(const e of arr){ const [a,b]=e[0]; if(i>=a&&i<=b) return e; } return arr[arr.length-1]; };
+const ALT={Erkunden:"manoevrieren",Wahrnehmung:"wachsamkeit",Handwerk:"kompetenz"};
+/* Reiseereignisse (Solo in Moria, S. 222 / Moria S. 37): [Zeilen], Name, Erschöpfung, Folgen */
+const EVT=[[[0,0],"Tödliche Finsternis",3,"tf"],[[1,2],"Die Lange Dunkelheit von Moria",2,"ld"],[[3,5],"Wachsame Augen",2,"wa"],[[6,9],"Endlose Treppen und Gänge",2,"et"],[[10,10],"Der rechte Weg",1,"rw"],[[11,11],"Schrecken und Wunder von Moria",0,"sw"]];
+const EVF={tf:"Misserfolg: Ziel wird Verwundet, Saurons Blick +1.",ld:"Misserfolg: Ziel erhält 2 Schattenpunkte (Schrecken).",wa:"Misserfolg: Ziel 1 Schattenpunkt (Schrecken), Saurons Blick +1.",
+  et:"Misserfolg: Reise +1 Tag, Ziel +1 Erschöpfungspunkt. Immer: eine Kammer auswürfeln.",rw:"Erfolg: Reise −1 Tag. Niemand erleidet Erschöpfung.",sw:"Misserfolg: Ziel 1 Schattenpunkt (Schrecken). Erfolg: Held und Gruppe +1 Hoffnung."};
+const EVD={
+ tf:[["Unerwarteter Hinterhalt",null],["Flamme und Rauch","Wahrnehmung","der Hitze ausweichen"],["Goblin-Schießscharte","Handwerk","versteckte Nischen finden"],["Verfallene Ruinen","Erkunden","dem Chaos entkommen"],["Lauernder Meuchelmörder","Wahrnehmung","vor dem Angriff gewarnt sein"],["Schädliche Luft","Handwerk","giftige Dämpfe bemerken"]],
+ ld:[["Feinde in der Dunkelheit",null],["Endloser Verfall","Handwerk","einstigen Ruhm erahnen"],["Zunehmende Schatten","Erkunden","einen Weg hindurch finden"],["Bedrückende Stille","Wahrnehmung","zielgerichtet bleiben"],["Gefallene Verwandte","Handwerk","sie zur Ruhe betten"],["Trommeln in der Tiefe","Erkunden","der Bedrohung entkommen"]],
+ wa:[["Ausschwärmende Kreaturen","Erkunden","ihrem Zorn entgehen"],["Einsamer Kundschafter","Wahrnehmung","die Wache zum Schweigen bringen"],["Sie kommen","Handwerk","eine Absperrung errichten"],["Namenloses Grauen","Erkunden","der lauernden Gefahr entrinnen"],["Gruben und Stolperdrähte","Wahrnehmung","Fallen meiden"],["Götzenbild","Handwerk","es niederreißen"]],
+ et:[["Irrwege","Wahrnehmung","bei Verstand bleiben"],["Gefluteter Durchgang","Handwerk","einen Ausgang finden oder schaffen"],["Schwindelerregende Höhen","Erkunden","sie sicher überqueren"],["Unbeständiges Gelände","Wahrnehmung","den Halt nicht verlieren"],["Eingestürzter Tunnel","Handwerk","den Zugang freilegen"],["Sackgasse","Erkunden","den richtigen Weg wiederfinden"]],
+ rw:[["Vertrauter Wegpunkt","Handwerk","seine Bedeutung verstehen"],["Unberührte Kammern","Wahrnehmung","intakte Wege finden"],["Tosender Wasserlauf","Erkunden","seine Ströme befahren"],["Schimmern im Dunkeln","Handwerk","den Weg erhellen"],["Ausgetretener Pfad","Wahrnehmung","dem Weg folgen"],["Unverhoffte Verbündete",null]],
+ sw:[["Königliche Halle","Erkunden","ihre Ausmaße erfassen"],["Verschüttete Geheimnisse","Wahrnehmung","etwas in den Trümmern entdecken"],["Alter Mechanismus","Handwerk","ihn wieder in Gang setzen"],["Monumente einstigen Ruhms","Erkunden","ihre Pracht enthüllen"],["Erinnerungen an vergessene Schicksale","Wahrnehmung","Andenken finden"],["Abgelegener Außenposten",null]]};
+const INJSEV=v=>v===11?4:v===12?1:v<=3?3:2; /* Auge Übel, 1–3 Ernst, 4–10 Leicht, Rune Flüchtig */
+const BUERDE_D={Leicht:1,Mittel:0,Schwer:-1,"Überlastet":-2};
+const RISK=[["Lästig",0],["Schmerzhaft",1],["Bösartig",2],["Furchtbar",3]];
+
+/* Enthüllungen (Moria S. 40–43), Kurzfassung */
+const REV={
+ dv:{n:"Düstere Vorzeichen",p:"S. 40",t:[["Rauch in der Luft","Nächste Enthüllung: Bevorzugter Wurf auf Ghâsh!"],["Einsturz","WAHRNEHMUNG – sonst Ernster Ausdauerverlust."],["Der Weg ist versperrt","+1 Tag und ein zusätzliches Reiseereignis; Landmarke nicht über den kürzesten Weg."],["Grauenhafte Träume","Alle: 1 Schatten (Schrecken) und 1 Erschöpfungspunkt."],["Unglück","Ein Held verliert eine Waffe oder einen nützlichen Gegenstand."],["Spalt im Boden","Ein Abgrund – ATHLETIK, um hinüberzukommen."],["Schrecken des Todes","Überreste eines Zwergs – alle 2 Schatten (Schrecken)."],["Verlockung des Abgrunds","Ein Held gerät durch seinen Makel in Versuchung."],["Goblinfüße","Goblins folgen – Jagdschwelle −4 bis zur Enthüllung Ork-Angriff."],["Augen im Dunkel","Für diese Erkundung zählt jede Erhöhung von Saurons Blick doppelt."],["Unerwartete Finsternis","Die Fackeln verlöschen – ohne magisches Licht in Finsternis."],["Ein Licht im Dunkel","Natürliches Licht fällt ein und schreckt Orks ab."]]},
+ oa:{n:"Ork-Angriff",p:"S. 41",t:[["Rauch in der Luft","Nächste Enthüllung: Bevorzugter Wurf auf Ghâsh!"],["Berüchtigter Ork","Ein Anführer mit Eskorte (Ork-Häuptling, S. 15)."],["Sie haben einen Höhlentroll","Orks mit Höhlentroll-Schleicher greifen an."],["Ork-Sklavenhalter","Sie nehmen einen Gefährten gefangen – Befreiung nötig."],["Orkverfolger","Hinterhalt im nächsten Kampf, wenn ihr nicht ausweicht."],["Plötzlicher Hinterhalt!","WAHRNEHMUNG mit −1W – sonst überrumpelt."],["Orkwachen","Vorbeischleichen oder kämpfen."],["Umherziehender Höhlentroll","Er stört Rast oder Rückzug."],["Sabotage!","Essen verdorben, Ausrüstung oder Pony gestohlen …"],["Goblinkriecher","Sie melden eure Position – Jagdschwelle −2."],["Goblinfalle","WAHRNEHMUNG, UNTERSUCHEN oder HANDWERK – sonst Übler Ausdauerverlust."],["Gerade so entwischt","Ein Kampf wird knapp vermieden."]]},
+ sd:{n:"Schrecken der Dunkelheit",p:"S. 42",t:[["Nahendes Unheil","Nächste Enthüllung: Benachteiligter Wurf auf Ghâsh!"],["Verfolgt von einem Namenlosen Wesen","Es greift bei der nächsten Rast an."],["Albtraumhafte Wahnvorstellungen","Ein Held 2 Schatten (Hexerei)."],["Verschlungene Pfade","+1 Tag, ein zusätzliches Reiseereignis, ihr verliert (1W)."],["Orkhörner","Jagdschwelle −4; nächste Enthüllung auf Ork-Angriff."],["Unsichtbarer Feind","Jagdschwelle −2, bis ihr ihn stellt oder vertreibt."],["Vermisster Gefährte","Einer verirrt sich."],["Marodes Mauerwerk","Langfristige Aufgabe mit Widerstand 6."],["Anblick des Grauens","Alle 2 Schatten (Schrecken)."],["Endlose Dunkelheit","Jeder Held 2 Erschöpfungspunkte."],["Irregeführt","Eine Spur lockt in eine Falle."],["Stunde der Wahrheit","Ein Hinweis auf eine versteckte Landmarke."]]},
+ gh:{n:"Ghâsh!",p:"S. 42–43",t:[["Durins Fluch!","Der Balrog – Flucht ist wohl die einzige Option."],["Namenloses Grauen","Ein Namenloses Wesen steigt aus der Tiefe."],["Flammen in der Ferne","Durins Fluch auf Distanz – WAHRNEHMUNG, um ohne Kampf zu fliehen."],["Verschlusszauber","Eine Tür wird versiegelt – ohne Gegenzauber kein Ausweg."],["Entferntes Brüllen","Alle 3 Schatten (Schrecken)."],["Macht von Udûn!","Feinde im nächsten Kampf: Mäßige Erleichterung und Flamme von Udûn."],["Der Schatten verdichtet sich","(1W) auf jeden Wurf, bei dem Sicht zählt."],["Beißende Dämpfe","Wer nicht rasch nach oben klettert: Ernster Ausdauerverlust."],["Unvernünftiger Schrecken","Alle 2 Schatten; ERMUTIGEN, sonst zerstreut sich die Gruppe."],["Stichflammen","Durchqueren: Ernster Ausdauerverlust durch Feuer."],["Teuflische Gedanken","Alle 2 Schatten (Hexerei); der Anführer führt in die Irre."],["Eine Vorahnung lastet auf mir","Eine Vision: Rückzug ist ratsam."]]}};
+const KAM={
+ typ:{n:"Kammertyp",t:["Orkhöhle","Versorgungsraum","Lagerraum","Kleine Behausung","Treppen","Brunnen oder Wasserlauf","Wachposten oder Waffenkammer","Schmiede","Werkstatt","Großes Anwesen","Öffentliches Gebäude","Große Halle"]},
+ zust:{n:"Zustand",t:["Von Feinden gehalten","Versperrt","Verdächtig unversehrt","Überflutet","Vollständig zerstört","Von Goblins durchlöchert","Von Erdbeben zerstört","Ausgebrannt","Geplündert","Vom Zahn der Zeit zerfressen","Weitgehend unversehrt","Sicherer Rückzugsort"]},
+ bild:{n:"Erscheinungsbild",t:["Verschmäht","Unvollendet","Karg","Altertümlich","Schlicht","Prächtig","Gemütlich","Ausladend geschmückt","Elbisch","Befestigt","Naturbelassen","Verzaubert"]},
+ her:{n:"Herausforderung",t:["Kampf – eine Gefahr muss besiegt werden","Nichts (Trostlosigkeit)","ATHLETIK – Geröll oder Kluft; Scheitern verletzt","KRIEGSKUNST – Feinde rücken an","ERMUTIGEN – sonst ist der nächste Wurf Benachteiligt","HEILEN – schädliche Dämpfe","JAGEN – frische Spuren; Misserfolg: Saurons Blick +1","WISSEN – die Bedeutung erkennen","RÄTSELN – ein Labyrinth","HEIMLICHKEIT – Misserfolg verursacht Lärm","Nichts (Vorahnung)","Zeichen der Hoffnung"]}};
+const ORKL=[[[0,0],"Namhafter Ork-Anführer, Großer Ork-Häuptling oder Großer Höhlentroll"],[[1,2],"Höhlentroll-Schleicher"],[[3,5],"Großer Ork-Leibwächter"],[[6,10],"Ork-Häuptling"],[[11,11],"Ork-Häuptling – die Bande ist abgelenkt, ihr könnt sie überrumpeln"]];
+const ORKF=["","1 Großer Ork-Leibwächter","1 Ork-Wächter und 1 Goblin-Bogenschütze","2 Ork-Soldaten","1 Ork-Wächter","1 Ork-Soldat","1 Goblin-Bogenschütze"];
+const WASSER=[[[0,0],"Trinkbar – aber ein Widersacher ist in der Nähe"],[[1,2],"Bosheit von Durins Fluch – wer trinkt: 2 Schatten (Hexerei)"],[[3,4],"Vergiftet durch die Minen – Ernster Ausdauerverlust durch Gift"],[[5,6],"Bitterer Geschmack – TAPFERKEIT, sonst kann man es nicht trinken"],[[7,8],"Ork-Dreck – Leichter Ausdauerverlust durch Gift"],[[9,10],"Eiskalt, aber trinkbar"],[[11,11],"Rein und trinkbar"]];
+const GLUECK=["Das Auge des Feindes wendet sich ab – Saurons Blick −1","Eine Bedrohung lässt sich unbemerkt umgehen","Ein Verbündeter ist dir gewogen","Ein Feind verrät versehentlich seine Position","Du gewinnst eine vorteilhafte Position","Feinde geraten selbst in Gefahr","Ein nützlicher Gegenstand taucht auf oder du erfährst von ihm","Neue Hoffnung oder erneuerte Entschlossenheit","Ein Augenblick des Trostes oder der Sicherheit","Eine nützliche Einsicht für deinen Auftrag","Eine Gelegenheit, die deinem Wesen entspricht","Ein Verbündeter zeigt eine unerwartete Stärke"];
+const UNGLUECK=["Deine Taten ziehen das Auge des Feindes an – Saurons Blick +2","Du ziehst unerwünschte Aufmerksamkeit auf dich","Jemand mit bösen Absichten beobachtet dich","Unerwartete Feinde tauchen auf","Schwieriges Gelände behindert dich","Du bist schlecht ausgerüstet für die Umstände","Eine Waffe oder ein Gegenstand geht verloren","Verstörende Visionen oder Gedanken","Eine alte Verletzung oder Belastung meldet sich","Eine neue Komplikation für deinen Auftrag","Eine Prüfung, die deinem Wesen zuwiderläuft","Ein Verbündeter wird zum Hindernis"];
+const MAKEL=["Zerstreut","Argwöhnisch","Geblendet","Eifersüchtig"];
+
+/* ---------- Würfe ---------- */
+function heroRoll(sk,o){
+  const cf=skillCfg(sk), s=sess(), st=states(s), notes=[];
+  let dice=cf.dice+(o.bonus||0);
+  if(o.hope){ if(s.hof>0){ s.hof--; dice+=1; notes.push(`1 Hoffnung ausgegeben (jetzt ${s.hof}).`); } else notes.push("Keine Hoffnung übrig."); }
+  const adv=(o.adv!=null&&o.adv!==0)?o.adv:(cf.fav?1:0);
+  const r=doRoll({dice:Math.max(0,dice),sg:cf.sg,adv,weary:st.weary,desperate:st.desperate});
+  if(r.kept===11){ s.sb=(s.sb||0)+1; notes.push(`Auge: Saurons Blick +1 (jetzt ${s.sb}).`); }
+  saveSess(s); r.notes=notes; r.lbl=sk.toUpperCase()+(o.bonus?` (${o.bonus>0?"+":""}${o.bonus}W)`:""); jS("wurf",`${sk.toUpperCase()}: ${grade(r)}`); return r;
+}
+function grpRoll(m,k,o){
+  const v=veranl(m,m.und&&m.und.go?m.und:null), b=bereit(m), fok=m.ber?BERUF[m.ber].f:null, s=sess(), notes=[];
+  let dice=v[k]+(o.bonus||0);
+  if(o.hope){ if(s.hof>0){ s.hof--; dice+=(fok===k||o.insp)?2:1; notes.push(`1 Hoffnung ausgegeben (jetzt ${s.hof}).`); } else notes.push("Keine Hoffnung übrig."); }
+  let ga=null; if(o.gift){ ga=m.allies.find(a=>a.id===o.gift); if(ga){ dice+=1; notes.push(`Gabe von ${esc(ga.n||"?")} (+1W).`); } }
+  const weary=!!(m.und&&m.und.weary&&!(o.insp&&m.und.wearyOff));
+  const r=doRoll({dice:Math.max(0,dice),sg:20-b+(o.sgAdd||0),adv:o.adv||0,weary,desperate:false});
+  if(ga&&r.kept===11){ ga.gU=true; notes.push(`Die Gabe von ${esc(ga.n||"?")} ist aufgebraucht.`); }
+  if(weary) notes.push("Gruppe Erschöpft: 1–3 auf Erfolgswürfeln zählen nicht.");
+  if(r.kept===11){ s.sb=(s.sb||0)+1; notes.push(`Auge: Saurons Blick +1 (jetzt ${s.sb}).`); }
+  saveSess(s); r.notes=notes; r.lbl=VN[k].toUpperCase()+(o.bonus?` (${o.bonus>0?"+":""}${o.bonus}W)`:""); jS("wurf",`Gruppe – ${VN[k].toUpperCase()}: ${grade(r)}`); return r;
+}
+function resHTML(r){ if(!r) return ""; return `<div class="dt-res" style="margin:6px 0"><div class="mo-small"><b>${r.lbl||""}</b></div>${diceHTML(r)}<div class="dt-verdict ${r.ok?"ok":"no"}">${grade(r)}${r.why?` – ${r.why}`:""}</div>${(r.notes||[]).map(n=>`<p class="dt-hint" style="margin:2px 0">${n}</p>`).join("")}</div>`; }
+function optRow(m,pre,grp){ const o=UI.ro; const s=sess(); const L=m.und&&m.und.go?chosen(m):live(m); const gifts=grp?L.filter(a=>a.gabe&&!a.gU):[];
+  return `<div class="dt-row">${ch(pre+"adv:1","Bevorzugt",o.adv===1)}${ch(pre+"adv:-1","Benachteiligt",o.adv===-1)}${ck(pre+"hope","Hoffnung (+1W)",o.hope)}<span class="mo-small">Hoffnung ${s.hof}</span></div>${gifts.length?`<div class="dt-row"><span class="k">Gabe</span>${ch(pre+"gift:","keine",!o.gift)}${gifts.map(a=>ch(pre+"gift:"+a.id,esc(a.n||"?")+": "+esc(a.gabe),o.gift===a.id)).join("")}</div>`:""}`; }
+function rndAlly(m,f){ const L=(m.und&&m.und.go?chosen(m):live(m)).filter(f||(()=>true)); return L.length?L[Math.floor(Math.random()*L.length)]:null; }
+function injure(m,a,sev){ const old=a.inj||0;
+  if(old===4||(old===5&&sev>=4)){ allyDies(a); const t=`${esc(a.n||"Verbündeter")} erleidet eine weitere Verletzung${old===5?" während einer Dauerhaften Verletzung":""} und stirbt. 2 Schattenpunkte (Schrecken).`; return t; }
+  if(old===5){ const t=`${esc(a.n||"Verbündeter")}: weitere Verletzung, die Dauerhafte Verletzung bleibt.`; jS("wunde",t); return t; }
+  const nv=old?Math.min(4,Math.max(old+1,sev)):sev; a.inj=nv; let t=`${esc(a.n||"Verbündeter")}: ${INJA[nv]} Verletzung${old?" (verschlimmert)":""}.`;
+  if(nv>=3&&old<3){ const s=sess(); s.schatten=(s.schatten||0)+1; saveSess(s); t+=" 1 Schattenpunkt (Schrecken)."; }
+  if(nv===4) t+=" Bewusstlos und im Sterben – Erste Hilfe innerhalb etwa einer Stunde (HEILEN oder KOMPETENZ), sonst stirbt er."; jS("wunde",t); return t; }
+function allyDies(a){ a.dead=true; const s=sess(); s.schatten=(s.schatten||0)+2; saveSess(s); jE("schatten","Verlust",`${a.n||"Ein Verbündeter"} ist gefallen. Die Dunkelheit Morias hat einen der Unseren genommen.`); }
+function critCheck(m){ const u=m.und; if(!u||!u.go||!m.grp) return ""; const L=live(m).filter(a=>u.allies.includes(a.id)), all=m.allies.filter(a=>u.allies.includes(a.id));
+  const bad=all.filter(a=>a.dead||(a.inj||0)>=3||(a.ers||0)>=3).length; if(all.length&&bad>=Math.ceil(all.length/2)&&!u.weary){ u.weary=true; return "Mindestens die Hälfte der Verbündeten ist gefallen oder in kritischem Zustand – die Gruppe ist jetzt Erschöpft."; } return ""; }
+
+/* ---------- Reiter: Reise ---------- */
+function newReise(m){ return {step:0,miles:"",left:0,forced:false,days:0,extra:0,ph:"marsch",mBonus:0,ev:null,log:[]}; }
+function pReise(m){
+  const R=m.reise; let h="";
+  if(m.und&&m.und.go) h+=barUnd(m);
+  if(!R) return h+`<div class="mo-sec"><h4>Reise in Moria</h4><p class="mo-small">Marschproben, Moria-Reiseereignisse und Erschöpfung. ${m.grp?"Die Gruppe würfelt MANÖVRIEREN und ZUSAMMENHALT, dein Held REISEN.":"Ohne Gruppe trägt dein Held alles allein."}</p>${bt("rnew","Reise planen",true)}</div>`+pFind(m);
+  const steps=["Reiseweg","Unterwegs","Ankunft"];
+  h+=`<div class="sf">`+steps.map((t,i)=>{ if(i===R.step) return `<div class="sf-s on"><div class="sf-h"><span class="n">${i+1}</span>${t}</div><div class="sf-b">${reiseBody(m,R,i)}</div></div>`;
+    const done=i<R.step; return `<div class="sf-s ${done?"done":"todo"}"><div class="sf-h"><span class="n">${done?"✓":i+1}</span>${t}${done&&i===0?`<small>${R.miles} Meilen</small>`:""}</div></div>`; }).join("")+`</div><div class="dt-row">${bt("rcancel","Reise verwerfen")}</div>`;
+  return h;
+}
+function reiseBody(m,R,i){
+  let h="";
+  if(i===0){
+    h+=`<div class="dt-row"><span class="k">Entfernung</span><input class="dt-in" style="max-width:90px" data-mi="rmiles" value="${esc(R.miles)}" placeholder="Meilen">${bt("rdist","🎲 abstrakt")}<span class="mo-small">Karte: 1 Hexfeld = 2 Meilen; Umwege bis +50 %, viel Auf und Ab bis ×2.</span></div>
+      ${UI.rd?`<p class="mo-small">Zwei Erfolgswürfel ${UI.rd[0]} + ${UI.rd[1]} = ${UI.rd[0]+UI.rd[1]} × 4 = <b>${(UI.rd[0]+UI.rd[1])*4} Meilen</b></p>`:""}
+      ${ck("rforced","Gewaltmarsch (Meilen ÷ 20 statt ÷ 10 Tage; je Tag +1 Erschöpfungspunkt)",R.forced)}
+      <p class="mo-small">Dauer: ${R.miles?`<b>${Math.max(1,Math.ceil((+R.miles)/(R.forced?20:10)))} Tag(e)</b>`:"–"}. Moria ist Dunkles Land: der Ereigniswurf ist Benachteiligt, außer zwischen zwei Zufluchten (Wildes Land).</p>
+      ${+R.miles>0?bt("rstart","Aufbrechen",true):""}`;
+    return h;
+  }
+  if(i===1){
+    const dTot=Math.max(1,Math.ceil((+R.miles)/(R.forced?20:10)))+R.extra;
+    h+=`<div class="mo-bar"><span>Noch <b>${R.left}</b> von ${R.miles} Meilen</span><span>Dauer ${dTot} Tag(e)</span><span>Erschöpfung Held <b>${sess().fatigue||0}</b></span></div>`;
+    if(R.ph==="marsch"){
+      h+=`<h4 style="margin:6px 0 2px;font:700 13px Cinzel,serif">Marschprobe</h4>`;
+      if(m.grp&&!R.mDone){ h+=`<p class="mo-small">1. Die Gruppe würfelt MANÖVRIEREN: je Erfolgssymbol (1W) auf deinen REISEN-Wurf, bei Misserfolg verlierst du (1W).</p>${optRow(m,"o",true)}${bt("rman","MANÖVRIEREN würfeln",true)}${bt("rmanskip","überspringen")}`; }
+      else { h+=`<p class="mo-small">${m.grp?"2. ":""}Dein Held würfelt REISEN${R.mBonus?` (${R.mBonus>0?"+":""}${R.mBonus}W durch die Gruppe)`:""}: Erfolg 6 Meilen + 2 je Erfolgssymbol, Misserfolg 2 Meilen. Danach folgt ein Reiseereignis.</p>${optRow(m,"o",false)}${bt("rreis","REISEN würfeln",true)}`; }
+      h+=resHTML(UI.rr);
+      return h;
+    }
+    if(R.ph==="ev"){
+      const E=R.ev;
+      if(!E){ h+=`<h4 style="margin:6px 0 2px;font:700 13px Cinzel,serif">Reiseereignis</h4>${resHTML(UI.rr)}<p class="mo-small">Heldenwürfel bestimmt das Ereignis (${(sess().hunt||"Dunkles Land")==="Dunkles Land"?"Benachteiligt im Dunklen Land":"Wildes Land: normal"}), der Erfolgswürfel das Detail${m.grp?" und das Ziel (ungerade: dein Held, gerade: die Gruppe)":""}.</p>${bt("revt","Ereignis würfeln",true)}`; return h; }
+      const D=EVD[E.k][E.d-1], tgtGrp=m.grp&&E.d%2===0;
+      h+=`<div class="mo-sec"><h4>${E.n} – ${D[0]}</h4><div class="dt-dice">${E.feats.map((f,j)=>`<span class="dt-d feat ${f===12?"rune":f===11?"eye":""} ${E.feats.length>1&&f!==E.f?"drop":""}">${featHtml(f)}</span>`).join("")}<span class="dt-d">${E.d}</span></div>
+        <p class="mo-small">Ziel: <b>${tgtGrp?"die Gruppe":"dein Held"}</b> · ${EVF[E.k]} · ${E.pts?`${E.pts} Erschöpfungspunkt${E.pts>1?"e":""}`:"keine Erschöpfung"}</p>`;
+      if(!D[1]) h+=`<p class="mo-small"><b>Bemerkenswerte Begegnung</b> – eine eigene Szene (Herausforderung, Kampf, Beratung …). Ein gutes Gelingen gilt als Erfolg.</p>${E.res==null?`${bt("revok","Gut ausgegangen",true)}${bt("revno","Schlecht ausgegangen")}`:""}`;
+      else if(E.res==null){
+        h+=`<p class="mo-small">Probe: ${tgtGrp?`<b>${VN[ALT[D[1]]]}</b>`:`<b>${D[1].toUpperCase()}</b>`}, um ${D[2]}.</p>${optRow(m,"o",tgtGrp)}${bt("revroll","Würfeln",true)}`;
+      }
+      if(E.res!=null){ h+=resHTML(E.rr); h+=`<p class="mo-small"><b>${E.res?"Gelungen":"Misslungen"}.</b> ${(E.applied||[]).join(" ")}</p>`;
+        if(E.k==="et") h+=`<p class="mo-small">Kammer (Zufallssystem): ${kamRoll(E)}</p>`;
+        if(!E.fat){ h+=`<h4 style="margin:8px 0 2px;font:700 13px Cinzel,serif">Erschöpfung</h4><p class="mo-small">Dein Held erhält ${E.pts} Erschöpfungspunkt${E.pts===1?"":"e"}.${m.grp?` Die Gruppe legt eine Erschöpfungsprobe auf ZUSAMMENHALT ab (SG +${E.pts}, Bürde ${(m.und&&m.und.buerde)||"Mittel"}).`:""}</p>`+(m.grp&&E.pts?`${optRow(m,"o",true)}${bt("rfat","Erschöpfungsprobe",true)}`:"")+bt("rfatok",m.grp&&E.pts?"ohne Probe übernehmen":"Übernehmen"); }
+        else { h+=resHTML(E.fr)+`<p class="mo-small">${E.fat}</p>`+(E.fatEye?`<div class="dt-row">${bt("rfe:1","Ein Unbelasteter wird Geschwächt")}${bt("rfe:2","Ein Belasteter +2 Stufen")}${bt("rfe:3","Zwei werden Ermüdet")}</div>`:"")+bt("rnext",R.left>0?"Weiter marschieren":"Zur Ankunft",true); }
+      }
+      return h+`</div>`;
+    }
+  }
+  if(i===2){
+    h+=`<p class="mo-small">Ihr habt das Ziel erreicht nach etwa ${Math.max(1,Math.ceil((+R.miles)/(R.forced?20:10)))+R.extra} Tag(en).${R.forced?" Gewaltmarsch: je Tag +1 Erschöpfungspunkt.":""} Rückkehr zur Zuflucht durch bereits erkundetes Gebiet: eine einzige Reiseprobe – Erfolg: sicher zurück, Misserfolg: ein Reiseereignis.</p>${bt("rend","Reise abschließen",true)}`;
+    return h;
+  }
+  return h;
+}
+function kamRoll(E){ if(!E.kam){ const t=k=>KAM[k].t[R12(d12())]; let bild=t("bild"); if(bild==="Verzaubert") bild="Verzaubert, "+t("bild"); E.kam=[t("typ"),t("zust"),bild,t("her")]; jS("karte",`Kammer: ${E.kam[0]} – ${E.kam[1]}, ${E.kam[2]}. Herausforderung: ${E.kam[3]}`); } return `<b>${E.kam[0]}</b> · ${E.kam[1]} · ${E.kam[2]} · Herausforderung: ${E.kam[3]}`; }
+function applyEv(m,E,ok){
+  const s=sess(), D=EVD[E.k][E.d-1], grpT=m.grp&&E.d%2===0, out=[];
+  const R=m.reise;
+  const tgtAlly=()=>grpT?rndAlly(m,a=>!a.dead):null;
+  if(!ok){
+    if(E.k==="tf"){ s.sb++; out.push("Saurons Blick +1."); if(grpT){ const a=tgtAlly(); if(a){ const v=d12(); out.push(injure(m,a,INJSEV(v))); } } else { s.wounded=true; s.woundDays=null; out.push("Dein Held ist Verwundet."); } }
+    if(E.k==="ld"){ if(grpT){ s.schatten+=2; out.push("Die Gruppe: 2 Schattenpunkte (Schrecken)."); } else { s.schatten+=2; out.push("2 Schattenpunkte (Schrecken)."); } }
+    if(E.k==="wa"){ s.schatten+=1; s.sb++; out.push("1 Schattenpunkt (Schrecken), Saurons Blick +1."); }
+    if(E.k==="et"){ R.extra++; E.pts+=1; out.push("Reise +1 Tag, +1 Erschöpfungspunkt."); }
+    if(E.k==="sw"){ s.schatten+=1; out.push("1 Schattenpunkt (Schrecken)."); }
+  } else {
+    if(E.k==="rw"){ R.extra--; E.pts=0; out.push("Reise −1 Tag, niemand erleidet Erschöpfung."); }
+    if(E.k==="sw"){ const mx=derived().hof; s.hof=Math.min(mx,s.hof+1); out.push("Held und Gruppe +1 Hoffnung."); }
+  }
+  saveSess(s); E.res=ok; E.applied=out; const c=critCheck(m); if(c) out.push(c);
+  jE("reise",E.n,`${D[0]}: ${ok?"gemeistert":"misslungen"}. ${out.join(" ")}`);
+}
+function pFind(m){ return `<div class="mo-sec"><h4>Suchen und Finden</h4><p class="mo-small">Eine Landmarke, deren ungefähre Lage ihr kennt: Reise in die Gegend, dann UNTERSUCHEN – Berühmt normal, Unbekannt (1W) weniger, Versteckt nur mit Magischem Erfolg. Misserfolg: einmal Moria-Reiseereignis.</p><div class="dt-row">${ch("fk:0","Berühmt",UI.fk===0)}${ch("fk:-1","Unbekannt",UI.fk===-1)}${ch("fk:9","Versteckt",UI.fk===9)}${bt("fgo","UNTERSUCHEN würfeln")}</div>${resHTML(UI.fr)}</div>`; }
+
+/* ---------- Reiter: Hilfen ---------- */
+function pHilf(m){
+  const s=sess(), th=REGION[s.hunt]+s.huntMod; let h="";
+  h+=`<div class="mo-sec"><h4>Saurons Blick in Moria</h4><div class="dt-row">${step("sb",s.sb)}<span class="mo-small">Jagdschwelle ${th}</span></div>
+    <div class="dt-row"><span class="k">Lärm</span>${bt("sbp:1","Gering +1")}${bt("sbp:2","Laut +2")}${bt("sbp:3","Massiv +3")}</div>
+    <div class="dt-row"><span class="k">Feinde entkommen</span>${bt("sbp:1","Ein Einzelner +1")}${bt("sbp:2","Ein Bote +2")}${bt("sbp:3","Bote, weitere in der Nähe +3")}</div>
+    <div class="dt-row"><span class="k">Enthüllung</span>${bt("hrev:auto","Erfolgswürfel: welche Tabelle?")}${Object.entries(REV).map(([k,x])=>bt("hrev:"+k,x.n)).join("")}</div>${UI.hrev?`<div class="mo-small" style="margin:4px 0">${UI.hrev}</div>`:""}</div>`;
+  h+=`<div class="mo-sec"><h4>Zufallssystem für Kammern (S. 44–48)</h4>${bt("hkam","Kammer auswürfeln",true)}${UI.hkam?`<p class="mo-small">${UI.hkam}</p>`:""}</div>`;
+  h+=`<div class="mo-sec"><h4>Zufallssystem für Orkbanden (S. 49)</h4><div class="dt-row"><span class="k">Helden</span>${step("hork",UI.hork||1)}${bt("horkgo","Orkbande würfeln",true)}</div>${UI.horkr?`<p class="mo-small">${UI.horkr}</p>`:""}</div>`;
+  h+=`<div class="mo-sec"><h4>Wasser in Moria (S. 36)</h4>${bt("hwas","Wasserstelle würfeln")}${UI.hwas?`<p class="mo-small">${UI.hwas}</p>`:""}</div>`;
+  h+=`<div class="mo-sec"><h4>Glück und Unglück (S. 210)</h4><p class="mo-small">Für dramatische Augenblicke: Rune bei einer gelungenen Aktion → Glück, Auge bei einem Misserfolg → Unglück.</p>${bt("hgl:1","Glück")}${bt("hgl:0","Unglück")}${UI.hgl?`<p class="mo-small">${UI.hgl}</p>`:""}</div>`;
+  h+=pHilf2();
+  h+=`<div class="mo-sec"><h4>Tabellen für Verbündete und Ziele</h4><p class="mo-small">Gaben, Eigenarten und Unternehmungsziele ansehen und eigene Einträge ergänzen.</p>${bt("tab:tab","Tabellen öffnen")}</div>`;
+  h+=`<div class="mo-sec"><h4>Moria-Wahnsinn (S. 43)</h4><p class="mo-small">Nur Zwerge: Statt des üblichen Wahnsinnsanfalls kann ein Zwerg vom Moria-Wahnsinn befallen werden und erhält einen Makel: #1 ${MAKEL[0]} · #2 ${MAKEL[1]} · #3 ${MAKEL[2]} · #4 ${MAKEL[3]}.</p></div>`;
+  return h;
+}
+function revRoll(k){ const x=REV[k], f=d12(), e=x.t[R12(f)]; return `<b>${x.n}</b> <span class="dt-d feat ${f===12?"rune":f===11?"eye":""}">${featHtml(f)}</span> <b>${e[0]}</b> – ${e[1]} <span class="mo-small">(${x.p})</span>`; }
+function actS2(k,p,val,m){
+  const R=m.reise, o=UI.ro;
+  switch(k){
+    case "oadv": o.adv=o.adv===+p?0:+p; return 1;
+    case "ohope": o.hope=!!val; return 1;
+    case "ogift": o.gift=p; return 1;
+    case "rnew": m.reise=newReise(m); UI.rr=null; UI.rd=null; return 1;
+    case "rcancel": m.reise=null; return 1;
+    case "rdist": UI.rd=[d6(),d6()]; R.miles=String((UI.rd[0]+UI.rd[1])*4); return 1;
+    case "rforced": R.forced=!!val; return 1;
+    case "rstart": R.step=1; R.left=+R.miles; R.ph="marsch"; R.mDone=false; R.mBonus=0; UI.rr=null; jE("reise","Reise in Moria",`Wir machten uns auf einen Weg von etwa ${R.miles} Meilen durch die Dunkelheit${R.forced?", im Gewaltmarsch":""}.`); return 1;
+    case "rman": { const r=grpRoll(m,"manoevrieren",o); R.mBonus=r.ok?1+r.icons:-1; R.mDone=true; r.notes.push(r.ok?`REISEN-Wurf +${1+r.icons}W.`:"REISEN-Wurf −1W."); UI.rr=r; UI.ro={adv:0,hope:false,gift:""}; return 1; }
+    case "rmanskip": R.mDone=true; R.mBonus=0; return 1;
+    case "rreis": { const r=heroRoll("Reisen",Object.assign({},o,{bonus:R.mBonus})); const mi=r.ok?6+2*r.icons:2; R.left=Math.max(0,R.left-mi); r.notes.push(`Ihr legt ${mi} Meilen zurück.`); UI.rr=r; UI.ro={adv:0,hope:false,gift:""}; R.ph="ev"; R.ev=null; return 1; }
+    case "revt": { const dark=(sess().hunt||"Dunkles Land")==="Dunkles Land"; const feats=dark?[d12(),d12()]:[d12()]; const f=dark?(featRank(feats[0])<=featRank(feats[1])?feats[0]:feats[1]):feats[0];
+      const e=pick12(EVT,f); R.ev={feats,f,k:e[3],n:e[1],pts:e[2],d:d6(),res:null}; UI.rr=null; return 1; }
+    case "revroll": { const E=R.ev, D=EVD[E.k][E.d-1], g=m.grp&&E.d%2===0; const r=g?grpRoll(m,ALT[D[1]],o):heroRoll(D[1],o); E.rr=r; UI.rr=null; UI.ro={adv:0,hope:false,gift:""}; applyEv(m,E,r.ok); return 1; }
+    case "revok": applyEv(m,R.ev,true); return 1;
+    case "revno": applyEv(m,R.ev,false); return 1;
+    case "rfat": case "rfatok": { const E=R.ev, s=sess(); s.fatigue=(s.fatigue||0)+E.pts; saveSess(s); let t=`Dein Held: +${E.pts} Erschöpfung (jetzt ${s.fatigue}).`;
+      if(k==="rfat"){ const bd=BUERDE_D[(m.und&&m.und.buerde)||"Mittel"]||0; const r=grpRoll(m,"zusammenhalt",Object.assign({},o,{bonus:bd,sgAdd:E.pts})); E.fr=r; UI.ro={adv:0,hope:false,gift:""};
+        if(!r.ok){ if(r.kept===11){ E.fatEye=true; t+=" Erschöpfungsprobe mit Auge misslungen – wähle eine Folge:"; } else { const a=rndAlly(m,a=>(a.ers||0)<4); if(a){ a.ers=(a.ers||0)+1; t+=` Erschöpfungsprobe misslungen: ${esc(a.n||"?")} ist jetzt ${ERS[a.ers]}.`; } } } else t+=" Die Gruppe hält durch."; }
+      const c=critCheck(m); if(c) t+=" "+c; E.fat=t; jS("rast",t); return 1; }
+    case "rfe": { const E=R.ev; let t="";
+      if(p==="1"){ const a=rndAlly(m,a=>!(a.ers||0)); if(a){ a.ers=2; t=`${esc(a.n)} ist Geschwächt.`; } }
+      if(p==="2"){ const a=rndAlly(m,a=>(a.ers||0)>0&&a.ers<4); if(a){ a.ers=Math.min(4,a.ers+2); t=`${esc(a.n)} ist jetzt ${ERS[a.ers]}.`; } }
+      if(p==="3"){ for(let i=0;i<2;i++){ const a=rndAlly(m,a=>!(a.ers||0)); if(a){ a.ers=1; t+=`${esc(a.n)} ist Ermüdet. `; } } }
+      E.fatEye=false; E.fat+=" "+(t||"Niemand passend – keine Änderung."); const c=critCheck(m); if(c) E.fat+=" "+c; return 1; }
+    case "rnext": if(R.left>0){ R.ph="marsch"; R.mDone=false; R.mBonus=0; R.ev=null; UI.rr=null; } else { R.step=2; } return 1;
+    case "rend": { if(R.forced){ const s=sess(); const d=Math.max(1,Math.ceil((+R.miles)/20))+R.extra; s.fatigue=(s.fatigue||0)+d; saveSess(s); } jS("reise",`Wir erreichten unser Ziel nach etwa ${(n=>n+(n===1?" Tag":" Tagen"))(Math.max(1,Math.ceil((+R.miles)/(R.forced?20:10)))+(R.extra||0))}.`); m.reise=null; toast("Ziel erreicht."); return 1; }
+    case "fk": UI.fk=+p; return 1;
+    case "fgo": { const fk=UI.fk||0; const r=heroRoll("Untersuchen",{bonus:fk===-1?-1:0}); if(fk===9) r.notes.push(r.ok&&r.icons>=1?"Magischer Erfolg nötig – prüfe, ob du ihn erzielt hast.":"Versteckt: nur mit Magischem Erfolg zu finden."); r.notes.push(r.ok?"Ihr findet die Landmarke (oder erfahrt, dass sie nicht hier ist).":"Nicht gefunden – würfelt einmal ein Moria-Reiseereignis."); UI.fr=r; return 1; }
+    case "sbp": { const s=sess(); s.sb=(s.sb||0)+(+p); saveSess(s); toast(`Saurons Blick +${p} (jetzt ${s.sb}).`); return 1; }
+    case "hrev": { if(p==="auto"){ const d=d6(); const k2=d<=3?"dv":d<=5?"oa":"sd"; UI.hrev=`Erfolgswürfel <span class="dt-d">${d}</span> → `+revRoll(k2); } else UI.hrev=revRoll(p); jE("blick","Enthüllung",UI.hrev.replace(/^Erfolgswürfel.*?→ /,"").replace(/\(S\. [^)]*\)/,"")); return 1; }
+    case "hhort": { const d=d6(); UI.hhort=`<span class="dt-d">${d}</span> <b>${d<=3?"Klein":d<=5?"Bedeutend":"Sagenhaft"}</b>`; return 1; }
+    case "hkam": { const E={}; UI.hkam=kamRoll(E); return 1; }
+    case "hork": UI.hork=Math.max(1,Math.min(8,(UI.hork||1)+(+p))); return 1;
+    case "horkgo": { const f=d12(), L=pick12(ORKL,f); const ds=[]; for(let i=0;i<(UI.hork||1);i++) ds.push(d6()); UI.horkr=`Anführer <span class="dt-d feat ${f===12?"rune":f===11?"eye":""}">${featHtml(f)}</span> <b>${L[1]}</b><br>`+ds.map(d=>`<span class="dt-d">${d}</span> ${ORKF[d]}`).join("<br>"); jS("kampf","Eine Orkbande: "+L[1]+"; dazu "+ds.map(d=>ORKF[d]).join(", ")+"."); return 1; }
+    case "hwas": { const f=d12(), w=pick12(WASSER,f); UI.hwas=`<span class="dt-d feat ${f===12?"rune":f===11?"eye":""}">${featHtml(f)}</span> <b>${w[1]}</b>`; jS("reise","Wasserstelle: "+w[1]+"."); return 1; }
+    case "hgl": { const f=d12(), arr=p==="1"?GLUECK:UNGLUECK, t=arr[R12(f)]; const s=sess(); if(R12(f)===0){ s.sb=Math.max(0,(s.sb||0)+(p==="1"?-1:2)); saveSess(s); } UI.hgl=`<span class="dt-d feat ${f===12?"rune":f===11?"eye":""}">${featHtml(f)}</span> <b>${t}</b>`; jS(p==="1"?"glueck":"blick",(p==="1"?"Glück: ":"Unglück: ")+t+"."); return 1; }
+    case "aprobe": { const r=grpRoll(m,"zusammenhalt",Object.assign({},o,{sgAdd:UI.risk||0})); UI.ap=r; UI.ro={adv:0,hope:false,gift:""};
+      if(!r.ok){ if(r.kept===11) r.notes.push("Misserfolg mit Auge: würfle für zwei Verbündete oder verschlimmere eine Verletzung um einen Grad (Buttons unten)."); const a=rndAlly(m,a=>!a.dead); if(a) r.notes.push(injure(m,a,INJSEV(d12()))); const c=critCheck(m); if(c) r.notes.push(c); } else r.notes.push("Die Verbündeten bleiben unversehrt."); return 1; }
+    case "risk": UI.risk=+p; return 1;
+    case "ainj2": { const a=rndAlly(m,a=>!a.dead); if(a) UI.ap.notes.push(injure(m,a,INJSEV(d12()))); return 1; }
+  }
+  return 0;
+}
+function pAus(m){ return `<div class="mo-sec"><h4>Ausdauerprobe der Verbündeten (S. 203)</h4><p class="mo-small">Statt Ausdauer zu verlieren, würfelt die Gruppe ZUSAMMENHALT, SG erhöht durch das Verletzungsrisiko (im Kampf zusätzlich + Macht des Gegners). Misserfolg: ein Verbündeter wird verletzt.</p><div class="dt-row"><span class="k">Risiko</span>${RISK.map(([n,v])=>ch("risk:"+v,`${n} +${v}`,(UI.risk||0)===v)).join("")}</div>${optRow(m,"o",true)}${bt("aprobe","Ausdauerprobe",true)}${resHTML(UI.ap)}${UI.ap&&!UI.ap.ok&&UI.ap.kept===11?bt("ainj2","Zweiten Verbündeten verletzen"):""}</div>`; }
+
+/* ================= Stufe 3: Schlachten (S. 213–217) ================= */
+const KP=[[[0,0],"Horde",3,12],[[1,4],"Kriegsbande",2,9],[[5,10],"Meute",1,6],[[11,11],"Spähtrupp",0,3]];
+const AUFG=[["Einfach",3],["Mühselig",6],["Entmutigend",9],["Übermächtig",12]];
+const ASPEKT=["Stacheldraht und hinterhältige Wehranlagen","Beengte Gänge und Kammern","Pfade, die in die Höhe führen","Weitläufige Halle mit hohen Säulen","Zerklüftetes oder brüchiges Gelände","Rauch oder Dampf verdeckt die Sicht","Brücke über einen Abgrund oder eine Grube","Fließende Gewässer","Behelfsmäßige Barrikaden","Endlose Treppen","Minenschächte und schwere Ausrüstung","Sonnendurchfluteter Raum"];
+const FOKUS={bef:["Befehligen","KRIEGSKUNST: Erfolg +1W auf den Schlagabtausch und +1W je Erfolgssymbol; Misserfolg: temporäre Erschwernis „Durcheinander in den eigenen Reihen“."],
+  insp:["Inspirieren","ERMUTIGEN: Erfolg – Gruppe Inspiriert, bis ein Schlagabtausch misslingt; mit Erfolgssymbol auch Erschöpft und Verzweifelt ignorieren. Misserfolg: 1 Schattenpunkt."],
+  kampf:["Kämpfen","Angriff gegen SG + Macht: Erfolg −1 Widerstand des Gegners, mit Erfolgssymbol zusätzlich +1W auf den Schlagabtausch. Misserfolg: zwei Erfolgswürfel als Ausdauerverlust."],
+  duell:["Duellieren","Gegen einen Erzfeind: der Kampf läuft nach den normalen Kampfregeln. Danach zurück zur Schlacht."]};
+const HALT={agg:["Aggressiv","Schlagabtausch Benachteiligt; der Gegner (oder das Ziel) verliert sofort 1 Widerstand, egal wie der Wurf ausgeht."],aus:["Ausgewogen","Keine Auswirkung."],ges:["Geschützt","Schlagabtausch Bevorzugt; Erfolgssymbole zählen nicht."],flie:["Fliehend","Nur zum Rückzug: MANÖVRIEREN statt KRIEG."]};
+const RUECK=[["Verheerender Treffer","Benachteiligte Ausdauerprobe; misslingt sie, ist auch der Wurf auf Verletzungsschwere Benachteiligt.",null],
+ ["Ein Verbündeter gerät in Gefahr","Permanente Erschwernis – entfernst du sie nicht beim nächsten Schlagabtausch, wird er verletzt (Verletzungsschwere Benachteiligt).","Verbündeter in Gefahr"],
+ ["Dein Held wird überrascht","WAHRNEHMUNG gegen den Angriff – sonst eine Wunde.",null],
+ ["Das Gelände bevorteilt den Feind","Erfolgreicher MANÖVRIEREN-Wurf, sonst Ausdauerprobe und permanente Erschwernis „Schwieriges Gelände“.",null],
+ ["Feinde flankieren euch","Permanente Erschwernis.","Ausmanövriert"],
+ ["Rauch oder Schatten verbergen die Feinde","Permanente Erschwernis.","Anhaltende Dunkelheit"],
+ ["Abgeschnitten von den Verbündeten","Keine Vorzüge aus dem Anführer-Fokus beim nächsten Schlagabtausch; im Duell ist er Benachteiligt.",null],
+ ["Grausame Gestalt","2 Schattenpunkte (Schrecken) und permanente Erschwernis.","Hasserfüllte Feinde"],
+ ["Flucht ist unmöglich","Schlagabtausch Benachteiligt, solange ihr flieht; wiederholt sich das: permanente Erschwernis „Es sind zu viele“.",null],
+ ["Verstärkung ist unterwegs","Widerstand des Gegners +3.",null],
+ ["Ein Erzfeind erscheint","Ist er schon da, wütet er: (2W) statt (1W) Abzug beim nächsten Schlagabtausch.",null],
+ ["Deine Gruppe wankt","ZUSAMMENHALT – sonst permanente Erschwernis.","Versagende Moral"]];
+function newSch(m){ return {ph:"setup",kp:null,macht:0,wid:0,widMax:0,erz:0,aufg:null,asp:[],vz:[],er:[],round:1,fokus:null,haltung:"aus",insp:false,cut:false,rage:false,bonus:0,pool:0,last:null,fr:null,rb:null,log:[]}; }
+function schDice(m,S){ const krieg=S.haltung==="flie"?"manoevrieren":"krieg"; const v=veranl(m,m.und&&m.und.go?m.und:null)[krieg];
+  const vz=S.vz.length, er=S.er.length, erz=S.erz?(S.rage?2:1):0, fb=S.cut?0:S.bonus; return {krieg,base:v,vz,er,erz,fb,tot:v+vz-er-erz+fb}; }
+function pSch(m){
+  if(!m.grp) return `<div class="mo-sec"><h4>Schlachten</h4><p class="mo-small">Schlachten sind für eine Gruppe von Verbündeten gedacht. Allein oder mit deiner Gemeinschaft nutzt du den normalen Kampf.</p></div>`;
+  const S=m.sch; let h=m.und&&m.und.go?barUnd(m):"";
+  if(!S) return h+`<div class="mo-sec"><h4>Schlacht</h4><p class="mo-small">Kriegspartei, Aufgabe und Schlachtfeld festlegen, in Stellung gehen und Schlagabtausch für Schlagabtausch kämpfen.</p>${bt("snew","Schlacht beginnen",true)}${bt("seinz","Einzelner unbedeutender Feind")}${resHTML(UI.sz)}</div>`;
+  const chips=(arr,kind)=>arr.map((x,i)=>`<span class="dt-chip on" style="cursor:default">${esc(x.n)}${x.p?" ●":" ○"} <b data-ma="${kind}del:${i}" style="cursor:pointer;margin-left:4px">×</b></span>`).join("")||`<span class="mo-small">keine</span>`;
+  h+=`<div class="mo-sec"><h4>Kriegspartei</h4>`;
+  if(S.ph==="setup"){
+    const sz=SIZE((m.und&&m.und.go?m.und.allies:live(m)).length||0);
+    h+=`<div class="dt-row">${bt("skp","Größenordnung würfeln")}<span class="mo-small">${sz&&sz.k==="gross"?"Große Gruppe: Wurf Benachteiligt":sz&&sz.k==="klein"?"Kleine Gruppe: Wurf Bevorzugt":""}</span></div>
+      <div class="dt-row">${KP.map(k=>ch("skps:"+k[1],`${k[1]} ${k[2]}/${k[3]}`,S.kp===k[1])).join("")}</div>
+      <div class="dt-row"><span class="k">Macht</span>${step("smacht",S.macht)}<span class="k">Widerstand</span>${step("swid",S.wid)}</div>
+      <div class="dt-row"><span class="k">Erzfeind</span>${ch("serz:0","keiner",S.erz===0)}${ch("serz:1","Gering (+1 W.)",S.erz===1)}${ch("serz:2","Mächtig (+1 M., +3 W.)",S.erz===2)}${bt("serzr","🎲")}</div>
+      <div class="dt-row"><span class="k">Aufgabe</span>${ch("saufg:","nur Feinde besiegen",!S.aufg)}${AUFG.map(a=>ch("saufg:"+a[1],`${a[0]} ${a[1]}`,S.aufg&&S.aufg.wMax===a[1])).join("")}</div>
+      ${S.aufg?`<div class="dt-row"><span class="k">Ziel</span><input class="dt-in" data-mi="saufgn" value="${esc(S.aufg.n)}" placeholder="z. B. Tür halten, Gefangene befreien, fliehen"></div>`:""}
+      <div class="dt-row"><span class="k">Schlachtfeld</span>${bt("sasp","Aspekt würfeln")}${S.asp.map((a,i)=>`<span class="dt-chip on" style="cursor:default">${a} <b data-ma="saspdel:${i}" style="cursor:pointer">×</b></span>`).join("")}</div>
+      <p class="mo-small">Bei Erzfeind verlierst du (1W) auf jeden Schlagabtausch. Mehr zum Erzfeind: S. 214.</p>
+      <h4 style="margin:8px 0 2px">In Stellung gehen</h4><p class="mo-small">KRIEGSKUNST deines Helden: Erfolg (1W) temporärer Vorzug „Überlegen“ (Rune: permanent); Misserfolg temporäre Erschwernis „Überrumpelt“ (Auge: permanent). Überrascht? Benachteiligt. Vorgewarnt, Hinterhalt gelegt oder befestigt? Bevorzugt.</p>
+      ${optRow(m,"o",false)}${S.wid>0?bt("sstell","KRIEGSKUNST würfeln",true)+bt("sstellskip","ohne Wurf beginnen"):`<p class="mo-small"><b>Erst Größenordnung und Widerstand festlegen.</b></p>`}${resHTML(S.fr)}`;
+    return h+`</div><div class="dt-row">${bt("sabort","Schlacht verwerfen")}</div>`;
+  }
+  h+=`<div class="mo-bar"><span>${esc(S.kp||"Kriegspartei")}: Macht <b>${S.macht}</b></span><span>Widerstand <b>${Math.max(0,S.wid)}</b>/${S.widMax}</span>${S.aufg?`<span>${esc(S.aufg.n||"Aufgabe")}: <b>${Math.max(0,S.aufg.w)}</b>/${S.aufg.wMax}</span>`:""}${S.erz?`<span>Erzfeind ${S.erz===2?"mächtig":"gering"}${S.rage?" – wütet":""}</span>`:""}<span>Runde ${S.round}</span></div>
+    <div class="dt-row">${bt("swid:-1","Widerstand −1")}${bt("swid:1","+1")}${S.aufg?bt("saw:-1","Aufgabe −1"):""}</div>
+    ${S.asp.length?`<p class="mo-small">Schlachtfeld: ${S.asp.join(" · ")}</p>`:""}
+    <div class="dt-row"><span class="k">Vorzüge</span>${chips(S.vz,"svz")}<input class="dt-in" style="max-width:150px" data-mi="svzn" placeholder="+ Vorzug"></div>
+    <div class="dt-row"><span class="k">Erschwernisse</span>${chips(S.er,"ser")}<input class="dt-in" style="max-width:150px" data-mi="sern" placeholder="+ Erschwernis"></div>
+    <p class="mo-small">● permanent · ○ temporär. Neue Einträge über das Feld (Enter) – sie gelten als permanent; zum Umschalten antippen ist nicht nötig, temporäre setzt die App selbst.</p></div>`;
+  if(S.ph==="end"){ return h+`<div class="mo-sec"><h4>Die Schlacht ist vorüber</h4><p class="mo-small">${S.endTxt||""}</p>${bt("sclose","Schlacht abschließen",true)}</div>`; }
+  /* Runde */
+  h+=`<div class="mo-sec"><h4>Runde ${S.round}</h4>`;
+  h+=`<p class="mo-small"><b>1. Anführer-Fokus</b></p><div class="dt-row">${Object.entries(FOKUS).map(([k,x])=>ch("sfok:"+k,x[0],S.fokus===k)).join("")}</div>`;
+  if(S.fokus){ h+=`<p class="mo-small">${FOKUS[S.fokus][1]}</p>`;
+    if(!S.fdone){ if(S.fokus==="bef") h+=optRow(m,"o",false)+bt("sfroll","KRIEGSKUNST würfeln",true);
+      if(S.fokus==="insp") h+=optRow(m,"o",false)+bt("sfroll","ERMUTIGEN würfeln",true);
+      if(S.fokus==="kampf"){ const W=gear().weapons; h+=`<div class="dt-row">${W.map((w,i)=>ch("swpn:"+i,esc(w.n),(UI.swpn||0)===i)).join("")}</div>`+optRow(m,"o",false)+bt("sfroll","Angreifen",true); }
+      if(S.fokus==="duell") h+=`<p class="mo-small">Öffne den Kampf, trage den Erzfeind ein und kämpfe drei Nahkampfrunden. Jeder Erfolg, den die Gruppe für „Dem Erzfeind zusetzen“ ausgibt, ist ein Bonuswürfel in diesem Duell.</p>${bt("sduell","Kampf öffnen")}${bt("sfskip","Duell beendet")}`;
+      if(S.fokus!=="duell") h+=bt("sfskip","ohne Wurf");
+    }
+    h+=resHTML(S.fr2);
+  }
+  if(S.fdone||!S.fokus){ }
+  if(S.fdone){
+    const d=schDice(m,S);
+    h+=`<p class="mo-small" style="margin-top:8px"><b>2. Haltung der Gruppe</b></p><div class="dt-row">${Object.entries(HALT).map(([k,x])=>ch("shalt:"+k,x[0],S.haltung===k)).join("")}</div><p class="mo-small">${HALT[S.haltung][1]}</p>
+      <p class="mo-small" style="margin-top:8px"><b>3. Schlagabtausch</b> – ${VN[d.krieg].toUpperCase()} ${d.base}${d.vz?` +${d.vz} Vorzüge`:""}${d.er?` −${d.er} Erschwernisse`:""}${d.erz?` −${d.erz} Erzfeind`:""}${d.fb?` +${d.fb} Anführer`:""}${S.cut&&S.bonus?" (Anführer-Bonus entfällt: abgeschnitten)":""} = <b>${Math.max(0,d.tot)}W</b> gegen SG ${20-bereit(m)+S.macht}${S.insp?" · Inspiriert":""}</p>
+      ${optRow(m,"o",true)}${S.res==null?bt("sroll","Schlagabtausch würfeln",true):""}${resHTML(S.rr)}`;
+    if(S.res===true){ h+=`<p class="mo-small"><b>4. Erfolge ausgeben: ${S.pool} übrig</b></p><div class="dt-row">${S.pool>0?bt("ssp:ang","Angriff: Widerstand −1")+(S.aufg?bt("ssp:auf","Aufgabe −1"):"")+(S.er.some(x=>x.p)?bt("ssp:er","Erschwernis beseitigen"):"")+bt("ssp:vt","Vorzug (temporär)")+(S.pool>=2?bt("ssp:vp","Vorzug permanent (2)"):"")+(S.erz?bt("ssp:erz","Dem Erzfeind zusetzen"):""):""}</div>${S.erzB?`<p class="mo-small">Bonuswürfel gegen den Erzfeind: <b>${S.erzB}</b> (einmal je Wurf, vor dem nächsten Schlagabtausch verbrauchen)</p>`:""}`; }
+    if(S.res===false){ h+=`<p class="mo-small"><b>Misserfolg.</b> Die Gruppe legt eine Ausdauerprobe ab (SG + Macht); alle Vorzüge sind verloren.${S.rb!=null?"":""}</p>${bt("saus","Ausdauerprobe der Gruppe",true)}${resHTML(UI.ap)}`;
+      if(S.rbk!=null){ const R=RUECK[S.rbk]; h+=`<div class="sf-warn"><b>Rückschlag: ${R[0]}</b> – ${R[1]}</div>`; } }
+    if(S.res!=null) h+=`<div class="dt-row" style="margin-top:6px">${bt("snext","Nächste Runde",true)}${bt("sendv","Sieg")}${bt("sendf","Flucht oder Niederlage")}</div>`;
+  }
+  return h+`</div><div class="dt-row">${bt("sabort","Schlacht verwerfen")}</div>`;
+}
+function schStartLog(S){ jE("kampf","Schlacht",`Wir stellten uns einer ${S.kp||"Kriegspartei"} (Macht ${S.macht}, Widerstand ${S.wid})${S.erz?", angeführt von einem "+(S.erz===2?"mächtigen":"geringeren")+" Erzfeind":""}${S.aufg?". Unser Ziel: "+(S.aufg.n||"eine Aufgabe")+" (Widerstand "+S.aufg.w+")":""}${S.asp.length?". Schlachtfeld: "+S.asp.join(", "):""}.`); }
+function schEnd(S,t){ S.ph="end"; S.endTxt=t; jE("kampf","Ausgang der Schlacht",t); }
+function actS3(k,p,val,m){
+  const S=m.sch, o=UI.ro, clr=()=>{UI.ro={adv:0,hope:false,gift:""};};
+  switch(k){
+    case "snew": m.sch=newSch(m); return 1;
+    case "sabort": case "sclose": m.sch=null; return 1;
+    case "seinz": { const r=grpRoll(m,"krieg",o); clr(); r.notes.push(r.ok?"Der Feind ist besiegt.":"Der Feind ist besiegt – aber ihr zahlt einen Preis, z. B. eine Ausdauerprobe (unter „Gruppe“)."); UI.sz=r; return 1; }
+    case "skp": { const sz=SIZE((m.und&&m.und.go?m.und.allies:live(m)).length||0); const a=d12(), b=d12(); let f=a; if(sz&&sz.k==="gross") f=featRank(a)<=featRank(b)?a:b; if(sz&&sz.k==="klein") f=featRank(a)>=featRank(b)?a:b;
+      const e=pick12(KP,f); S.kp=e[1]; S.macht=e[2]; S.wid=e[3]; if(S.erz===1) S.wid+=1; if(S.erz===2){ S.macht+=1; S.wid+=3; } toast(`${e[1]}: Macht ${S.macht}, Widerstand ${S.wid}`); return 1; }
+    case "skps": { const e=KP.find(x=>x[1]===p); S.kp=e[1]; S.macht=e[2]+(S.erz===2?1:0); S.wid=e[3]+(S.erz===1?1:S.erz===2?3:0); return 1; }
+    case "smacht": S.macht=Math.max(0,S.macht+(+p)); return 1;
+    case "swid": S.wid=Math.max(0,S.wid+(+p)); if(S.ph==="round"&&S.wid<=0) schEnd(S,"Der Widerstand der Feinde ist gebrochen – Sieg."); return 1;
+    case "saw": S.aufg.w=Math.max(0,S.aufg.w+(+p)); if(S.aufg.w<=0) schEnd(S,`Aufgabe erfüllt: ${S.aufg.n||"Ziel erreicht"}.`); return 1;
+    case "serz": { const old=S.erz, n=+p; const dm=[0,0,1][n]-[0,0,1][old], dw=[0,1,3][n]-[0,1,3][old]; S.erz=n; if(S.kp){ S.macht+=dm; S.wid+=dw; } return 1; }
+    case "serzr": { const d=d6(); return act("serz:"+(d<=3?0:d<=5?1:2)),2; }
+    case "saufg": S.aufg=p?{n:(S.aufg&&S.aufg.n)||"",w:+p,wMax:+p}:null; return 1;
+    case "sasp": S.asp.push(ASPEKT[R12(d12())]); return 1;
+    case "saspdel": S.asp.splice(+p,1); return 1;
+    case "sstell": { const r=heroRoll("Kriegskunst",o); clr();
+      if(r.ok) S.vz.push({n:"Überlegen",p:r.kept===12}); else S.er.push({n:"Überrumpelt",p:r.kept===11});
+      r.notes.push(r.ok?`Vorzug „Überlegen“ (${r.kept===12?"permanent":"temporär"}).`:`Erschwernis „Überrumpelt“ (${r.kept===11?"permanent":"temporär"}).`); S.fr=r; S.widMax=S.wid; S.ph="round"; if(S.aufg) S.aufg.wMax=S.aufg.w; schStartLog(S); return 1; }
+    case "sstellskip": S.widMax=S.wid; S.ph="round"; schStartLog(S); return 1;
+    case "svzdel": S.vz.splice(+p,1); return 1;
+    case "serdel": S.er.splice(+p,1); return 1;
+    case "sfok": if(!S.fdone){ S.fokus=p; } return 1;
+    case "swpn": UI.swpn=+p; return 1;
+    case "sfroll": { let r;
+      if(S.fokus==="bef"){ r=heroRoll("Kriegskunst",o); if(r.ok){ S.bonus=1+r.icons; r.notes.push(`Schlagabtausch +${S.bonus}W.`); } else { S.er.push({n:"Durcheinander in den eigenen Reihen",p:false}); r.notes.push("Temporäre Erschwernis „Durcheinander in den eigenen Reihen“."); } }
+      if(S.fokus==="insp"){ r=heroRoll("Ermutigen",o); if(r.ok){ S.insp=true; r.notes.push(r.icons?"Gruppe Inspiriert – Erschöpft und Verzweifelt werden ignoriert, bis ein Schlagabtausch misslingt.":"Gruppe Inspiriert, bis ein Schlagabtausch misslingt."); if(r.icons&&m.und) m.und.wearyOff=true; } else { const s=sess(); s.schatten++; saveSess(s); r.notes.push("1 Schattenpunkt."); } }
+      if(S.fokus==="kampf"){ const w=gear().weapons[UI.swpn||0]; const s=sess(), st=states(s), cf=attackCfg(UI.swpn||0); let dice=cf.dice; if(o.hope&&s.hof>0){ s.hof--; dice++; }
+        r=doRoll({dice,sg:derived().sg.kraft+S.macht,adv:o.adv||0,weary:st.weary,desperate:st.desperate}); r.lbl=(w?w.n:"Angriff").toUpperCase(); r.notes=[];
+        if(r.ok){ S.wid=Math.max(0,S.wid-1); r.notes.push("Widerstand des Gegners −1."); if(r.icons){ S.bonus=1; r.notes.push("Eine Lücke: Schlagabtausch +1W."); } }
+        else { const l=d6()+d6(); s.aus=Math.max(0,s.aus-l); r.notes.push(`Ausdauerverlust ${l} (jetzt ${s.aus}).`); }
+        saveSess(s); if(S.wid<=0) schEnd(S,"Der Widerstand der Feinde ist gebrochen – Sieg."); }
+      clr(); S.fr2=r; S.fdone=true; return 1; }
+    case "sfskip": S.fdone=true; if(!S.fokus) S.fokus="duell"; return 1;
+    case "sduell": UI.open=false; setScene("kampf"); return 1;
+    case "shalt": S.haltung=p; return 1;
+    case "sroll": { const d=schDice(m,S), insp=S.insp; let adv=o.adv||0; if(S.haltung==="agg") adv=-1; if(S.haltung==="ges") adv=1; if(S.haltung==="flie"&&S.noflee) adv=-1;
+      if(S.haltung==="agg"){ if(S.aufg&&S.aufg.n&&/flie|rückzug/i.test(S.aufg.n)) S.aufg.w--; else S.wid--; }
+      const r=grpRoll(m,d.krieg,Object.assign({},o,{bonus:d.tot-d.base,sgAdd:S.macht,adv,insp})); clr();
+      S.vz=S.vz.filter(x=>x.p); S.er=S.er.filter(x=>x.p); S.rage=false;
+      if(r.ok){ S.res=true; S.pool=1+(S.haltung==="ges"?0:r.icons); }
+      else { S.res=false; S.vz=[]; S.insp=false; if(r.kept===11){ S.rbk=R12(d12()); const R=RUECK[S.rbk]; if(R[2]) S.er.push({n:R[2],p:true}); if(S.rbk===7){ const s=sess(); s.schatten+=2; saveSess(s); } if(S.rbk===9) S.wid+=3; if(S.rbk===10&&S.erz) S.rage=true; if(S.rbk===10&&!S.erz){ S.erz=1; S.wid+=1; } if(S.rbk===6) S.cutNext=true; if(S.rbk===8) S.noflee=true; r.notes.push("Auge: Rückschlag – siehe unten."); jS("kampf",`Rückschlag: ${R[0]} – ${R[1]}`); } }
+      S.rr=r; UI.ap=null; if(S.wid<=0) schEnd(S,"Der Widerstand der Feinde ist gebrochen – Sieg."); else if(S.aufg&&S.aufg.w<=0) schEnd(S,`Aufgabe erfüllt: ${S.aufg.n||"Ziel erreicht"}.`); return 1; }
+    case "ssp": { if(S.pool<=0) return 1;
+      if(p==="ang"){ S.wid--; S.pool--; if(S.wid<=0) schEnd(S,"Der Widerstand der Feinde ist gebrochen – Sieg."); }
+      if(p==="auf"){ S.aufg.w--; S.pool--; if(S.aufg.w<=0) schEnd(S,`Aufgabe erfüllt: ${S.aufg.n||"Ziel erreicht"}.`); }
+      if(p==="er"){ const i=S.er.findIndex(x=>x.p); if(i>=0) S.er.splice(i,1); S.pool--; }
+      if(p==="vt"){ S.vz.push({n:"Vorzug",p:false}); S.pool--; }
+      if(p==="vp"){ S.vz.push({n:"Vorzug",p:true}); S.pool-=2; }
+      if(p==="erz"){ S.erzB=(S.erzB||0)+1; S.pool--; }
+      return 1; }
+    case "saus": { const vh=S.rbk===0; const r=grpRoll(m,"zusammenhalt",Object.assign({},o,{sgAdd:S.macht,adv:vh?-1:(o.adv||0)})); clr(); UI.ap=r;
+      if(!r.ok){ const a=rndAlly(m,a=>!a.dead); if(a){ let v=d12(); if(vh){ const v2=d12(); v=featRank(v)<=featRank(v2)?v:v2; } r.notes.push(injure(m,a,INJSEV(v))); } const c=critCheck(m); if(c) r.notes.push(c); } else r.notes.push("Die Verbündeten halten stand."); return 1; }
+    case "snext": S.round++; S.fokus=null; S.fdone=false; S.res=null; S.rr=null; S.fr2=null; S.pool=0; S.bonus=0; S.cut=!!S.cutNext; S.cutNext=false; S.rbk=null; UI.ap=null;
+      if(S.er.some(x=>x.n==="Verbündeter in Gefahr")) toast("„Verbündeter in Gefahr“ ist noch da – er wird verletzt, wenn du sie jetzt nicht beseitigst."); return 1;
+    case "sendv": schEnd(S,"Sieg – die Überlebenden fliehen oder ergeben sich."); return 1;
+    case "sendf": schEnd(S,"Die Gruppe zieht sich zurück oder unterliegt."); return 1;
+  }
+  return 0;
+}
+
+/* ================= Stufe 4: Gefährtenphase in Balins Lager (S. 223–225), Meilensteine ================= */
+const DAUER={rush:{n:"Überstürzt (Stunden)",u:0,t:["Ausdauer deines Helden voll","Flüchtige und Leichte Verletzungen der Verbündeten heilen","Keine Unternehmung"]},
+ short:{n:"Kurz (Tage)",u:1,t:["Hoffnung + MUT-Wert deines Helden","1–3 Schattenpunkte entfernen (Geistige Erholung)","Ausdauer deines Helden voll","Flüchtige und Leichte Verletzungen der Verbündeten heilen","Verbündete: Ermüdet und Geschwächt aufgehoben","Alle verbrauchten Gaben wieder verfügbar","Wunde deines Helden heilt (nicht bei der zweiten Verwundung)","Eine Unternehmung"]},
+ long:{n:"Ausgedehnt (Wochen)",u:2,t:["Hoffnung voll","1–3 Schattenpunkte entfernen (Geistige Erholung)","Ausdauer deines Helden voll","Alle verbrauchten Gaben wieder verfügbar","Wunde deines Helden heilt","Alle Verletzungen und Erschöpfungszustände der Verbündeten heilen","Zwei Unternehmungen"]}};
+const UNTERBR=["Orks greifen in Scharen an!","Wahnsinn unter Balins Volk","Orks testen eure Verteidigung","Trommeln in der Tiefe","Die Vorräte gehen zur Neige","Saboteure oder Meuchelmörder schlagen zu","Orks lagern in der Nähe","Zwietracht unter Balins Volk","Einstürzende oder instabile Umgebung","Streitigkeiten in der Gruppe","Herumschleichende Goblin-Späher","Düstere Träume stören eure Ruhe"];
+const MEIL=[["Neue Zuflucht in Moria finden",3,3],["Eine Unternehmung oder Aufgabe abschließen",2,2],["Ein bedeutendes persönliches Ziel erreichen",1,1],["Einen bedeutenden Schatz bergen",1,1],["Einen bedeutsamen Ort erreichen oder enthüllen",1,0],["Eine gefährliche Schlacht überleben",1,0],["Sich einer Enthüllung stellen",1,0],["Einen bedeutenden Gegner besiegen",0,1],["Ein schwieriges Hindernis überwinden",0,1],["Während einer Reise eine bemerkenswerte Begegnung stellen",0,1]];
+const GMEIL=["An einer Beratung teilnehmen","Für einen anderen ein Risiko eingehen","Loyalität gegenüber einem anderen beweisen","Das Verständnis für einen anderen vertiefen","An einer freundschaftlichen Begegnung teilnehmen","Erfahrung oder ein Wunder Mittelerdes teilen","Gemeinsame Lieder oder Geschichten","Einen großen Sieg feiern","Eines tragischen Verlusts gedenken"];
+const BES=[["Fehlschlag ausgleichen","Ein anderer Held, dessen Wurf misslang, gilt als erfolgreich."],["1 zusätzlicher Erfolg","Wo mehrere Erfolge nötig sind."],["Einsicht erhalten","Zusätzliche Informationen zur Aufgabe."],["Unbemerkt","Ziel erreicht, ohne Aufmerksamkeit zu erregen."],["Spuren","Aufgabe in etwa der halben Zeit erledigt."],["Einfluss ausweiten","Die Wirkung reicht auf weitere Ziele (z. B. eine ganze Gruppe statt eines Einzelnen)."]];
+function pLager(m){
+  const P=m.lg, s=sess(); let h="";
+  h+=`<div class="mo-sec"><h4>Jahr der Fahrt</h4><div class="dt-row">${step("jahr",m.jahr||1)}<span class="mo-small">Der Wurf auf Unterbrechungen ist im ersten Jahr Bevorzugt, ab dem vierten Benachteiligt.</span></div></div>`;
+  if(!P) return h+`<div class="mo-sec"><h4>Gefährtenphase in Balins Lager</h4><p class="mo-small">Wähle die Dauer: Sie bestimmt die Erholung, die Zahl der Unternehmungen und die Jagdschwelle der nächsten Unternehmung (Überstürzt +2, Kurz ±0, Ausgedehnt −2). Die Verbesserungen deines Helden (Erfahrung, Tapferkeit, Weisheit) machst du wie gewohnt in der Gefährtenphase des Würfeltischs.</p>${Object.entries(DAUER).map(([k,x])=>bt("lstart:"+k,x.n,k==="short")).join("")}</div>`+pMeil(m);
+  const D=DAUER[P.d];
+  h+=`<div class="mo-sec"><h4>${D.n}</h4><ul style="margin:2px 0 6px 18px;padding:0;font-size:14px">${D.t.map(x=>`<li>${x}</li>`).join("")}</ul>${P.applied?`<p class="mo-small"><b>Erholung angewendet.</b> ${P.applied}</p>`:bt("lapply","Erholung anwenden",true)}</div>`;
+  if(P.d!=="rush"){
+    h+=`<div class="mo-sec"><h4>Geistige Erholung</h4><p class="mo-small">Wie stark haben eure Taten den Schatten zurückgedrängt? Schatten jetzt: ${s.schatten}.</p><div class="dt-row">${bt("lsh:1","Geringfügig −1")}${bt("lsh:2","Den Feind behindert −2")}${bt("lsh:3","Große Taten −3")}</div>${P.sh?`<p class="mo-small">${P.sh} Schattenpunkt${P.sh>1?"e":""} entfernt.</p>`:""}</div>`;
+    const adv=P.d==="long"?-1:0, yr=m.jahr||1, yAdv=yr===1?1:yr>=4?-1:0;
+    h+=`<div class="mo-sec"><h4>Unterbrechung?</h4><p class="mo-small">Heldenwürfel nach der Erholung, bevor du Unternehmungen beginnst. Auge = Unterbrechung: eine Szene oder die Auszeit endet früher – in jedem Fall kostet es eine Unternehmung.${adv||yAdv?` Dieser Wurf: ${adv+yAdv>0?"Bevorzugt":adv+yAdv<0?"Benachteiligt":"normal (gleicht sich aus)"}.`:""}</p>${P.ub?P.ub:bt("lub","Würfeln")}</div>`;
+  }
+  const L=live(m), abg=L.filter(a=>a.abg);
+  h+=`<div class="mo-sec"><h4>Verbündete verbessern</h4><p class="mo-small">Hast du deinen Helden in dieser Gefährtenphase verbessert, darfst du einem Überlebenden, der zuletzt außergewöhnliches Geschick, Tapferkeit oder Loyalität bewiesen hat, den Status <b>Abgehärtet</b> geben – nur nach herausfordernden Unternehmungen. Optional mit Titel.</p>
+    <div class="mo-pick">${L.filter(a=>!a.abg).map(a=>ch("labg:"+a.id,esc(a.n||"?"),false)).join("")||`<span class="mo-small">Alle sind schon Abgehärtet.</span>`}</div>
+    ${P.abg?`<p class="mo-small">${P.abg}</p>`:""}
+    <h4 style="margin:8px 0 2px">Königliche Geschenke</h4><p class="mo-small">Ein Sagenhaftes Artefakt, ein Wundersamer Gegenstand oder eine Berühmte Waffe/Rüstung, einem Abgehärteten geschenkt. Seine wichtigste Eigenschaft wird zur zweiten Gabe (Königliche Gabe, nicht mit anderen Gaben kombinierbar). Unterstützt sie eine Aktion, darfst du zusätzlich einen Heldenwürfel mit Auge neu werfen; ohne weiteres Auge gilt sie nicht als verbraucht. Berühmte Waffen und Rüstungen erhöhen Saurons Blick.</p>
+    ${abg.length?`<div class="dt-row">${abg.map(a=>ch("lkg:"+a.id,esc(a.n||"?")+(a.koen?" ✓":""),UI.lkg===a.id)).join("")}</div>${UI.lkg?`<div class="dt-row"><span class="k">Geschenk</span><input class="dt-in" data-mi="koen:${UI.lkg}" value="${esc((m.allies.find(x=>x.id===UI.lkg)||{}).koen||"")}" placeholder="z. B. Schild aus Thrórs Halle – schützt die Gruppe">${ck("fame:"+UI.lkg,"Berühmt",(m.allies.find(x=>x.id===UI.lkg)||{}).fame)}</div>`:""}`:`<p class="mo-small">Noch kein Abgehärteter Verbündeter.</p>`}</div>`;
+  if(P.d==="long"||P.d==="short"){
+    h+=`<div class="mo-sec"><h4>Unternehmungen im Lager</h4><p class="mo-small">${P.d==="long"?"Zwei":"Eine"} Unternehmung${P.ub&&/Unterbrechung!/.test(P.ub)?" (eine weniger durch die Unterbrechung)":""}.</p>
+      <p class="mo-small"><b>Verbündete anwerben:</b> Hat die Gruppe weniger als vier, stocke auf vier auf; sonst ein neuer Verbündeter je Rang in TAPFERKEIT (${valour()}).</p>${bt("lwerb","Verbündete anwerben")}
+      ${P.d==="long"?`<p class="mo-small" style="margin-top:6px"><b>Eine Zuflucht zurückerobern</b> (einmal im Jahr, nach einer erfolgreichen Unternehmung zur Sicherung eines Standorts): Die Wege zwischen den Zufluchten gelten als Wildes Land. Meilenstein 3 AP und 3 FP.</p>${m.zuflY===(m.jahr||1)?`<p class="mo-small">In diesem Jahr schon geschehen.</p>`:bt("lzuf","Zuflucht zurückerobert")}`:""}
+      <div class="dt-row" style="margin-top:6px"><span class="k">Zufluchten</span><input class="dt-in" data-mi="zuf" value="${esc(m.zuf||"Erste Halle")}" placeholder="z. B. Erste Halle, Kammer von Mazarbul"></div></div>`;
+  }
+  h+=`<div class="dt-row">${bt("lend","Gefährtenphase abschließen",true)}</div>`+pMeil(m);
+  if(abg.length>=12) h+=`<div class="sf-warn"><b>Zwölf Abgehärtete Verbündete!</b> Du kannst das Ende deiner Kampagne einläuten: eine letzte bedeutende Mission in die Tiefen Morias.</div>`;
+  return h;
+}
+function pMeil(m){ return `<div class="mo-sec"><h4>Erfahrungsmeilensteine (S. 211)</h4><p class="mo-small">Zählt eine Szene für mehrere, wähle einen. Eine Orkbande besiegt: Bemerkenswerte Begegnung oder Überleben einer gefährlichen Schlacht, nicht beides.</p><div class="mo-pick">${MEIL.map((x,i)=>ch("lms:"+i,`${x[0]} <i>${x[1]?"+"+x[1]+" AP ":""}${x[2]?"+"+x[2]+" FP":""}</i>`,false)).join("")}</div>
+  <h4 style="margin:8px 0 2px">Gefährtenmeilensteine</h4><p class="mo-small">Ein bedeutsamer Moment mit Verbündeten oder Gefährten frischt die Gefährtenpunkte auf – etwa alle zwei Stunden Spiel: ${GMEIL.join(" · ")}.</p>${bt("lgm","Gefährtenpunkte auffrischen")}</div>`; }
+function actS4(k,p,val,m){
+  const P=m.lg;
+  switch(k){
+    case "jahr": m.jahr=Math.max(1,Math.min(5,(m.jahr||1)+(+p))); return 1;
+    case "lstart": m.lg={d:p}; jE("phase","Balins Lager",`Eine Gefährtenphase im Lager – ${DAUER[p].n}.`); return 1;
+    case "lapply": { const s=sess(), mx=maxima(), out=[]; s.aus=mx.aus; out.push("Ausdauer voll.");
+      if(P.d==="short"){ const mut=attrs().mut; s.hof=Math.min(mx.hof,s.hof+mut); out.push(`Hoffnung +${mut}.`); }
+      if(P.d==="long"){ s.hof=mx.hof; out.push("Hoffnung voll."); }
+      if(P.d!=="rush"&&s.wounded){ s.wounded=false; s.woundDays=null; s.firstAid=false; out.push("Wunde geheilt (bei zweiter Verwundung bitte von Hand zurücksetzen)."); }
+      m.allies.forEach(a=>{ if(a.dead) return; if(P.d==="long"){ a.inj=0; a.ers=0; } else { if((a.inj||0)<=2) a.inj=0; if(P.d==="short"&&(a.ers||0)<=2) a.ers=0; } if(P.d!=="rush"){ a.gU=false; a.kU=false; } });
+      out.push(P.d==="long"?"Alle Verbündeten erholt.":P.d==="short"?"Leichte Verletzungen, Ermüdet und Geschwächt aufgehoben, Gaben wieder da.":"Flüchtige und Leichte Verletzungen geheilt.");
+      if(m.und&&m.und.go){ m.und.weary=false; }
+      saveSess(s); P.applied=out.join(" "); return 1; }
+    case "lsh": { const s=sess(), n=Math.min(+p,s.schatten); s.schatten-=n; saveSess(s); P.sh=n; return 1; }
+    case "lub": { const yr=m.jahr||1; let adv=(P.d==="long"?-1:0)+(yr===1?1:yr>=4?-1:0); adv=Math.max(-1,Math.min(1,adv)); const a=d12(), b=d12(); let f=a; if(adv>0) f=featRank(a)>=featRank(b)?a:b; if(adv<0) f=featRank(a)<=featRank(b)?a:b;
+      if(f===11){ const u=d12(); P.ub=`<span class="dt-d feat eye">${featHtml(11)}</span> <b>Unterbrechung!</b> <span class="dt-d feat ${u===12?"rune":u===11?"eye":""}">${featHtml(u)}</span> <b>${UNTERBR[R12(u)]}</b> (S. 224)`; jE("blick","Unterbrechung",`Unsere Ruhe wurde gestört: ${UNTERBR[R12(u)]}`); }
+      else P.ub=`<span class="dt-d feat ${f===12?"rune":""}">${featHtml(f)}</span> Keine Unterbrechung – ihr habt Ruhe.`; return 1; }
+    case "labg": { const a=m.allies.find(x=>x.id===p); if(a){ a.abg=true; P.abg=`${esc(a.n||"?")} ist jetzt Abgehärtet. Einen Titel kannst du unter „Gruppe“ bei „Mehr“ eintragen.`; jS("xp",`${a.n} hat sich bewährt und ist jetzt Abgehärtet.`); } return 1; }
+    case "lkg": UI.lkg=UI.lkg===p?null:p; return 1;
+    case "lwerb": { const L=live(m); const n=L.length<4?4-L.length:valour(); const room=Math.max(0,12-L.length); for(let i=0;i<Math.min(n,room);i++) newAlly(m); toast(`${Math.min(n,room)} neue Verbündete.`); jS("held",`${Math.min(n,room)} neue Verbündete schlossen sich uns an.`); return 1; }
+    case "lzuf": m.zuflY=m.jahr||1; addXP(3,3,"Meilenstein: Zuflucht zurückerobert"); return 1;
+    case "lend": m.phase=P.d; m.lg=null; toast("Gefährtenphase abgeschlossen."); return 1;
+    case "lms": { const x=MEIL[+p]; addXP(x[1],x[2],"Meilenstein: "+x[0]); toast(`+${x[1]} AP, +${x[2]} FP`); return 1; }
+    case "lgm": { const s=sess(); if(s.fpMax!=null){ s.fp=s.fpMax; saveSess(s); } toast("Gefährtenpunkte aufgefrischt."); jS("phase","Ein Moment mit den Gefährten – die Gefährtenpunkte sind aufgefrischt."); return 1; }
+  }
+  return 0;
+}
+function pHilf2(){ return `<div class="mo-sec"><h4>Hortwert (S. 208)</h4>${bt("hhort","Erfolgswürfel")}${UI.hhort?`<p class="mo-small">${UI.hhort}</p>`:""}<p class="mo-small">Für einen Hort würfelst du nur für deinen Helden; dein Anteil ist dein eigener, der Rest dient Balins Fahrt.</p></div>
+  <div class="mo-sec"><h4>Besondere Fertigkeitserfolge (S. 211)</h4><p class="mo-small">Je Erfolgssymbol eine Option:</p><table class="mo-sum">${BES.map(b=>`<tr><td><b>${b[0]}</b></td><td style="text-align:left;font-weight:400">${b[1]}</td></tr>`).join("")}</table></div>`; }
+
+/* ---------- Fenster ---------- */
+function paintMo(){
+  let o=document.getElementById("mo");
+  if(!o){ o=document.createElement("div"); o.id="mo"; document.body.appendChild(o); }
+  o.style.display=UI.open?"":"none"; if(!UI.open) return;
+  if(!C()){ o.innerHTML=`<div class="ph-box"><div class="ph-head"><h3>Moria</h3><button class="dt-x" data-ma="close">×</button></div><div class="ph-body"><p>Erst einen Helden erschaffen.</p></div></div>`; bind(o); return; }
+  const m=MO(), tabs=[["gruppe",m.grp?"Gruppe":"Übersicht"],["und","Unternehmung"],["reise","Reise"],["sch","Schlacht"],["lager","Lager"],["hilf","Hilfen"],["tab","Tabellen"]];
+  const ob=o.querySelector(".ph-body"), keep=ob?ob.scrollTop:0;
+  const TT={gruppe:"Gruppe",und:"Unternehmung",reise:"Reise",sch:"Schlacht",lager:"Lager",hilf:"Hilfen",tab:"Eigene Tabellen"};
+  o.innerHTML=`<div class="ph-box"><div class="ph-head"><h3>Moria · ${TT[UI.tab]||""}</h3>${UI.tab==="tab"?`<button class="dt-btn" data-ma="tab:hilf" style="margin:0">← Hilfen</button>`:""}<button class="dt-x" data-ma="close">×</button></div>
+    <div class="ph-body">${UI.tab==="gruppe"?pGruppe(m):UI.tab==="und"?pUnd(m):UI.tab==="reise"?pReise(m):UI.tab==="hilf"?pHilf(m):UI.tab==="sch"?pSch(m):UI.tab==="lager"?pLager(m):pTab()}</div></div>`;
+  const nb=o.querySelector(".ph-body"); if(nb) nb.scrollTop=(UI.lastTab===UI.tab?keep:0); UI.lastTab=UI.tab;
+  bind(o);
+}
+function newAlly(m){ const used=new Set(m.allies.map(a=>a.n)); const free=NAMES.filter(n=>!used.has(n)); const n=free.length?free[Math.floor(Math.random()*free.length)]:"";
+  const a={id:"a"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),n,gabe:"",koen:"",eig:"",titel:"",abg:false,fame:false,inj:0,ers:0,gU:false,kU:false,dead:false}; m.allies.push(a); return a; }
+function bind(o){
+  o.onclick=e=>{ if(e.target===o){ UI.open=false; paintMo(); } };
+  o.querySelectorAll("[data-ma]").forEach(b=>b.onclick=ev=>{ ev.stopPropagation(); act(b.dataset.ma); });
+  o.querySelectorAll("[data-mc]").forEach(b=>b.onchange=()=>act(b.dataset.mc,b.checked));
+  o.querySelectorAll("[data-ml]").forEach(b=>b.onclick=()=>act("lad:"+b.dataset.ml));
+  o.querySelectorAll("[data-mi]").forEach(b=>b.onchange=()=>{ const m=MO(); const [f,id]=b.dataset.mi.split(":");
+    if(f==="uziel"){ m.und.ziel=b.value; save(m); return; }
+    if(f==="saufgn"){ m.sch.aufg.n=b.value; save(m); return; }
+    if(f==="svzn"||f==="sern"){ if(b.value.trim()){ (f==="svzn"?m.sch.vz:m.sch.er).push({n:b.value.trim(),p:true}); save(m); paintMo(); } return; }
+    if(f==="zuf"){ m.zuf=b.value; save(m); return; }
+    if(f==="rmiles"){ m.reise.miles=b.value.replace(/[^0-9]/g,""); save(m); paintMo(); return; }
+    const a=m.allies.find(x=>x.id===id); if(a){ a[f]=b.value; save(m); paintMo(); } });
+  o.querySelectorAll("[data-mt]").forEach(b=>b.onchange=()=>{ const [k,c]=b.dataset.mt.split(":"); const t=lsGet("hs2-moria-tabellen")||{}; t[k]=t[k]||{}; t[k][c]=b.value.trim(); saveT(t); });
+}
+function act(cmd,val){
+  const m=MO(); const [k,...rest]=cmd.split(":"); const p=rest.join(":"); const A=()=>m.allies.find(x=>x.id===p);
+  switch(k){
+    case "close": UI.open=false; break;
+    case "tab": UI.tab=p; UI.rollV=null; UI.res=null; break;
+    case "grp": m.grp=!!val; break;
+    case "dark": m.dark=!!val; break;
+    case "on": m.on=!!val; break;
+    case "ber": m.ber=m.ber===p?null:p; m.berSk=[]; break;
+    case "bsk": { const i=m.berSk.indexOf(p); if(i>=0) m.berSk.splice(i,1); else if(m.berSk.length<2) m.berSk.push(p); break; }
+    case "bereit": m.bereit=Math.max(0,Math.min(10,m.bereit+(+p))); break;
+    case "add": newAlly(m); break;
+    case "add6": for(let i=0;i<6;i++) newAlly(m); break;
+    case "nm": { const a=A(); if(a){ const used=new Set(m.allies.map(x=>x.n)); const f=NAMES.filter(n=>!used.has(n)); if(f.length) a.n=f[Math.floor(Math.random()*f.length)]; } break; }
+    case "ed": UI.edit=UI.edit===p?null:p; UI.roll=null; break;
+    case "rg": case "re": { const a=A(); if(a){ const r=rollTable(k==="rg"?"gabe":"eigen"); UI.roll={id:a.id,r}; if(r.txt){ if(k==="rg") a.gabe=r.txt; else a.eig=r.txt; } } break; }
+    case "abg": case "fame": case "gU": case "kU": { const a=A(); if(a) a[k]=!!val; break; }
+    case "kill": { const a=A(); if(a){ a.dead=true; const s=sess(); s.schatten=(s.schatten||0)+2; saveSess(s); toast(`${a.n||"Ein Verbündeter"} ist gefallen – 2 Schattenpunkte (Schrecken).`); jE("schatten","Verlust",`${a.n||"Ein Verbündeter"} ist gefallen. Die Dunkelheit Morias hat einen der Unseren genommen.`); } UI.edit=null; break; }
+    case "revive": { const a=A(); if(a) a.dead=false; break; }
+    case "del": if(confirm("Diesen Verbündeten ganz entfernen?")){ m.allies=m.allies.filter(x=>x.id!==p); UI.edit=null; } break;
+    case "lad": { const [f,id,i]=p.split(":"); const a=m.allies.find(x=>x.id===id); if(a){ const old=a[f]||0, nv=+i; a[f]=nv;
+      if(f==="inj"&&nv>=3&&old<3){ const s=sess(); s.schatten=(s.schatten||0)+1; saveSess(s); toast(`${a.n||"Verbündeter"}: ${INJA[nv]} Verletzung – 1 Schattenpunkt (Schrecken).`); } } break; }
+    case "roll": UI.rollV=UI.rollV===p?null:p; UI.res=null; UI.opt={hope:false,gift:"",adv:0}; break;
+    case "rclose": UI.rollV=null; UI.res=null; break;
+    case "radv": UI.opt.adv=UI.opt.adv===+p?0:+p; break;
+    case "rhope": UI.opt.hope=!!val; break;
+    case "rgift": UI.opt.gift=p; break;
+    case "rgo": doGroupRoll(m); paintMo(); paint(); return;
+    case "unew": m.und=newUnd(m); UI.zr=null; break;
+    case "ucancel": m.und=null; break;
+    case "ustep": m.und.step=+p; break;
+    case "unext": { const n=m.grp?6:4; m.und.step=Math.min(n-1,m.und.step+1); break; }
+    case "uzr": { UI.zr=rollTable("ziel"); if(UI.zr.txt) m.und.ziel=UI.zr.txt; break; }
+    case "upick": { const u=m.und, i=u.allies.indexOf(p); if(val&&i<0&&u.allies.length<12) u.allies.push(p); if(!val&&i>=0) u.allies.splice(i,1); break; }
+    case "ugear": m.und.gear=p; break;
+    case "uspez": m.und.spez=p; break;
+    case "hfame": m.heroFame=Math.max(0,Math.min(6,(m.heroFame||0)+(+p))); break;
+    case "ureg": m.und.region=p; break;
+    case "ufirst": m.und.firstFree=!!val; break;
+    case "ulast": m.und.last=p; break;
+    case "uph": m.und.phase=p; break;
+    case "ugo": { const u=m.und, s=sess(), sb=sbBase(m,u), hu=huntCalc(m,u);
+      if(!m.grp) u.allies=[];
+      u.go=true; u.buerde=GEAR[u.gear].b; u.sbBase=sb.v; s.sb=sb.v; s.hunt=u.region; s.huntMod=hu.v-REGION[u.region]; saveSess(s);
+      m.first=false; { const nm=live(m).filter(a=>u.allies.includes(a.id)).map(a=>a.n); jE("karte","Unternehmung",`Wir brachen auf: ${u.ziel||"ohne festes Ziel"}.${nm.length?" Mit mir zogen "+(nm.length>1?nm.slice(0,-1).join(", ")+" und "+nm[nm.length-1]:nm[0])+".":""}`); } toast("Die Unternehmung beginnt."); break; }
+    case "sb": { const s=sess(); s.sb=Math.max(0,(s.sb||0)+(+p)); saveSess(s); break; }
+    case "rev": UI.rev=d6(); break;
+    case "revdone": { const s=sess(); s.sb=m.und&&m.und.sbBase!=null?m.und.sbBase:sbStart(); saveSess(s); UI.rev=null; break; }
+    case "uweary": m.und.weary=!!val; break;
+    case "uabort": if(!confirm("Diese Unternehmung abbrechen?")) return; jS("karte",`Die Unternehmung „${(m.und&&m.und.ziel)||""}“ wurde abgebrochen.`); m.und=null; { const s=sess(); s.sb=sbStart(); saveSess(s); } toast("Unternehmung abgebrochen."); break;
+    case "uend": { m.last=p; jE("karte","Unternehmung beendet",`Die Unternehmung „${(m.und&&m.und.ziel)||""}“ war ${LASTRES[p][0].replace("… war ","")}.`); m.und=null; toast("Unternehmung beendet. Zeit für die Gefährtenphase."); break; }
+    case "tsel": UI.tsel=p; break;
+    default: { const r2=rastAct(k,p,m)||actS2(k,p,val,m)||actS3(k,p,val,m)||actS4(k,p,val,m); if(!r2) return; if(r2===2) return; }
+  }
+  save(m); paintMo(); paint(); theme(); if(k==="on"&&window.HS_JOURNAL_PAINT) HS_JOURNAL_PAINT(); if(k==="sb"||k==="revdone"||k==="ugo"||k==="kill"||k==="lad") paint();
+}
+function theme(){ try{ const m=C()?lsGet(MK()):null; document.body.classList.toggle("moria",!!(m&&m.on&&m.dark!==false)); }catch(e){} }
+window.HS_MORIA_OPEN=(tab)=>{ UI.open=true; if(tab){ UI.tab=tab; UI.rollV=null; UI.res=null; } const m=MO(); if(!m.used){ m.used=true; save(m); } paintMo(); theme(); };
+window.HS_MORIA_ON=()=>{ try{ if(!C()) return false; const m=lsGet(MK()); return !!(m&&m.on); }catch(e){ return false; } };
+window.HS_MORIA_TOGGLE=()=>{ if(!C()){ toast("Erst einen Helden erschaffen."); return; } const m=MO(); m.on=!m.on; m.used=true; save(m); theme(); toast(m.on?"Moria-Modus an – unten findest du jetzt Gruppe, Unternehmung, Reise, Schlacht, Lager und Hilfen.":"Moria-Modus aus."); if(m.on&&!m.allies.length&&m.grp){ UI.open=true; UI.tab="gruppe"; paintMo(); } };
+
+/* Knopf in der Szenenleiste */
+const _sb=sceneBar;
+sceneBar=function(){ _sb(); theme(); const b=document.getElementById("scBar"); if(!b||b.querySelector("[data-moria]")) return;
+  const x=document.createElement("button"); x.dataset.moria="1"; x.textContent="Moria"; x.onclick=()=>window.HS_MORIA_OPEN();
+  const sep=b.querySelector(".sep"); if(sep) sep.after(x); else b.appendChild(x); };
+})();
+
 if(PLAY){ step=STEPS.length-1; if(window.innerWidth>=1180) DT.open=true; render(); } else enhance();
 })();
 </script>
@@ -4991,6 +5961,7 @@ body.jon #jr{display:flex}
 #jr .jtop h1 small{font:400 13px "EB Garamond",serif;opacity:.8;margin-left:6px;letter-spacing:0}
 #jr .jb{cursor:pointer;border:1px solid var(--gold);background:transparent;color:var(--paper);border-radius:7px;padding:6px 10px;font:600 13px Cinzel,serif;white-space:nowrap}
 #jr .jb:hover{background:#ffffff14}
+#jr .jb.jmo{background:#5e85a3;color:#0d1317;border-color:#5e85a3}
 #jr .jscroll{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:18px 12px 110px}
 #jr .page{max-width:720px;margin:0 auto;background:#f6eedb;background-image:radial-gradient(ellipse at 20% 0%,#fffaf0 0,transparent 60%),radial-gradient(ellipse at 100% 100%,#e9dcbc 0,transparent 55%);
   border-radius:4px 10px 10px 4px;box-shadow:0 10px 30px #0008,inset 0 0 60px #c9b48c55,inset 14px 0 18px -14px #6b5a4555;padding:34px 34px 40px 44px;position:relative;color:#2b2118}
@@ -5000,6 +5971,13 @@ body.jon #jr{display:flex}
 #jr .orn{text-align:center;color:#a6801f;margin:2px 0 14px;letter-spacing:.6em;font-size:13px}
 #jr textarea.jt{display:block;width:100%;border:0;background:transparent;resize:none;outline:none;font:19px/1.6 "EB Garamond",Georgia,serif;color:#2b2118;padding:2px 0;margin:0 0 8px;overflow:hidden;min-height:1.6em}
 #jr textarea.jt::placeholder{color:#9c8a6c;font-style:italic}
+#jr textarea.jt.gap{min-height:0;height:22px!important;margin:-8px 0 -6px;padding:0;font-size:15px;line-height:22px;background:linear-gradient(#d9c9a6,#d9c9a6) center/26px 1px no-repeat;cursor:text;border-radius:4px;transition:height .15s,background .15s}
+#jr textarea.jt.gap::placeholder{color:transparent}
+#jr textarea.jt.gap:hover{background:linear-gradient(#c9b48c,#c9b48c) center/60% 1px no-repeat}
+#jr textarea.jt.gap:focus{height:auto!important;min-height:1.6em;margin:2px 0 8px;font-size:19px;line-height:1.6;background:#fffaf0aa}
+#jr textarea.jt.gap:focus::placeholder{color:#9c8a6c}
+#jr .jev.small+.jev.small,#jr .jev.small+textarea.gap+.jev.small{margin-top:2px}
+#jr .jev.small{margin-bottom:4px}
 #jr .jev{position:relative;margin:10px 0 14px;padding:10px 14px 10px 46px;border-left:2px solid #a6801f;background:#efe3c466;border-radius:0 8px 8px 0}
 #jr .jev .ic{position:absolute;left:10px;top:9px;width:26px;height:26px;color:#7a2a1c}
 #jr .jev .h{font:700 14px Cinzel,serif;letter-spacing:.05em;color:#7a2a1c;margin:0 0 3px;display:flex;gap:6px;align-items:baseline}
@@ -5203,6 +6181,9 @@ function tripEnd(){ const T=J.trip; if(!T) return; J.trip=null;
 let tripEndT=null;
 function hook(k,t){
   if(!J) loadJ();
+  if(k==="moria"){ const ev=t[0]==="§", sm=t[0]==="·"; if(!ev&&!sm) return; const parts=t.slice(1).split("|");
+    if(ev){ const [ic,h,...x]=parts; return addBlock(evB(IC[ic]?ic:"feder",h,x.join("|"))); }
+    const [ic,...x]=parts; return addBlock(smallB(IC[ic]?ic:"feder",x.join("|"))); }
   if(k==="reise"){
     if(/^Aufbruch.* – \d+ Hexfelder/.test(t)) return tripStart(t);
     if(EVN.some(n=>t.startsWith(n))) return tripEvent(t);
@@ -5295,21 +6276,22 @@ function paintJ(focusId){
   const c=CH(), ci=J.ch.indexOf(c);
   const sc=root.querySelector(".jscroll"), keep=sc?sc.scrollTop:0;
   let h=`<div class="jtop"><h1>${E(S.name||"Mein Held")}<small>${E(J.loc?"in "+J.loc:heroLine())}</small></h1>
-   <button class="jb" data-j="held" title="Charakterbogen, Zustand und Generator">Held</button><button class="jb" data-j="menu">☰</button>
+   ${window.HS_MORIA_ON?`<button class="jb ${HS_MORIA_ON()?"jmo":""}" data-j="moria" title="Moria-Modus ein- oder ausschalten">Moria</button>`:""}<button class="jb" data-j="held" title="Charakterbogen, Zustand und Generator">Held</button><button class="jb" data-j="menu">☰</button>
    ${menuOpen?`<div class="jmenu"><button data-j="newch">Neues Kapitel beginnen</button><button data-j="loc">Aktuellen Ort festlegen</button><hr><button data-j="save">Journal sichern (Datei)</button><button data-j="load">Journal laden</button><button data-j="print">Drucken / als PDF</button><hr>${hsHas()?`<button data-j="import">Held aus der Heldenschmiede übernehmen</button>`:""}<button data-j="chron">Chronik (alle Würfe)</button><button data-j="gen">Neuen Helden erschaffen</button></div>`:""}</div>
   <div class="jscroll"><div class="page">
    <input class="chap" data-jc="t" value="${E(c.t)}" placeholder="Kapitel">
    <input class="chsub" data-jc="sub" value="${E(c.sub||"")}" placeholder="Ort und Zeit, z. B. Bree, Frühling 2965">
    <div class="orn">✦ ✦ ✦</div>`;
   c.b.forEach((b,i)=>{
-    if(b.k==="txt") h+=`<textarea class="jt" data-jt="${b.id}" rows="1" placeholder="${i===0&&c.b.length<=2?"Wer bist du, und wo beginnt deine Geschichte? Schreib einfach los …":"Weiterschreiben …"}">${E(b.v)}</textarea>`;
+    if(b.k==="txt"){ const last=i===c.b.length-1, gap=!last&&!b.v;
+      h+=`<textarea class="jt${gap?" gap":""}" data-jt="${b.id}" rows="1" placeholder="${i===0&&c.b.length<=2?"Wer bist du, und wo beginnt deine Geschichte? Schreib einfach los …":gap?"＋ hier ergänzen …":"Weiterschreiben …"}">${E(b.v)}</textarea>`; }
     else h+=`<div class="jev ${b.small?"small":""}" data-jb="${b.id}"><span class="ic">${IC[b.ic]||IC.feder}</span>${b.h?`<div class="h">${E(b.h)}${b.f?`<span class="f">${E(b.f)}</span>`:""}</div>`:""}${b.raw?`<div class="x" style="font-style:normal">${fmtLine(b.x)}</div>`:`<div class="x" contenteditable="true" spellcheck="true" data-jx="${b.id}">${E(b.x)}</div>`}${b.route?sketch(b.route,b.from||"",b.to||""):""}${protoHtml(b.proto)}${b.chapterHint?`<div style="margin-top:6px"><button class="jb" style="color:#7a2a1c;border-color:#c9b48c;font-size:12px" data-j="newch">Neues Kapitel beginnen</button></div>`:""}<button class="del" data-jdel="${b.id}" title="Eintrag entfernen">×</button></div>`;
   });
   if(!c.b.some(b=>b.k==="txt")) h+=`<textarea class="jt" data-jt="_new" rows="1" placeholder="Schreib einfach los …"></textarea>`;
   if(J.trip&&ci===J.ch.length-1) h+=`<div class="jpend">Unterwegs${J.trip.to?" nach "+E(J.trip.to):""} … ${J.trip.ev.length} Ereignis${J.trip.ev.length===1?"":"se"} bisher. Bei der Ankunft schreibt sich die Reise hier hinein.</div>`;
   h+=`</div><div class="jnav"><button data-j="prev" ${ci>0?"":"disabled"}>‹ ${ci>0?E(J.ch[ci-1].t):""}</button><span>Kapitel ${ci+1} von ${J.ch.length}</span><button data-j="next" ${ci<J.ch.length-1?"":"disabled"}>${ci<J.ch.length-1?E(J.ch[ci+1].t):""} ›</button></div></div>
   ${restOpen?restMenu():""}
-  <div class="jbar">${[["wurf","Würfeln"],["orakel","Fragen"],["reise","Reise"],["kampf","Kampf"],["beratung","Beratung"],["rast","Rast"],["phase","Gefährten&shy;phase"],["karte","Karte"]].map(x=>`<button data-jt-tool="${x[0]}" class="${toolOn(x[0])||(x[0]==="rast"&&restOpen)?"on":""}">${IC[x[0]]}<span>${x[1]}</span></button>`).join("")}</div>`;
+  <div class="jbar">${(window.HS_MORIA_ON&&HS_MORIA_ON()?[["wurf","Würfeln"],["orakel","Fragen"],["m:gruppe","Gruppe"],["m:und","Unter&shy;nehmung"],["m:reise","Reise"],["m:sch","Schlacht"],["kampf","Kampf"],["beratung","Beratung"],["rast","Rast"],["m:lager","Lager"],["m:hilf","Hilfen"]]:[["wurf","Würfeln"],["orakel","Fragen"],["reise","Reise"],["kampf","Kampf"],["beratung","Beratung"],["rast","Rast"],["phase","Gefährten&shy;phase"],["karte","Karte"]]).map(x=>`<button data-jt-tool="${x[0]}" class="${toolOn(x[0])||(x[0]==="rast"&&restOpen)?"on":""}">${IC[x[0]]||MIC[x[0]]||MORIA_IC}<span>${x[1]}</span></button>`).join("")}</div>`;
   root.innerHTML=h;
   const sc2=root.querySelector(".jscroll"); sc2.scrollTop=keep;
   bind();
@@ -5320,7 +6302,7 @@ function toolOn(t){ try{ const sc=D.SC().sc.scene; return (t==="reise"||t==="kam
 function grow(t){ t.style.height="auto"; t.style.height=t.scrollHeight+"px"; }
 function bind(){
   root.querySelectorAll("textarea.jt").forEach(t=>{
-    t.oninput=()=>{ grow(t); const c=CH(); let b=c.b.find(x=>x.id===t.dataset.jt); if(!b){ b={id:uid(),k:"txt",v:""}; c.b.push(b); t.dataset.jt=b.id; } b.v=t.value; lastFocus=b.id; saveJ(); };
+    t.oninput=()=>{ if(t.value) t.classList.remove("gap"); grow(t); const c=CH(); let b=c.b.find(x=>x.id===t.dataset.jt); if(!b){ b={id:uid(),k:"txt",v:""}; c.b.push(b); t.dataset.jt=b.id; } b.v=t.value; lastFocus=b.id; saveJ(); };
     t.onfocus=()=>{ if(t.dataset.jt!=="_new") lastFocus=t.dataset.jt; };
   });
   root.querySelectorAll("[data-jx]").forEach(x=>{ x.oninput=()=>{ const b=CH().b.find(y=>y.id===x.dataset.jx); if(b){ b.x=x.innerText; saveJ(); } }; x.onfocus=()=>{ lastFocus=x.dataset.jx; }; });
@@ -5332,8 +6314,11 @@ function bind(){
   root.querySelectorAll("[data-jt-tool]").forEach(b=>b.onclick=()=>tool(b.dataset.jtTool));
   root.querySelectorAll("[data-j]").forEach(b=>b.onclick=ev=>{ ev.stopPropagation(); act(b.dataset.j); });
 }
+const MIC={"m:gruppe": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"8\" cy=\"8\" r=\"3\"/><circle cx=\"16\" cy=\"8\" r=\"3\"/><path d=\"M2 20c0-3 3-5 6-5s6 2 6 5M12 15.5c1-.3 2.4-.5 4-.5 3 0 6 2 6 5\"/></svg>", "m:und": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 21V4M5 4h11l-2 4 2 4H5\"/></svg>", "m:reise": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 20h4l3-6 4 3 3-8 4 11\"/><circle cx=\"17\" cy=\"5\" r=\"1.5\"/></svg>", "m:sch": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z\"/><path d=\"M9 12l2 2 4-4\"/></svg>", "m:lager": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 20L12 5l9 15z\"/><path d=\"M12 5v15M9 20l3-5 3 5\"/></svg>", "m:hilf": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z\"/><path d=\"M4 19V5M8 7h7M8 11h7\"/></svg>"};
+const MORIA_IC='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M2 20 9 7l3 5 3-4 7 12z"/><path d="M10 20v-4a2 2 0 0 1 4 0v4"/></svg>';
 function tool(t){
   const DT=D.DT;
+  if(t.startsWith("m:")){ restOpen=false; window.HS_MORIA_OPEN&&HS_MORIA_OPEN(t.slice(2)); return; }
   if(t==="karte"){ HS_MAP.open(); return; }
   if(t==="phase"){ restOpen=false; D.openPhase(); return; }
   if(t==="rast"){ restOpen=!restOpen; paintJ(); return; }
@@ -5349,6 +6334,7 @@ function act(a){
   if(/^rest/.test(a)){ restOpen=false; doRest(a); return; }
   menuOpen=false;
   if(a==="held"){ show(false); return; }
+  if(a==="moria"){ window.HS_MORIA_TOGGLE&&HS_MORIA_TOGGLE(); paintJ(); return; }
   if(a==="prev"&&J.cur>0){ J.cur--; saveJ(true); paintJ(); root.querySelector(".jscroll").scrollTop=0; return; }
   if(a==="next"&&J.cur<J.ch.length-1){ J.cur++; saveJ(true); paintJ(); root.querySelector(".jscroll").scrollTop=0; return; }
   if(a==="newch"){ const n=J.ch.length+1; J.ch.push({id:uid(),t:(["","Erstes","Zweites","Drittes","Viertes","Fünftes","Sechstes","Siebtes","Achtes","Neuntes","Zehntes"][n]||n+".")+" Kapitel",sub:J.loc||"",b:[{id:uid(),k:"txt",v:""}]}); J.cur=J.ch.length-1; lastFocus=null; saveJ(true); paintJ(J.ch[J.cur].b[0].id); root.querySelector(".jscroll").scrollTop=0; return; }
@@ -5378,6 +6364,7 @@ function buildPrint(){
   el.innerHTML=h; return el;
 }
 window.HS_JPRINT=buildPrint;
+window.HS_JOURNAL_PAINT=()=>{ try{ paintJ(); }catch(e){} };
 window.addEventListener("beforeprint",()=>{ if(J) buildPrint(); });
 
 /* ---------- Rast (jederzeit, unabhängig von der Gefährtenphase) ---------- */

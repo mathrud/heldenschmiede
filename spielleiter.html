@@ -849,7 +849,82 @@ const GM_CONTENT = [
   {b:["»Wir riechen euch, kleine Ratten.«","»Lauft nur, das macht die Jagd lustiger.«","»Der Boss will euch lebend – meistens.«","»Noch ein Schritt, und du bist Futter für die Wölfe.«","»Elbenfleisch – zäh, aber man gewöhnt sich dran.«","»Schreit ruhig. Hier unten hört euch keiner.«"]},
 
   {page:"Gefährtenphase"},
-  ...gmSec(CHEAT_CONTENT,"Gefährtenphase"), ...gmSec(CHEAT_CONTENT,"Erfahrung & Aufstieg")
+  ...gmSec(CHEAT_CONTENT,"Gefährtenphase"), ...gmSec(CHEAT_CONTENT,"Erfahrung & Aufstieg"),
+
+  {page:"Die Valar – die Mächte der Welt"},
+  {p:"Die Valar sind keine Götter im Sinne der Menschen, sondern die Mächte, die die Welt im Auftrag des Einen formten. In Mittelerde wenden sich vor allem die Elben an sie. Menschen kennen sie oft nur unter anderen Namen, Hobbits so gut wie gar nicht. Die Maiar sind ihre Gehilfen – auch Sauron, Melian und die Zauberer gehören zu ihnen.",i:true},
+  {t:[["Name","zuständig für","Wer sich auf ihn beruft & so erwähnen"],["Eru Ilúvatar, »der Eine«","Schöpfer von allem; die Valar sangen die Welt nach seinem Thema","fast nie genannt; Númenórer ehrten ihn auf dem heiligen Berg. »Das liegt in der Hand des Einen«"],["Manwë Súlimo","König von Arda; Herr der Lüfte, Winde und Wolken; die Adler sind seine Boten","Elben und Dúnedain: »Manwës Adler« als Zeichen unverhoffter Rettung"],["Varda, Elbereth","Königin der Sterne, Herrin des Lichts","Elben rufen sie in der Not an: »A Elbereth Gilthoniel!«; ihr Name ist den Dienern des Feindes zuwider"],["Ulmo","Herr der Wasser – Meere, Flüsse, Quellen; spricht zu den Menschen und Elben durch das Rauschen des Wassers","Seefahrer, Elben der Küste; an Weihern und Quellen gesungen (Tindailin!)"],["Aulë, Mahal","der Schmied; Herr der Erde, der Steine und des Handwerks; schuf die Zwerge","Zwerge schwören bei Mahal; Handwerker loben »Aulës Werk«. Saruman war einst in seinem Dienst"],["Yavanna Kementári","die Gebende der Früchte; alles, was wächst; schuf die Zwei Bäume","Bauern und Gärtner, Ents, auch Hobbits ohne es zu wissen; Radagast diente ihr"],["Oromë, Béma","der Jäger; Herr der Pferde und Hunde, jagt die Geschöpfe des Feindes","Nordleute und Rohirrim kennen ihn als Béma; sein Horn heißt Valaróma. »Die wilden Rinder Bémas«"],["Mandos (Námo)","Hüter der Hallen der Toten, Richter, kennt das Schicksal","Elben: »der Fluch von Mandos« über die Noldor; ein Spruch, gegen den es keinen Einspruch gibt"],["Nienna","Trauer und Mitleid; ihre Tränen heilen","Gandalf lernte bei ihr Mitleid und Geduld; Trost für Trauernde"],["Estë","Heilung und Ruhe","Heiler bitten um ihre Gnade"],["Irmo (Lórien)","Träume und Visionen; Herr der Gärten von Lórien in Valinor","Seher und Träumer; Ursprung des Namens des Goldenen Waldes"],["Vairë","die Weberin; webt alle Geschichten der Welt in ihre Teppiche","»Eure Taten wird Vairë weben« – Ermutigung vor einer großen Tat"],["Tulkas","der Stärkste und der Kämpfer; lacht im Kampf; fesselte Melkor","Ausruf im Ringkampf oder Kraftakt: »Stark wie Tulkas!«"],["Vána und Nessa","Vána: Blumen und Jugend. Nessa: Tanz, Schnelligkeit, Hirsche","Feste, Frühling und Tanz"],["Melkor, Morgoth","der abtrünnige Vala, der »Schwarze Feind der Welt«; Herr Saurons","man spricht den Namen ungern aus; Elben sagen »der Feind«"]],w:[0.2,0.4,0.4]},
+
+  {page:"Legendäre Gestalten: Elben"},
+  {p:"Alte Namen, auf die man sich beruft – im Gebet, im Schwur, im Lied oder als Vergleich. Die meisten Elben der Gegenwart kannten einige von ihnen selbst.",i:true},
+  {t:[["Name","Wer – warum berühmt","Bedeutung & so erwähnen"],
+    ["Elbereth Gilthoniel (Varda)","die Herrin der Sterne, die Valië, die die Elben am meisten lieben; sie entzündete die Sterne, unter denen die Elben erwachten","Anrufung in Not und Dunkelheit: »A Elbereth Gilthoniel!« – die Ringgeister scheuen den Namen"],
+    ["Fëanor","Fürst der Noldor im Ersten Zeitalter, schuf die drei Silmaril und die Feanorische Schrift; sein Eid stürzte sein Volk in Sippenmord und Verbannung","Mahnung vor Stolz und Besitzgier: »Fëanors Eid« – ein Schwur, der Unheil bringt"],
+    ["Fingolfin","Hochkönig der Noldor; ritt allein vor die Tore von Angband, forderte Morgoth zum Zweikampf und schlug ihm sieben Wunden, ehe er fiel","Inbegriff des Mutes gegen einen übermächtigen Feind: »tapfer wie Fingolfin«"],
+    ["Lúthien Tinúviel","Tochter König Thingols und der Maia Melian; sang Morgoth in den Schlaf, raubte mit Beren einen Silmaril aus seiner Krone und wählte aus Liebe die Sterblichkeit","Liebe, die stärker ist als der Tod; ihr Lied wird in Bruchtal noch gesungen"],
+    ["Thingol und Melian","König und Königin von Doriath; Melians Gürtel aus Zauber verbarg das Reich vor jedem Feind","Vorbild aller verborgenen Elbenreiche – Lórien und das Waldlandreich"],
+    ["Eärendil der Seefahrer","segelte mit dem Silmaril über das Meer und erwirkte die Hilfe der Valar gegen Morgoth; zieht seither als Stern über den Himmel","Gruß an den Abendstern; Zeichen der Hoffnung: »Eärendils Licht«"],
+    ["Gil-galad","letzter Hochkönig der Noldor in Mittelerde; schloss mit Elendil das Letzte Bündnis und fiel 3441 Z.Z. im Kampf gegen Sauron","Trauer und Stolz in Lindon; »das Lied von Gil-galad« kennen auch Menschen und Hobbits"],
+    ["Celebrimbor","Schmied von Eregion, schuf die Drei Ringe der Elben; Sauron folterte und tötete ihn","Eregions Ruinen erinnern an ihn – Kunst, die vom Feind missbraucht wurde"],
+    ["Glorfindel","erschlug beim Fall von Gondolin einen Balrog und fiel; heute lebt er in Bruchtal","lebende Legende: Elben senken die Stimme, wenn sein Name fällt"],
+    ["Círdan der Schiffbauer","Herr der Grauen Anfurten, der älteste Elb in Mittelerde; seine weißen Schiffe bringen die Elben in den Westen","»die Schiffe Círdans« – Abschied, Sehnsucht nach dem Meer"],
+    ["Turgon und Gondolin","König der verborgenen Stadt Gondolin, die Jahrhunderte unentdeckt blieb und durch Verrat fiel","Warnung vor Verrat; Gondolins Klingen (Orkrist, Glamdring) tragen noch heute Ruhm"]],w:[0.2, 0.46, 0.34]},
+
+  {page:"Legendäre Gestalten: Menschen"},
+  {p:"Die Edain des Ersten Zeitalters, die Könige von Númenor, Arnor und Gondor – und die Helden des Nordens. Waldläufer kennen diese Namen am besten.",i:true},
+  {t:[["Name","Wer – warum berühmt","Bedeutung & so erwähnen"],
+    ["Beren Erchamion (Einhand)","Sohn Barahirs; holte mit Lúthien einen Silmaril aus Morgoths Krone und verlor dabei die Hand","Mut ohne Hoffnung auf Lohn; Barahirs Ring hüten die Häuptlinge der Dúnedain bis heute"],
+    ["Húrin der Standhafte","deckte in der Schlacht der Ungezählten Tränen den Rückzug und rief bei jedem Hieb »Aurë entuluva! – Der Tag wird wiederkommen!«","Schlachtruf in aussichtsloser Lage"],
+    ["Túrin Turambar","Húrins Sohn, erschlug den Drachen Glaurung; vom Fluch Morgoths verfolgt, endete er durch eigene Hand","Warnung vor Stolz und Schicksal: »ein Geschick wie das Túrins«"],
+    ["Elros Tar-Minyatur","Bruder Elronds; wählte das Los der Menschen und wurde erster König von Númenor","Ahnherr der Könige; Dúnedain nennen sich »Elros' Erben«"],
+    ["Ar-Pharazôn der Goldene","letzter König von Númenor; ließ sich von Sauron verführen und segelte gegen den Westen – Númenor versank im Meer","Sinnbild des Hochmuts: »der Untergang« – man spricht leise davon"],
+    ["Elendil der Lange","führte die Getreuen aus dem Untergang, gründete Arnor und Gondor; fiel mit Gil-galad im Letzten Bündnis, sein Schwert Narsil zerbrach","Schlachtruf der Dúnedain: »Elendil!«; Schwur beim Stern Elendils"],
+    ["Isildur","schnitt Sauron mit der Klinge Narsils den Einen Ring von der Hand und behielt ihn; fiel bei den Schwertelfeldern, der Ring ging verloren","Schuld und Größe zugleich: »Isildurs Fluch«; die Häuptlinge der Dúnedain sind »Isildurs Erben«"],
+    ["Arvedui, der Letzte König","letzter König von Arthedain; das Reich fiel 1974 D.Z. an den Hexenkönig von Angmar, er ertrank in der Eisbucht von Forochel","Trauer der Waldläufer: »seit Arvedui gibt es keinen König im Norden«"],
+    ["Eorl der Junge","ritt 2510 D.Z. mit den Éothéod aus dem Norden, rettete Gondor auf dem Feld von Celebrant und erhielt das Land, das heute Rohan heißt","Gründer der Rohirrim; Pferdeschwur, Hornruf: »Eorlingas!«"],
+    ["Fram, Sohn Frumgars","Nordmann, erschlug den Drachen Scatha und verweigerte den Zwergen den Hort","Drachentöter-Stolz der Nordleute – und alter Groll der Zwerge"],
+    ["Girion, Herr von Thal","fiel 2770 D.Z., als Smaug Thal verbrannte; sein Erbe kam erst mit Bard zurück","Erinnerung an das alte Thal: »Girions Schuld ist bezahlt«"],
+    ["Bard der Bogenschütze","erschlug 2941 D.Z. Smaug mit dem Schwarzen Pfeil und baute Thal neu auf; heute König","lebende Legende der Bardinger: »beim Schwarzen Pfeil!«"]],w:[0.2, 0.46, 0.34]},
+
+  {page:"Legendäre Gestalten: Zwerge und Hobbits"},
+  {h:"Zwerge aus Durins Volk"},
+  {t:[["Name","Wer – warum berühmt","Bedeutung & so erwähnen"],
+    ["Mahal (Aulë)","der Schmied unter den Valar, der die Zwerge schuf","Schwur bei der Arbeit: »bei Mahals Hammer«"],
+    ["Durin der Unsterbliche","Ältester der Väter der Zwerge, erwachte am Berg Gundabad und gründete Khazad-dûm; sah im Spiegelsee eine Krone aus Sternen","Zwerge glauben, er kehre immer wieder; »Durins Tag« ist ihr Neujahr"],
+    ["Telchar von Nogrod","berühmtester Schmied der Zwerge im Ersten Zeitalter, schmiedete das Schwert Narsil","Lob höchster Handwerkskunst: »Telchars Werk«"],
+    ["Narvi","baute mit Celebrimbor das Westtor von Moria","Zeichen alter Freundschaft zwischen Zwergen und Elben"],
+    ["Durins Fluch (1980 D.Z.)","Durin VI. weckte in Moria den Balrog und fiel; das Zwergenreich wurde aufgegeben","Moria wird nur mit Furcht genannt – »Durins Fluch«"],
+    ["Thrór","König unter dem Berg; floh 2770 vor Smaug, wurde in Moria von Azog enthauptet","Auslöser des Kriegs der Zwerge und Orks: »Rache für Thrór!«"],
+    ["Azanulbizar (2799 D.Z.)","Schlacht vor dem Osttor Morias; Dáin Eisenfuß erschlug Azog, doch kein Zwerg betrat Moria","teuer erkaufter Sieg; die Toten wurden verbrannt – eine bittere Ehre"],
+    ["Thorin Eichenschild","schützte sich in Azanulbizar mit einem Eichenast; zog 2941 zum Erebor und fiel in der Schlacht der Fünf Heere","frischer Ruhm und frische Trauer; er ruht mit dem Arkenstein im Berg"],
+    ["Dáin II. Eisenfuß","Bezwinger Azogs, heute König unter dem Berg","lebender Held; Schlachtruf der Zwerge: »Baruk Khazâd! Khazâd ai-mênu!« – Äxte der Zwerge! Die Zwerge über euch!"]],w:[0.2, 0.46, 0.34]},
+  {h:"Hobbits"},
+  {t:[["Name","Wer – warum berühmt","Bedeutung & so erwähnen"],
+    ["Marcho und Blanco","Brüder aus Bree, die 1601 D.Z. mit Erlaubnis des Königs das Auenland besiedelten","Gründer – damit beginnt die Auenland-Zeitrechnung"],
+    ["Bandobras Tuk, der Bullenbrüller","ritt in der Schlacht der Grünen Felder (2747 D.Z.) und schlug dem Orkhäuptling Golfimbul den Kopf ab, der in ein Kaninchenloch flog","Lieblingsgeschichte im Wirtshaus; Beweis, dass auch Hobbits kämpfen"],
+    ["Der Alte Tuk (Gerontius)","wurde 130 Jahre alt; bekam von Gandalf Feuerwerk und Zauberknöpfe","Tuks haben »Feenblut«: Abenteuerlust gilt im Auenland als Familienschwäche"],
+    ["Der Lange Winter (2911 D.Z.)","Weiße Wölfe überquerten den gefrorenen Brandywein; Bockland blies sein Horn: »Erwacht! Gefahr! Feuer! Feinde!«","Hornruf in höchster Not"],
+    ["Bilbo Beutlin","zog mit Thorin zum Erebor und kam mit Gold zurück – lebt noch in Beutelsend","»der verrückte Beutlin«: halb bewundert, halb belächelt"]],w:[0.2, 0.46, 0.34]},
+
+  {page:"Verzeichnis legendärer Gestalten"},
+  {p:"Alle Namen auf einen Blick – mit Volk und Stichwort. Z.Z. = Zweites Zeitalter, D.Z. = Drittes Zeitalter.",i:true},
+  {t:[["Name","Volk","Stichwort"],["Ar-Pharazôn","Númenor","Untergang Númenors"],["Arvedui","Arnor","letzter König im Norden"],["Aulë, Mahal","Valar","Schmied, Schöpfer der Zwerge"],["Azanulbizar","Zwerge","Schlacht vor Moria 2799"],["Bandobras Tuk","Hobbits","Grüne Felder, Golfimbul"],["Bard","Bardinger","Drachentöter, König von Thal"],["Beren","Edain","Silmaril, Barahirs Ring"],["Bilbo Beutlin","Hobbits","Erebor-Fahrt, lebt noch"],["Celebrimbor","Elben","Drei Ringe, Eregion"],["Círdan","Elben","Graue Anfurten, Schiffe"],["Dáin Eisenfuß","Zwerge","König unter dem Berg"],["Durin","Zwerge","Vater der Zwerge, Durins Tag"],["Durins Fluch","Zwerge","Balrog, Moria 1980"],["Eärendil","Elben, Menschen","Stern der Hoffnung"],["Elendil","Dúnedain","»Elendil!«, Narsil"],["Elros","Númenor","erster König"],["Eorl","Rohirrim","Feld von Celebrant"],["Eru Ilúvatar","Mächte","der Eine, Schöpfer"],["Estë","Valar","Heilung"],["Fëanor","Elben","Silmaril, verhängnisvoller Eid"],["Fingolfin","Elben","Zweikampf mit Morgoth"],["Fram","Nordleute","Scatha, Zwergengroll"],["Gil-galad","Elben","Letztes Bündnis"],["Girion","Thal","fiel gegen Smaug"],["Glorfindel","Elben","Balrog-Töter, Bruchtal"],["Húrin","Edain","»Der Tag wird wiederkommen!«"],["Irmo","Valar","Träume"],["Isildur","Dúnedain","nahm den Einen Ring"],["Langer Winter","Hobbits","Hornruf von Bockland"],["Lúthien","Elben","Silmaril, Liebe über den Tod"],["Mandos","Valar","Tote, Schicksal, Fluch der Noldor"],["Manwë","Valar","König, Winde, Adler"],["Marcho und Blanco","Hobbits","Gründer des Auenlands"],["Melkor, Morgoth","gefallener Vala","der Schwarze Feind"],["Narvi","Zwerge","Westtor von Moria"],["Nienna","Valar","Trauer und Mitleid"],["Oromë, Béma","Valar","Jäger, Pferde"],["Telchar","Zwerge","Schmied von Narsil"],["Thingol und Melian","Elben","Doriath, verborgenes Reich"],["Thorin Eichenschild","Zwerge","Erebor, Fünf Heere"],["Thrór","Zwerge","von Azog erschlagen"],["Tuk, der Alte","Hobbits","130 Jahre, Feenblut"],["Tulkas","Valar","Stärke, Kampf"],["Turgon","Elben","Gondolin, Verrat"],["Túrin","Edain","Drachentöter, Fluch"],["Ulmo","Valar","Herr der Wasser"],["Vairë","Valar","Weberin der Geschichte"],["Vána und Nessa","Valar","Blumen, Tanz"],["Varda, Elbereth","Valar","Sterne, Anrufung in Not"],["Yavanna","Valar","alles, was wächst"]],w:[0.32,0.22,0.46]},
+
+  {page:"Chronik I: Das Zweite Zeitalter"},
+  {p:"Die Jahre nach dem Ende des Ersten Zeitalters, mit Blick auf Eriador. Z.Z. = Zweites Zeitalter. Rechts: was die Helden heute noch davon finden können.",i:true},
+  {t:[["Jahr","Ereignis","Was heute davon zeugt"],["1","Gil-galad gründet Lindon und Círdan die Grauen Anfurten.","die Anfurten und Lindon westlich der Blauen Berge"],["um 40","Viele Zwerge verlassen ihre alten Städte in den Blauen Bergen und ziehen nach Moria.","verlassene Zwergenhallen in den Ered Luin"],["32","Die Edain segeln nach Númenor; Elros wird erster König.",""],["600","Die ersten Schiffe der Númenórer erreichen Mittelerde.",""],["750","Noldor unter Celebrimbor gründen Eregion mit der Stadt Ost-in-Edhil; Freundschaft mit Moria.","Ruinen in Hulsten, das Westtor von Moria"],["um 800","Númenórer gründen den Hafen Vinyalondë (später Lond Daer) an der Mündung der Gwathló und roden für ihre Werften die Wälder von Minhiriath und Enedwaith.","kahles Land im Süden Eriadors, Ruinen von Lond Daer"],["1000","Sauron lässt sich in Mordor nieder und beginnt Barad-dûr.",""],["1200","Sauron kommt als Annatar zu den Elben; Gil-galad und Elrond trauen ihm nicht, Eregion schon.",""],["um 1590","In Eregion werden die Drei Ringe vollendet.",""],["um 1600","Sauron schmiedet im Schicksalsberg den Einen Ring. Celebrimbor durchschaut ihn.",""],["1695–1697","Saurons Heere fallen in Eriador ein. Eregion wird verwüstet, Celebrimbor getötet, die Tore Morias werden geschlossen. Elrond gründet mit den Überlebenden Bruchtal.","Bruchtal; Eregion bleibt menschenleer"],["1699–1701","Sauron überrennt Eriador. Eine Flotte aus Númenor und Gil-galad vertreiben ihn; lange Zeit Frieden im Westen.","Hügelgräber und alte Wälle aus dieser Zeit"],["2251","Die Ringgeister erscheinen zum ersten Mal.",""],["3262","Ar-Pharazôn führt Sauron als Gefangenen nach Númenor, wo dieser den König verdirbt.",""],["3319","Der Untergang: Númenor versinkt im Meer. Elendil und seine Söhne entkommen mit neun Schiffen.",""],["3320","Elendil gründet Arnor mit der Hauptstadt Annúminas am Abendrotsee, seine Söhne Gondor. Die Palantíri werden verteilt.","Annúminas, Amon Sûl, die Turmberge"],["3430–3441","Das Letzte Bündnis von Elben und Menschen sammelt sich in Bruchtal und zieht nach Mordor. Sauron wird gestürzt, Gil-galad und Elendil fallen, Isildur nimmt den Einen Ring.","Narsils Bruchstücke liegen in Bruchtal"]],w:[0.13, 0.55, 0.32]},
+
+  {page:"Chronik II: Das Dritte Zeitalter bis 1975"},
+  {p:"Aufstieg und Fall des Nordkönigreichs Arnor. D.Z. = Drittes Zeitalter.",i:true},
+  {t:[["Jahr","Ereignis","Was heute davon zeugt"],["2","Isildur fällt bei den Schwertelfeldern, der Ring geht im Anduin verloren. Sein Sohn Valandil wird König von Arnor.",""],["861","Arnor zerfällt in drei Reiche: Arthedain (Fornost), Cardolan und Rhudaur. Annúminas verfällt; Streit um Amon Sûl und seinen Palantír.","Annúminas verlassen"],["um 1000","Die Istari, unter ihnen Gandalf und Saruman, kommen nach Mittelerde.",""],["1050","Ein Schatten fällt auf den Grünwald, der nun Düsterwald heißt. Die Harfüße wandern nach Eriador.",""],["1150–1300","Die Falbhäute und Starren folgen. Viele Hobbits siedeln in und um Bree.","Bree, Archet, Stock"],["1300","Der Herr der Nazgûl gründet das Hexenreich Angmar im Norden des Nebelgebirges.","Carn Dûm, Ruinen in den Ettenöden"],["1356","König Argeleb I. von Arthedain fällt im Kampf gegen Rhudaur, das Angmar dient. Arthedain befestigt die Wetterberge.","Wälle und Türme der Wetterberge"],["1409","Angmar überrennt Rhudaur und Cardolan. Der Turm auf Amon Sûl wird niedergebrannt, der Palantír nach Fornost gerettet. Die letzten Dúnedain Cardolans halten sich in den Hügelgräberhöhen.","die Wetterspitze, Burgruinen in den Trollhöhen"],["1601","Die Hobbits Marcho und Blanco besiedeln mit Erlaubnis des Königs das Auenland.","das Auenland"],["1636","Die Große Pest wütet; Minhiriath und Cardolan entvölkern sich. Böse Geister dringen in die Hügelgräber ein.","Grabunholde in den Hügelgräberhöhen; das leere Minhiriath"],["1974","Der Hexenkönig erobert Fornost. Das Nordkönigreich endet.","Fornost, der Totendeich"],["1975","König Arvedui ertrinkt in der Eisbucht von Forochel, die Palantíri des Nordens versinken mit ihm. Bei Fornost schlagen Gondor, Lindon und Glorfindel Angmar vernichtend; der Hexenkönig flieht.","Schlachtfelder vor Fornost"]],w:[0.13, 0.55, 0.32]},
+
+  {page:"Chronik III: Von 1976 bis 2965"},
+  {p:"Die Zeit der Waldläufer und das Vergessen. Die meisten Bewohner Eriadors wissen von all dem nur noch Bruchstücke.",i:true},
+  {t:[["Jahr","Ereignis","Was heute davon zeugt"],["1976","Aranarth nennt sich Häuptling der Dúnedain; die Erbstücke der Könige kommen nach Bruchtal. Von nun an wachen die Waldläufer verborgen über Eriador.","die Waldläufer des Nordens"],["1979","Bucca vom Bruch wird erster Thain des Auenlands.",""],["1980","In Moria wird der Balrog geweckt (Durins Fluch). Die Zwerge fliehen.",""],["2050–2063","In Gondor endet die Reihe der Könige. Gandalf geht nach Dol Guldur, Sauron weicht aus: der Wachsame Frieden beginnt.",""],["2340","Die Altbocks besiedeln Bockland; das Brandyschloss wird gegraben.","Bockland und die Hecke"],["2460–2463","Sauron kehrt nach Dol Guldur zurück. Der Weiße Rat wird gebildet. Sméagol ermordet Déagol und nimmt den Ring.",""],["2510","Eorl der Junge reitet zum Feld von Celebrant; die Rohirrim erhalten Calenardhon.",""],["2740–2747","Orks fallen erneut in Eriador ein. Bandobras Tuk schlägt sie in der Schlacht der Grünen Felder.","Lieder im Nordviertel"],["2758–2759","Der Lange Winter: Hunger und Not in Eriador und im Auenland. Saruman bezieht Isengart.",""],["2770","Smaug vertreibt die Zwerge vom Erebor und zerstört Thal.",""],["2793–2799","Krieg der Zwerge und Orks; Schlacht von Azanulbizar. Danach ziehen Thráin II. und Thorin ins Exil, zuletzt in die Blauen Berge.","Zwergenhallen der Ered Luin, Zwerge auf der Oststraße"],["2850","Gandalf dringt in Dol Guldur ein, findet Saurons Spur und den sterbenden Thráin.",""],["2911","Der Grausame Winter: Der Brandywein friert zu, weiße Wölfe dringen bis ins Auenland vor.",""],["2912","Große Fluten verwüsten Enedwaith und Minhiriath. Tharbad wird zerstört und verlassen.","Ruinen von Tharbad, die verfallene Brücke"],["2941","Thorins Gemeinschaft mit Bilbo. Bilbo findet einen Ring. Der Weiße Rat vertreibt Sauron aus Dol Guldur. Smaug fällt, Thorin stirbt in der Schlacht der Fünf Heere.","Bilbo in Beutelsend"],["2944","Bard baut Thal wieder auf.",""],["2951","Sauron gibt sich in Mordor offen zu erkennen und beginnt Barad-dûr neu zu bauen.",""],["2953","Letzte Versammlung des Weißen Rats. Saruman nimmt Isengart für sich.",""],["2965","Die Geschichten von »Der Eine Ring« beginnen. Gerüchte von Unruhe kommen in den Westen.","eure Gemeinschaft"]],w:[0.13, 0.55, 0.32]},
+
+  {page:"Ruinen Eriadors und ihre Herkunft"},
+  {t:[["Ort","Herkunft","Heute"],["Annúminas (Abendrotsee)","Hauptstadt Elendils, Sitz der Könige von Arnor","verlassen seit dem Zerfall Arnors; Gras auf den Stufen"],["Fornost Erain, »Totendeich«","Königsstadt von Arthedain auf den Nordhöhen","seit 1974 D.Z. eine Ruine, von Menschen gemieden"],["Amon Sûl, die Wetterspitze","Wachturm mit dem größten Palantír des Nordens","1409 D.Z. niedergebrannt; ein Steinring auf dem Gipfel"],["Ost-in-Edhil, Eregion (Hulsten)","Stadt der Elbenschmiede","1697 Z.Z. zerstört; Stechpalmen und gestürzte Säulen"],["Hügelgräberhöhen (Tyrn Gorthad)","Grabstätten der Edain und Fürsten Cardolans","seit 1636 D.Z. von Grabunholden heimgesucht"],["Lond Daer","Hafen der Númenórer an der Gwathló-Mündung","verlassen; Kaimauern im Schlick"],["Tharbad","Brückenstadt am Grünweg, von Arnor und Gondor gemeinsam bewacht","2912 D.Z. von Fluten zerstört und verlassen"],["Grünweg (Nord-Süd-Straße)","Königsstraße von Fornost über Bree nach Tharbad und Gondor","überwachsen, kaum jemand reist noch nach Süden"],["Brandyweinbrücke (Steinbogenbrücke)","Brücke des Königs über den Baranduin, von Arnor erbaut","die Hobbits halten sie instand"],["Burgen der Trollhöhen","Festungen von Rhudaur","Trollen und Räubern überlassen"],["Carn Dûm","Festung des Hexenkönigs in Angmar","leer seit 1975 D.Z. – angeblich"]],w:[0.26,0.38,0.36]},
+  {p:"Tipp: Ein Ortskundiger erzählt nur, was man sich in der Gegend erzählt – meist halb falsch. Wer WISSEN würfelt oder in Bruchtal fragt, erfährt mehr.",i:true}
 ];
 function buildGMSheet(PDFLib, fontkit, F, OPT){ return buildPagedSheet(PDFLib, fontkit, F, GM_CONTENT, "SPIELLEITER-ÜBERSICHT", "Der Eine Ring – Spielleiter-Übersicht"); }
 if(typeof module!=="undefined") module.exports = {buildGMSheet, GM_CONTENT};
@@ -1823,6 +1898,7 @@ function xpSpent(){
 function favSet(){
   const s=new Set(); if(S.cultFav)s.add(S.cultFav); S.callFav.forEach(x=>s.add(x));
   allVirtues().forEach(v=>{ if(v.id==="koennen") (v.skills||[]).forEach(x=>s.add(x)); });
+  if(window.HS_FAV_EXTRA) HS_FAV_EXTRA().forEach(x=>s.add(x));
   return s;
 }
 function weaponAllowed(w){
@@ -1875,7 +1951,7 @@ function derived(){
   vs.forEach(v=>{ if(v.id==="tuechtigkeit"&&v.sg) sg[v.sg]--; });
   return {
     aus:a.kraft+c.der.aus+2*has("zaehigkeit")+(+(PG().ausBonus||0)),
-    hof:a.mut+c.der.hof+2*has("selbstvertrauen")+(+(PG().hofBonus||0)),
+    hof:a.mut+c.der.hof+2*has("selbstvertrauen")+(+(PG().hofBonus||0))+(window.HS_HOF_EXTRA?HS_HOF_EXTRA():0),
     par:a.verstand+c.der.par+has("gewandtheit"),
     sg
   };
@@ -2670,6 +2746,13 @@ function snap(session){
     w:g.weapons.map(w=>[w.n,w.p,w.dmg,String(w.inj),(w.mods||[]).join(", ")]),tr:allTraits(),
     cur:s?{aus:s.aus,hof:s.hof,sch:s.schatten||0,nar:s.male||0,er:s.fatigue||0,wu:s.wounded?1:0,wd:s.woundDays??null,fp:s.fp??null,fpMax:s.fpMax??null}:null};
 }
+/* Übergabe: Held als Grunddaten (ohne Chronik) + aktueller Stand; die Spielleiter-App rechnet die Werte selbst aus und kann so auch den Charakterbogen erstellen */
+function payload(session){
+  const bl=typeof blank==="function"?blank():{}, d={};
+  for(const k in S){ if(k==="chron"||k==="chronSess") continue; if(JSON.stringify(S[k])!==JSON.stringify(bl[k])) d[k]=S[k]; }
+  const s=session||null;
+  return {S:d,session:s?{aus:s.aus,hof:s.hof,schatten:s.schatten||0,male:s.male||0,fatigue:s.fatigue||0,wounded:!!s.wounded,woundDays:s.woundDays??null,fp:s.fp??null,fpMax:s.fpMax??null}:null};
+}
 /* QR als SVG (qrcode-generator) */
 function qrSVG(text){
   if(typeof qrcode==="undefined") return "";
@@ -2678,7 +2761,7 @@ function qrSVG(text){
   for(let r=0;r<n;r++) for(let c=0;c<n;c++) if(q.isDark(r,c)) p+=`M${c+m} ${r+m}h1v1h-1z`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n+2*m} ${n+2*m}" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/><path d="${p}" fill="#000"/></svg>`;
 }
-window.HS_SHARE={pack,unpack,snap,qrSVG};
+window.HS_SHARE={pack,unpack,snap,payload,qrSVG};
 })();
 </script>
 <script>/* Heldenschmiede – Gemeinschaftsbogen (A4 quer) als Vektor-PDF.
@@ -3005,9 +3088,10 @@ async function importAny(text){
   if(obj&&obj.v===1&&obj.a&&obj.sk) snap=obj;
   else if(obj&&obj.S){ const old=S; try{ S=Object.assign(blank(),obj.S); snap=HS_SHARE.snap(obj.session||null); } finally{ S=old; } }
   if(!snap) throw new Error("kein Held");
+  const hs=obj&&obj.S?heroSlim(obj.S):null;
   const ex=G.heroes.find(h=>h.snap.n===snap.n);
-  if(ex){ ex.snap=snap; ex.cur=curDef(snap); note(snap.n+" aktualisiert"); }
-  else { G.heroes.push({id:uid(),snap,cur:curDef(snap)}); note(snap.n+" ist dabei"); }
+  if(ex){ ex.snap=snap; ex.cur=curDef(snap); ex.S=hs; note(snap.n+" aktualisiert"); }
+  else { G.heroes.push({id:uid(),snap,cur:curDef(snap),S:hs}); note(snap.n+" ist dabei"); }
   saveG(); render(); return snap;
 }
 
@@ -3071,7 +3155,7 @@ function fHeroes(){ const f=F(); return f?f.heroes.map(hero).filter(Boolean):[];
 function flog(t){ const f=F(); f.log.unshift((f.step===3?"R"+f.round+": ":"")+t); f.log=f.log.slice(0,60); }
 function newFight(encId){
   const enc=G.enc.find(e=>e.id===encId);
-  G.fight={step:0,round:1,foes:enc?foesFrom(enc.foes):[],heroes:G.heroes.map(h=>h.id),encName:enc?enc.n:"",amb:"none",surprised:{},ambOk:null,volleys:1,st:{},log:[]};
+  G.fightUndo=[]; G.fight={step:0,round:1,foes:enc?foesFrom(enc.foes):[],heroes:G.heroes.map(h=>h.id),encName:enc?enc.n:"",amb:"none",surprised:{},ambOk:null,volleys:1,st:{},log:[]};
   G.tab="kampf"; saveG(); render();
 }
 function foeAttack(fi,wi,volley){
@@ -3088,13 +3172,28 @@ function foeAttack(fi,wi,volley){
   flog(`${fo.n} → ${h.snap.n} (${w.n}${volley?", Salve":""}): ${r.tot} gegen Parade ${par} – ${r.ok?"Treffer, −"+applied+" Ausdauer":"abgewehrt"}${pierce?", durchbohrend":""}`);
   saveG(); render();
 }
+/* ---------- Kampf: Rückgängig ---------- */
+const FUNDO_L={fdmg:"Treffer",fpr:"Schutzwurf",fatk:"Angriff",ficon:"Erfolgssymbol",fprot:"Schutzwurf",fflee:"Flucht",fround:"Nächste Runde",fa:"Ausdauer",fh:"Hass/Entschl.",fnext:"Weiter",fgo:"Schritt",fst:"Haltung",frm:"Gegner entfernt",frevive:"Zurückgeholt",hv:"Heldenwert",hwu:"Verwundung",hsb:"Schild"};
+function fSnap(k){
+  if(!G.fight) return; const snap=JSON.stringify({fight:G.fight,heroes:G.heroes.map(h=>({id:h.id,cur:h.cur}))});
+  G.fightUndo=G.fightUndo||[]; const top=G.fightUndo[G.fightUndo.length-1];
+  if(top&&top.s===snap) return;
+  G.fightUndo.push({s:snap,l:FUNDO_L[k]||"letzter Schritt"}); if(G.fightUndo.length>30) G.fightUndo.shift();
+}
+function fUndo(){
+  const st=G.fightUndo&&G.fightUndo.pop(); if(!st){ note("Nichts zum Rückgängigmachen"); return; }
+  const o=JSON.parse(st.s); G.fight=o.fight; o.heroes.forEach(x=>{ const h=hero(x.id); if(h) h.cur=x.cur; });
+  note("Rückgängig: "+st.l); saveG(); render();
+}
+function fUndoBtn(){ const u=G.fightUndo||[]; return u.length?`<button class="gm-btn ghost small" data-a="fundo" title="Den letzten Schritt im Kampf zurücknehmen">↶ Rückgängig: ${E(u[u.length-1].l)}</button>`:""; }
+function fShow(fo){ return foeUp(fo)||(fo.res2&&(fo.res2.kind==="prot"||fo.res2.kind==="down")&&fo.res2.ack===false); }
 function foeProtect(fi,inj){
   const f=F(), fo=f.foes[fi];
   const r=foeRoll(fo.arm,inj,fo.weary);
   if(!r.ok){ fo.wnd++; }
   const dead=fo.wnd>=fo.macht;
   if(dead) fo.aus=0;
-  fo.res2={kind:"prot",r,inj,dead};
+  fo.res2={kind:"prot",r,inj,dead,ack:false}; fo.injSel="";
   flog(`${fo.n} Schutzwurf gegen ${inj}: ${r.tot} – ${r.ok?"hält":"Wunde"+(dead?", getötet":"")}`);
   saveG(); render();
 }
@@ -3120,27 +3219,30 @@ function heroCard(h,full){
       <div class="gm-sk">${ALLSKILLS.map((n,i)=>`<span class="${s.fav[i]==="1"?"f":""}">${n} <b>${s.sk[i]}</b></span>`).join("")}</div>
       <h3>Waffen</h3>${s.w.map(w=>`<div>${E(w[0])} · ${E(w[1])} ${s.cb[PROFS.indexOf(w[1])]??""} · Schaden ${w[2]} · Verletzung ${E(w[3])}${w[4]?` · <i>${E(w[4])}</i>`:""}</div>`).join("")||"<div>–</div>"}
       <h3>Merkmale</h3><div>${s.tr.map(E).join(", ")||"–"}</div>
-      <div class="gm-row" style="margin-top:10px"><span class="gm-hint" style="margin:0">Stand vom Spieler: ${ageT}</span><button class="gm-btn ghost small" data-a="hdel:${h.id}">Entfernen</button></div></div>`;
+      <div class="gm-row" style="margin-top:10px">${h.S?`<button class="gm-btn small" data-a="hpdf:${h.id}">Charakterbogen (PDF)</button><label class="gm-hint" style="display:inline-flex;align-items:center;gap:7px;margin:0 4px;font-size:14px;cursor:pointer" title="Alle PDFs für Schwarzweiß-Drucker erzeugen"><input type="checkbox" data-bw ${window.HS_BW&&HS_BW()?"checked":""} style="width:17px;height:17px;margin:0"> Schwarzweiß drucken</label>`:`<span class="gm-hint" style="margin:0">Charakterbogen als PDF: Held einmal neu teilen lassen (neuere Heldenschmiede).</span>`}</div>
+      <div class="gm-row" style="margin-top:6px"><span class="gm-hint" style="margin:0">Stand vom Spieler: ${ageT}</span><button class="gm-btn ghost small" data-a="hdel:${h.id}">Entfernen</button></div></div>`;
     }
   }
   return x+`</div>`;
 }
 function foeCard(fo,i,mode){
   const up=foeUp(fo);
-  let x=`<div class="gm-foe ${up?"":"down"}"><div class="fh"><b>${E(fo.n)}</b>${fo.fled?'<span class="gm-tag">geflohen</span>':!up?'<span class="gm-tag red">besiegt</span>':""}${fo.weary&&up?'<span class="gm-tag dark">erschöpft</span>':""}
+  let x=`<div class="gm-foe ${up||(fo.res2&&fo.res2.ack===false)?"":"down"}"><div class="fh"><b>${E(fo.n)}</b>${fo.fled?'<span class="gm-tag">geflohen</span>':!up?'<span class="gm-tag red">besiegt</span>':""}${fo.weary&&up?'<span class="gm-tag dark">erschöpft</span>':""}
     <span class="st">Parade +${fo.par} · Rüstung ${fo.arm}W · Macht ${fo.macht} · Attr. ${fo.attr}</span></div>`;
   if(mode==="prep"){ x+=`<div class="gm-row"><span class="st">Ausdauer ${fo.ausMax} · ${fo.res?"Entschlossenheit":"Hass"} ${fo.heMax}</span><button class="gm-btn ghost small" data-a="frm:${i}">Entfernen</button></div></div>`; return x; }
   x+=`<div class="gm-bar" style="margin:5px 0"><span style="width:${Math.max(0,100*fo.aus/fo.ausMax)}%;background:var(--red)"></span></div>
   <div class="gm-row">Ausdauer ${stepper("fa:"+i,fo.aus)}<span class="st">von ${fo.ausMax}</span> ${fo.res?"Entschl.":"Hass"} ${stepper("fh:"+i,fo.he)} Wunden <b>${fo.wnd}</b>/${fo.macht}</div>`;
   if(up){
     x+=`<div class="gm-row"><input class="gm-in" type="number" min="1" max="40" placeholder="Schaden" style="width:96px" data-dmg="${i}"><button class="gm-btn small" data-a="fdmg:${i}">Treffer eintragen</button>
-    <select class="gm-sel" data-inj="${i}" style="width:auto"><option value="">Durchbohrend? Verletzung …</option>${[12,14,16,18,20,22].map(v=>`<option>${v}</option>`).join("")}</select></div>`;
+    <select class="gm-sel" data-inj="${i}" style="width:auto"><option value="">Durchbohrend? Verletzung …</option>${[12,14,16,18,20,22].map(v=>`<option ${String(fo.injSel)===String(v)?"selected":""}>${v}</option>`).join("")}</select>${fo.injSel?`<button class="gm-btn small" data-a="fpr:${i}">Schutzwurf (${fo.arm}W) gegen ${fo.injSel} würfeln</button>`:""}</div>`;
   }
   x+=`<details><summary class="st" style="cursor:pointer">Waffen & Fähigkeiten</summary>
     ${fo.ws.map(w=>`<div style="font-size:14px">${E(w.n)} ${w.r} · Schaden ${w.dmg} · Verletzung ${w.inj}${w.fx?` · <i>${w.fx.split(/,\s*/).map(z=>FX[z]?FX[z][0]:z).join(", ")}</i>`:""}</div>`).join("")}
     ${foeAbils(fo).map(a=>`<div style="font-size:14px"><b>${E(a.n)}</b>${a.t?": "+E(a.t):""}</div>`).join("")}
     <div class="gm-hint">Jedes Erfolgssymbol kann einen Schweren Treffer (+${fo.attr} Schaden) auslösen. ${fo.res?"Entschlossenheit":"Hass"}: 1 Punkt = (1W) auf einen Wurf; ohne Punkte zu Rundenbeginn ist der Gegner erschöpft.</div></details>`;
-  if(fo.res2&&fo.res2.kind==="prot"){ const p=fo.res2; x+=`<div class="gm-res ${p.r.ok?"":"hit"}">Schutzwurf ${diceH(p.r)} gegen ${p.inj}: <b>${p.r.ok?"hält":"Wunde"+(p.dead?" – getötet":"")}</b></div>`; }
+  if(fo.res2&&fo.res2.kind==="down"&&fo.res2.ack===false){ x+=`<div class="gm-res hit"><b>Ausdauer 0 – ${E(fo.n)} scheidet aus dem Kampf aus.</b><div class="gm-row" style="margin-top:6px"><button class="gm-btn small" data-a="fack:${i}">Besiegt – bestätigen</button><button class="gm-btn ghost small" data-a="fundo">↶ Rückgängig</button></div></div>`; }
+  if(fo.res2&&fo.res2.kind==="prot"){ const p=fo.res2; x+=`<div class="gm-res ${p.r.ok?"":"hit"}">Schutzwurf ${diceH(p.r)} gegen ${p.inj}: <b>${p.r.ok?"hält – keine Wunde":"misslungen – Wunde ("+fo.wnd+"/"+fo.macht+")"+(p.dead?". "+E(fo.n)+" ist besiegt.":"")}</b>
+    ${p.ack===false?`<div class="gm-row" style="margin-top:6px"><button class="gm-btn small" data-a="fack:${i}">${p.dead?"Besiegt – bestätigen":"OK"}</button><button class="gm-btn ghost small" data-a="fundo">↶ Rückgängig</button><button class="gm-btn ghost small" data-a="fre:${i}">↻ Neu würfeln</button></div>${p.dead?`<div class="gm-hint" style="margin:4px 0 0">Manche Wesen stehen wieder auf – besiegte Gegner kannst du unten jederzeit zurückholen.</div>`:""}`:""}</div>`; }
   return x+`</div>`;
 }
 function attackPanel(fo,i,volley){
@@ -3156,7 +3258,7 @@ function attackPanel(fo,i,volley){
   const R=fo.res2;
   if(R&&R.kind==="atk"&&(!!R.volley===!!volley)){
     const th=hero(R.hid);
-    x+=`<div class="gm-res ${R.r.ok?"hit":""}">${E(R.w)} gegen ${E(th?th.snap.n:"?")}: ${diceH(R.r)} gegen ${R.par}${R.hate?" (mit 1W aus "+(fo.res?"Entschlossenheit":"Hass")+")":""}<br>`;
+    x+=`<div class="gm-res ${R.r.ok?"hit":""}">${E(R.w)} gegen ${E(th?th.snap.n:"?")}: ${diceH(R.r)} gegen ${R.par}${R.hate?" (mit 1W aus "+(fo.res?"Entschlossenheit":"Hass")+")":""} <button class="gm-wxr" data-a="fre:${i}" title="Diesen Wurf zurücknehmen und neu würfeln">↻</button><br>`;
     if(R.r.ok){
       x+=`<b>Treffer: −${R.applied} Ausdauer</b> – bereits abgezogen.${R.notes.length?"<br>"+R.notes.join("<br>"):""}`;
       if(R.iconsLeft>0){ x+=`<div class="gm-row"><span>${R.iconsLeft} Erfolgssymbol${R.iconsLeft>1?"e":""} übrig:</span><button class="gm-btn small ghost" data-a="ficon:${i}:heavy">Schwerer Treffer (+${fo.attr})</button>${(R.fx||"").split(/,\s*/).filter(z=>FX[z]&&!(z==="Durchst."&&R.pierce)).map(z=>`<button class="gm-btn small ghost" data-a="ficon:${i}:${z}">${FX[z][0]}</button>`).join("")}</div>`; }
@@ -3618,10 +3720,11 @@ function evPanel(){
   // 1 Ziel
   if(!e.role){ x+=`<p class="gm-hint" style="margin:0 0 4px">① Wer stellt sich dem Ereignis? Ein Erfolgswürfel entscheidet: 1–2 Kundschafter, 3–4 Späher, 5–6 Jäger.</p><div class="gm-row"><button class="gm-btn" data-a="tev:role">Ziel auswürfeln</button></div></div>`; return x; }
   const R=ROLES.find(r=>r[0]===e.role), holders=roleHolders(e.role);
-  x+=`<div>① Ziel (Erfolgswürfel ${e.rd}): <b>${R[1]}</b> – Fertigkeit <b>${R[2].toUpperCase()}</b>${holders.length?": "+holders.map(h=>`${E(h.snap.n)} (${hSkill(h,R[2]).v}, SG ${hSkill(h,R[2]).sg})`).join(", "):""}</div>`;
+  x+=`<div>① Ziel (${e.rd?"Erfolgswürfel "+e.rd:"gewählt"}): <b>${R[1]}</b> – Fertigkeit <b>${R[2].toUpperCase()}</b>${holders.length?": "+holders.map(h=>`${E(h.snap.n)} (${hSkill(h,R[2]).v}, SG ${hSkill(h,R[2]).sg})`).join(", "):""} <button class="gm-wxr" data-a="tev:role" title="Ziel neu würfeln">↻</button></div>
+  <div class="gm-row" style="margin:2px 0 4px"><span class="gm-hint" style="margin:0">oder selbst bestimmen:</span>${ROLES.filter(r=>["kun","spa","jae"].includes(r[0])).map(r=>`<span class="gm-chip ${e.role===r[0]?"on":""}" data-a="tevrole:${r[0]}">${r[1]}</span>`).join("")}</div>`;
   if(e.ev==null){ x+=`<div class="gm-row"><span>Gebiet:</span>${Object.keys(REGION).map(r=>`<span class="gm-chip ${t.region===r?"on":""}" data-a="tregion:${r}">${REGION[r][0]}</span>`).join("")}</div><p class="gm-hint" style="margin:0 0 4px">② Was geschieht? Heldenwürfel – ${REGION[t.region][1]}.</p><div class="gm-row"><button class="gm-btn" data-a="tev:ev">Ereignis auswürfeln</button></div></div>`; return x; }
   const EV=TRIP_EV[e.ev];
-  x+=`<div style="margin-top:6px"><span${e._a?` data-roll="${e._a}"`:""}>② Heldenwürfel ${e.fd.map(v=>`<span class="gm-d feat${v===11?" eye":v===12?" rune":""}">${v===11?EYE_SVG:v===12?"ᚱ":v}</span>`).join("")}<span class="hs-after">: <b>${EV.n}</b></span></span> – Erschöpfung für alle: <b>${EV.fat}</b><br><span class="gm-hint">${EV.t}</span></div>`;
+  x+=`<div style="margin-top:6px"><span${e._a?` data-roll="${e._a}"`:""}>② Heldenwürfel ${e.fd.map(v=>`<span class="gm-d feat${v===11?" eye":v===12?" rune":""}">${v===11?EYE_SVG:v===12?"ᚱ":v}</span>`).join("")}<span class="hs-after">: <b>${EV.n}</b></span></span> <button class="gm-wxr" data-a="tev:ev" title="Ereignis neu würfeln">↻</button> – Erschöpfung für alle: <b>${EV.fat}</b><br><span class="gm-hint">${EV.t}</span></div>`;
   // Generator
   const g=e.gen;
   x+=`<div class="gm-res" style="margin-top:8px">${g?`<i>${E(g.sense)}.</i> ${E(g.seed)} – ${E(g.place)} <span class="gm-hint">(${E(g.terr)})</span><br><b>Wendung (optional):</b> ${E(g.twist)}`:"Brauchst du eine Idee für die Szene?"}
@@ -3676,10 +3779,11 @@ function actTrip(k,p,el){
     else { t.pos+=d; t.ev={role:null,ev:null,ok:null,gen:null,tgt:null}; t.log.unshift(`Marschprobe ${t.march?"gelungen":"misslungen"}: Ereignis auf Feld ${t.pos}`); }
     tripRegionAt(t); return true; }
   if(k==="tev"){ const e=t.ev;
-    if(p[1]==="role"){ const r=1+Math.floor(Math.random()*6); e.rd=r; e.role=r<=2?"kun":r<=4?"spa":"jae"; const hs=roleHolders(e.role); e.tgt=hs[0]?hs[0].id:null; }
-    if(p[1]==="ev"){ e._a=window.HS_ANIM?HS_ANIM.mark():""; const a=d12(); let fd=[a], v=a; if(t.region!=="wild"){ const b=d12(); fd=[a,b]; v=t.region==="grenz"?(featRank2(a)>=featRank2(b)?a:b):(featRank2(a)<=featRank2(b)?a:b); } e.fd=fd; e.ev=evIdx(v); }
+    if(p[1]==="role"){ const r=1+Math.floor(Math.random()*6); e.rd=r; e.role=r<=2?"kun":r<=4?"spa":"jae"; const hs=roleHolders(e.role); e.tgt=hs[0]?hs[0].id:null; e.ok=null; e.fx=null; }
+    if(p[1]==="ev"){ e.ok=null; e.fx=null; e.gen=null; e._a=window.HS_ANIM?HS_ANIM.mark():""; const a=d12(); let fd=[a], v=a; if(t.region!=="wild"){ const b=d12(); fd=[a,b]; v=t.region==="grenz"?(featRank2(a)>=featRank2(b)?a:b):(featRank2(a)<=featRank2(b)?a:b); } e.fd=fd; e.ev=evIdx(v); }
     return true; }
   if(k==="tevtgt"){ t.ev.tgt=p[1]; return true; }
+  if(k==="tevrole"){ const e=t.ev; e.role=p[1]; e.rd=null; const hs=roleHolders(e.role); e.tgt=hs[0]?hs[0].id:null; e.ok=null; e.fx=null; return true; }
   if(k==="tevres"){ const v=p[1]==="1"; if(t.ev.ok!==v) t.ev.fx=null; t.ev.ok=v; return true; }
   if(k==="tfx"){ const e=t.ev; if(e&&e.fx) e.fx[p[1]]=fxPick(TRIP_EV[e.ev].k,e.ok,p[1],e.fx[p[1]]); return true; }
   if(k==="tfxk"){ const e=t.ev; if(e&&e.fx) e.fx["k"+p[1]]=!e.fx["k"+p[1]]; return true; }
@@ -4275,6 +4379,17 @@ function companyData(){
     callings:[...new Set(G.heroes.map(h=>h.snap.ca).filter(Boolean))],
     songs:c.songs.filter(s=>s.t), treasure:c.treasure, beasts:c.beasts, items:c.items.filter(i=>i.n), notes:c.notes};
 }
+/* Charakterbogen eines Helden aus der Spielleiter-App */
+function heroSlim(src){ const bl=blank(), d={}; for(const k in src){ if(k==="chron"||k==="chronSess") continue; if(JSON.stringify(src[k])!==JSON.stringify(bl[k])) d[k]=src[k]; } return d; }
+async function heroPDF(id){
+  const h=G.heroes.find(x=>x.id===id); if(!h||!h.S){ note("Für den Bogen den Helden einmal neu teilen lassen"); return; }
+  const old=S; let data;
+  try{ S=Object.assign(blank(),JSON.parse(JSON.stringify(h.S))); data=sheetData(); } catch(e){ console.error(e); S=old; note("Bogen konnte nicht erstellt werden"); return; }
+  S=old;
+  try{ const bytes=await buildSheet(PDFLib,fontkit,sheetFonts(),data);
+    offer("Charakterbogen_"+(h.snap.n||"held").replace(/[^\wäöüÄÖÜß-]+/g,"_")+".pdf",new Blob([bytes],{type:"application/pdf"})); }
+  catch(e){ console.error(e); note("PDF konnte nicht erstellt werden"); }
+}
 async function companyPDF(blank){
   try{ const bytes=await buildCompanySheet(PDFLib,fontkit,sheetFonts(),blank?null:companyData());
     offer("Gemeinschaftsbogen"+(blank?"_leer":(CMP().name?"_"+CMP().name.replace(/[^\wäöüÄÖÜß-]+/g,"_"):""))+".pdf",new Blob([bytes],{type:"application/pdf"})); }
@@ -4355,7 +4470,7 @@ function stepBody(k){
     if(f.volleys>0){
       const shooters=hs.filter(h=>!f.surprised[h.id]&&h.snap.w.some(w=>/Bogen|Speer/.test(w[0])&&!/Langspeer/.test(w[0])));
       x+=`<div class="gm-sub"><div class="t">① Die Helden schießen</div><p class="gm-hint" style="margin:0 0 4px">${shooters.length?shooters.map(h=>E(h.snap.n)).join(", ")+" würfeln selbst. Treffer trägst du unten beim Gegner ein.":"Kein Held hat eine Fernkampf- oder Wurfwaffe (oder alle sind überrumpelt)."}</p>
-      ${f.foes.map((fo,i)=>foeUp(fo)?foeCard(fo,i):"").join("")}</div>`;
+      ${f.foes.map((fo,i)=>fShow(fo)?foeCard(fo,i):"").join("")}</div>`;
       x+=`<div class="gm-sub"><div class="t">② Die Gegner schießen</div>`;
       if(noFoe) x+=`<p class="gm-hint" style="margin:0">Der Hinterhalt ist gelungen – die Gegner geben keine Salve ab.</p>`;
       else { const r=f.foes.map((fo,i)=>attackPanel(fo,i,true)).join(""); x+=r||`<p class="gm-hint" style="margin:0">Kein Gegner hat eine Fernkampfwaffe.</p>`; }
@@ -4381,14 +4496,15 @@ function stepBody(k){
     const order=[...act].sort((a,b)=>STO.indexOf(f.st[a.id]||"bereit")-STO.indexOf(f.st[b.id]||"bereit"));
     x+=`<div class="gm-sub"><div class="t">③ Abwicklung</div><div class="gm-order">${order.map((h,n)=>`<span>${n+1}. ${E(h.snap.n)} <i>${firstSkip&&f.surprised[h.id]?"setzt aus":STN[f.st[h.id]||"bereit"][0]}</i></span>`).join("")}<span><i>danach</i> Gegner</span></div>
     <p class="gm-hint" style="margin:6px 0 0"><b>Die Helden:</b> Hauptaktion (Angriff oder Kampfaufgabe) plus eine Nebenaktion. Die Spieler würfeln selbst – Treffer trägst du beim Gegner ein, bei Durchbohrendem Treffer wählst du die Verletzung und das Tool würfelt den Schutzwurf.</p>
-    ${f.foes.map((fo,i)=>foeUp(fo)?foeCard(fo,i):"").join("")}
+    ${f.foes.map((fo,i)=>fShow(fo)?foeCard(fo,i):"").join("")}
+    ${(()=>{ const gone=f.foes.map((fo,i)=>({fo,i})).filter(o=>!fShow(o.fo)); return gone.length?`<div class="gm-sub"><div class="t">Besiegt oder geflohen</div>${gone.map(o=>`<div class="gm-row" style="margin:3px 0"><span>${E(o.fo.n)} <span class="gm-tag ${o.fo.fled?"":"red"}">${o.fo.fled?"geflohen":"besiegt"}</span></span><button class="gm-btn ghost small" data-a="frevive:${o.i}" title="Zurück in den Kampf, z. B. bei Untoten oder einem Fehlklick">Zurückholen</button></div>`).join("")}</div>`:""; })()}
     <p class="gm-hint" style="margin:10px 0 4px"><b>Die Gegner:</b> in derselben Reihenfolge – nach der Haltung des Helden, den sie angreifen. Wer sich zum Schießen zurückzieht, kommt zuletzt. Jeder Gegner greift so oft an, wie seine Macht angibt.</p>`;
     if(firstSkip&&f.amb==="by"&&f.ambOk===true) x+=`<p class="gm-hint"><b>Hinterhalt gelungen:</b> Die Gegner handeln in dieser Runde nicht.</p>`;
     else x+=upF.length?f.foes.map((fo,i)=>attackPanel(fo,i,false)).join(""):`<p class="gm-hint">Alle Gegner sind besiegt oder geflohen.</p>`;
     x+=`</div>`;
     x+=`<p class="gm-hint">Diener des Schattens fliehen vielleicht, wenn ihre Lage aussichtslos ist – ergeben sich aber nie. Gegner mit Entschlossenheit ergeben sich womöglich, wenn sie unterlegen sind oder hohe Verluste haben.</p>
     <div class="gm-row">${upF.length?f.foes.map((fo,i)=>foeUp(fo)?`<button class="gm-btn ghost small" data-a="fflee:${i}">${E(fo.n)} flieht</button>`:"").join(""):""}</div>
-    <div class="gm-row" style="margin-top:10px"><button class="gm-btn" data-a="fround">Nächste Runde</button><button class="gm-btn ghost" data-a="fnext">Kampf beenden</button></div>`;
+    <div class="gm-row" style="margin-top:10px"><button class="gm-btn" data-a="fround">Nächste Runde</button><button class="gm-btn ghost" data-a="fnext">Kampf beenden</button>${fUndoBtn()}</div>`;
     return x;
   }
   if(k===4){
@@ -5286,7 +5402,7 @@ function demoHeroes(){
       S=blank("standard"); S.culture=cu; rollCalling(); rollAttrs(); rollSkillsCombat(); rollCallingFav(); rollTraits(); rollXP(); sanitize(); rollGear(); sanitize(); rollReward(); rollVirtue(); rollName(); sanitize();
       const sn=HS_SHARE.snap(null); sn.n+=" (Beispiel)";
       if(i===1) sn.cur={aus:Math.max(1,sn.aus-6),hof:sn.hof-2,sch:1,nar:0,er:1,wu:0};
-      if(!G.heroes.some(h=>h.snap.n===sn.n)) G.heroes.push({id:uid(),snap:sn,cur:curDef(sn)});
+      if(!G.heroes.some(h=>h.snap.n===sn.n)) G.heroes.push({id:uid(),snap:sn,cur:curDef(sn),S:heroSlim(S)});
     });
   } finally { S=old; step=oldStep; }
   if(!G.enc.length) G.enc.push({id:uid(),n:"Orks am Bachlauf (Beispiel)",foes:[{n:"Ork-Soldat",c:3},{n:"Ork-Wächter",c:1},{n:"Bilwiss-Bogenschütze",c:1}]});
@@ -5361,6 +5477,7 @@ function act(a,el){
   const rm=actMap(k,p); if(rm==="noop") return; if(rm){ saveG(); render(); return; }
   const rt=actEye(k,p)||actSz(k,p,el)||actTrip(k,p,el)||actCouncil(k,p,el)||actMyFoes(k,p,el)||actFac(k,p,el)||actExtra(k,p,el)||actOrte(k,p,el)||actLm(k,p,el)||actRiddle(k,p,el); if(rt==="noop") return; if(rt){ saveG(); render(); return; }
   const num=x=>+x;
+  if(G.fight&&((/^f/.test(k)&&!["fundo","fre","fpr","frevive","fstart","fabort","fend","fack"].includes(k))||["hv","hwu","hsb"].includes(k))) fSnap(k);
   if(k==="tab"){ G.tab=p[1]; G.edit=null; }
   else if(k==="add"){ openAdd(); return; }
   else if(k==="io"){ if(p[1]==="save"){ exportCampaign(); return; } if(p[1]==="load"){ openLoad(); return; } if(p[1]==="undo"){ restorePrev(); return; } if(p[1]==="ok"){ META.restored=null; saveMeta(); } }
@@ -5369,6 +5486,7 @@ function act(a,el){
   else if(k==="hv"){ const h=hero(p[1]), key=p[2], d=num(p[3]); const max=key==="aus"?h.snap.aus:key==="hof"?h.snap.hof:99; h.cur[key]=Math.max(0,Math.min(max,h.cur[key]+d)); }
   else if(k==="hwu"){ const h=hero(p[1]); h.cur.wu=h.cur.wu?0:1; }
   else if(k==="hsb"){ const h=hero(p[1]); h.cur.shBroken=h.cur.shBroken?0:1; }
+  else if(k==="hpdf"){ heroPDF(p[1]); return "noop"; }
   else if(k==="hdel"){ if(el.dataset.arm){ G.heroes=G.heroes.filter(h=>h.id!==p[1]); if(G.fight) G.fight.heroes=G.fight.heroes.filter(i=>i!==p[1]); } else { el.dataset.arm=1; el.textContent="Wirklich entfernen?"; setTimeout(()=>{ if(el.isConnected){ delete el.dataset.arm; el.textContent="Entfernen"; } },3000); return; } }
   else if(k==="enew"){ G.edit={id:null,n:"",foes:[]}; }
   else if(k==="eedit"){ const e=G.enc.find(x=>x.id===p[1]); G.edit=JSON.parse(JSON.stringify(e)); }
@@ -5380,6 +5498,16 @@ function act(a,el){
   else if(k==="estart"){ if(G.fight&&!el.dataset.arm){ el.dataset.arm=1; el.textContent="Laufenden Kampf ersetzen?"; return; } newFight(p[1]); return; }
   else if(k==="fstart"){ const sel=document.getElementById("encSel"); newFight(sel?sel.value:""); return; }
   else if(!f){ return; }
+  else if(k==="fundo"){ fUndo(); return; }
+  else if(k==="fre"){ const i=num(p[1]), R=f.foes[i]&&f.foes[i].res2; const u=G.fightUndo||[], top=u[u.length-1];
+    if(!R||!top||!(top.l==="Angriff"||top.l==="Schutzwurf")){ note("Neu würfeln geht nur direkt nach dem Wurf – sonst ↶ Rückgängig nutzen"); return; }
+    const o=JSON.parse(u.pop().s); G.fight=o.fight; o.heroes.forEach(x=>{ const h=hero(x.id); if(h) h.cur=x.cur; });
+    if(R.kind==="atk"){ fSnap("fatk"); foeAttack(i,R.wi,!!R.volley); }
+    else if(R.kind==="prot"){ fSnap("fpr"); foeProtect(i,R.inj); }
+    note("Neu gewürfelt"); return; }
+  else if(k==="fpr"){ const fo=f.foes[num(p[1])]; if(!fo||!fo.injSel) return; fSnap("fpr"); foeProtect(num(p[1]),+fo.injSel); return; }
+  else if(k==="fack"){ const fo=f.foes[num(p[1])]; if(fo&&fo.res2) fo.res2.ack=true; }
+  else if(k==="frevive"){ fSnap("frevive"); const fo=f.foes[num(p[1])]; fo.fled=false; if(fo.wnd>=fo.macht) fo.wnd=fo.macht-1; if(fo.aus<=0) fo.aus=1; fo.res2=null; flog(fo.n+" ist wieder im Kampf"); }
   else if(k==="fabort"){ if(el.dataset.arm){ G.fight=null; } else { el.dataset.arm=1; el.textContent="Wirklich abbrechen? (Schäden bleiben)"; setTimeout(()=>{ if(el.isConnected){ delete el.dataset.arm; el.textContent="Kampf abbrechen"; } },3000); return; } }
   else if(k==="fgo"){ f.step=num(p[1]); }
   else if(k==="fnext"){ if(f.step===0&&!f.foes.length){ note("Füge zuerst Gegner hinzu"); return; } f.step=Math.min(4,f.step+1); if(f.step===3&&f.round===1) roundStart(); window.scrollTo({top:0,behavior:"smooth"}); }
@@ -5393,7 +5521,7 @@ function act(a,el){
   else if(k==="fa"){ const fo=f.foes[num(p[1])]; fo.aus=Math.max(0,Math.min(fo.ausMax,fo.aus+num(p[2]))); }
   else if(k==="fh"){ const fo=f.foes[num(p[1])]; fo.he=Math.max(0,Math.min(fo.heMax,fo.he+num(p[2]))); }
   else if(k==="fhate"){ const fo=f.foes[num(p[1])]; fo.useHate=!fo.useHate; }
-  else if(k==="fdmg"){ const i=num(p[1]), fo=f.foes[i]; const inp=root.querySelector(`[data-dmg="${i}"]`); const v=parseInt(inp&&inp.value)||0; if(v<=0){ note("Schaden eintragen"); return; } fo.aus=Math.max(0,fo.aus-v); flog(`${fo.n} erleidet ${v} Schaden (Ausdauer ${fo.aus})`); if(fo.aus===0) note(fo.n+" scheidet aus dem Kampf aus"); }
+  else if(k==="fdmg"){ const i=num(p[1]), fo=f.foes[i]; const inp=root.querySelector(`[data-dmg="${i}"]`); const v=parseInt(inp&&inp.value)||0; if(v<=0){ note("Schaden eintragen"); return; } fo.aus=Math.max(0,fo.aus-v); flog(`${fo.n} erleidet ${v} Schaden (Ausdauer ${fo.aus})`); if(fo.aus===0){ fo.res2={kind:"down",ack:false}; } }
   else if(k==="fatk"){ foeAttack(num(p[1]),num(p[2]),p[3]==="1"); return; }
   else if(k==="ficon"){ const i=num(p[1]), fo=f.foes[i], R=fo.res2, h=hero(R.hid); if(!R||R.iconsLeft<=0) return; R.iconsLeft--;
     if(p[2]==="heavy"){ h.cur.aus=Math.max(0,h.cur.aus-fo.attr); R.applied+=fo.attr; R.notes.push(`Schwerer Treffer: weitere −${fo.attr} Ausdauer (abgezogen).`); flog(`${fo.n}: Schwerer Treffer, −${fo.attr}`); }
@@ -5406,7 +5534,7 @@ function act(a,el){
     else R.notes.push("Schutzwurf gelungen – keine Wunde."); }
   else if(k==="fflee"){ const fo=f.foes[num(p[1])]; fo.fled=true; flog(fo.n+" flieht"); }
   else if(k==="fround"){ f.round++; roundStart(); window.scrollTo({top:0,behavior:"smooth"}); }
-  else if(k==="fend"){ const f=G.fight; if(f){ const all=f.foes, down=all.filter(fo=>!foeUp(fo)).length; logE("kampf",`Kampf${f.encName?" – "+f.encName:""}: ${all.length?down+" von "+all.length+" Gegnern besiegt oder geflohen":"ohne Gegnerliste"}, ${f.round} Runde${f.round>1?"n":""}`); } G.fight=null; G.tab="gruppe"; note("Kampf abgeschlossen – die Werte der Helden sind übernommen"); }
+  else if(k==="fend"){ G.fightUndo=[]; const f=G.fight; if(f){ const all=f.foes, down=all.filter(fo=>!foeUp(fo)).length; logE("kampf",`Kampf${f.encName?" – "+f.encName:""}: ${all.length?down+" von "+all.length+" Gegnern besiegt oder geflohen":"ohne Gegnerliste"}, ${f.round} Runde${f.round>1?"n":""}`); } G.fight=null; G.tab="gruppe"; note("Kampf abgeschlossen – die Werte der Helden sind übernommen"); }
   saveG(); render();
 }
 function roundStart(){ const f=F(); f.foes.forEach(fo=>{ fo.weary=fo.he<=0; fo.res2=null; fo.useHate=false; }); }
@@ -5421,7 +5549,7 @@ root.addEventListener("change",e=>{ const t=e.target; const f=F();
   else if(t.dataset.epick){ if(!t.value) return; const ex=G.edit.foes.find(o=>o.n===t.value); if(ex) ex.c++; else G.edit.foes.push({n:t.value,c:1}); }
   else if(t.dataset.fpick&&f){ if(!t.value) return; const d=pool()[poolIdx(t.value)]; const same=f.foes.filter(x=>x.base===d.n).length; f.foes.push(mkFoe(d,same?same+1:0)); if(same===1){ const first=f.foes.find(x=>x.base===d.n); if(first.n===d.n) first.n=d.n+" 1"; } }
   else if(t.dataset.tgt!==undefined&&f){ f.foes[+t.dataset.tgt].tgt=t.value||null; }
-  else if(t.dataset.inj!==undefined&&f){ if(!t.value) return; foeProtect(+t.dataset.inj,+t.value); return; }
+  else if(t.dataset.inj!==undefined&&f){ f.foes[+t.dataset.inj].injSel=t.value; }
   else return;
   saveG(); render();
 });

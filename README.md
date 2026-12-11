@@ -46,6 +46,11 @@ Die Heldenschmiede läuft im Browser und lässt sich auf Android, iPhone/iPad, M
 - Ergebnisse landen als kleine Textbausteine im Journal, in der Ich-Form und jederzeit umschreibbar: die Reise mit ihren Ereignissen und einer Bleistiftskizze des Weges, Kämpfe, Beratungen, Wunden, Enthüllungen
 - Darunter jeweils das Würfelprotokoll: jede Marschprobe, jede Kampfrunde, Auge und Gandalf-Rune hervorgehoben
 - Das ganze Journal als Buch drucken oder als PDF speichern (A5, Titelseite, ein Kapitel je Seite)
+- Moria-Modus (für „Moria – Durch die Tore von Durin“): Schalter „Moria“ oben, dann wechselt die Werkzeugleiste. Mit oder ohne Zwergengruppe – auch für kurze Besuche in Moria
+- Mit Gruppe: Gemeinsame Berufung, Bereitschaft und Veranlagungen, bis zu zwölf Verbündete mit Gaben, Eigenarten, Verletzungen und Erschöpfung, Rast und Erstversorgung
+- Unternehmung Schritt für Schritt (mit Abbrechen), Reise in Moria mit Marschproben und Reiseereignissen, Schlacht, Gefährtenphase in Balins Lager
+- Hilfen: Enthüllungen, Kammern, Orkbanden, Wasserstellen, Glück und Unglück – kurze Stichworte mit Seitenzahl, das Buch wird vorausgesetzt
+- Alles Wichtige landet im Journal; im Moria-Modus ein kälteres, dunkles Farbschema (abschaltbar)
 
 **Spielleiter-App** (`spielleiter.html`)
 - Gemeinschaft im Blick: Ausdauer, Hoffnung, Schatten, Erschöpfung, Wunden, Parade aller Helden
